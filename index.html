@@ -4,895 +4,583 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <!-- ==========================================================================
-       SEO — título e descrição são o que aparece no resultado do Google e no
-       preview de WhatsApp/LinkedIn. TROQUE a URL (og:url/canonical) assim que
-       o domínio definitivo estiver no ar.
-       ========================================================================== -->
-  <title>DOC International Business | Consultoria e Assessoria em Comércio Exterior</title>
-  <meta
-    name="description"
-    content="Consultoria e assessoria internacional em importação, exportação e outsourcing de comércio exterior. Conectamos empresas brasileiras a mais de 30 mercados em 5 continentes."
-  />
-  <meta
-    name="keywords"
-    content="comércio exterior, importação, exportação, consultoria internacional, outsourcing comex, despacho aduaneiro, Manaus, Zona Franca de Manaus"
-  />
+  <!-- SEO: título e descrição aparecem no Google e no preview do WhatsApp/LinkedIn. -->
+  <title>DOC International Business | Assessoria em importação e exportação</title>
+  <meta name="description" content="Assessoria em comércio exterior em Manaus: importação, exportação e outsourcing, da negociação à entrega. Atuação em 30 países. Fale direto com o diretor comercial." />
   <meta name="author" content="DOC International Business Ltda." />
-  <meta name="robots" content="index, follow" />
-  <meta name="theme-color" content="#0f2c6b" />
-  <!-- TROCAR pelo domínio definitivo quando publicar -->
-  <link rel="canonical" href="https://www.docworldbusiness.com/" />
+  <meta name="theme-color" content="#0a1d47" />
 
-  <!-- Open Graph / preview de compartilhamento (WhatsApp, LinkedIn, etc.) -->
+  <!-- TROCAR quando o domínio próprio estiver no ar: canonical, og:url, og:image e
+       os dados estruturados abaixo. Todos precisam
+       ser endereços completos (com https://), senão o preview fica sem imagem. -->
+  <link rel="canonical" href="https://cardosodan.github.io/DOC---International-Business/" />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="DOC International Business | Consultoria e Assessoria em Comércio Exterior" />
-  <meta
-    property="og:description"
-    content="Conectamos empresas brasileiras aos principais mercados do mundo: importação, exportação e outsourcing completo de operações internacionais."
-  />
-  <meta property="og:image" content="images/og-image.jpg" />
-  <meta property="og:url" content="https://www.docworldbusiness.com/" />
+  <meta property="og:site_name" content="DOC International Business" />
+  <meta property="og:title" content="Sua importação ou exportação, da negociação à entrega" />
+  <meta property="og:description" content="Assessoria em comércio exterior em Manaus, com atuação em 30 países. Fale direto com o diretor comercial." />
+  <meta property="og:url" content="https://cardosodan.github.io/DOC---International-Business/" />
+  <meta property="og:image" content="https://cardosodan.github.io/DOC---International-Business/images/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
   <meta property="og:locale" content="pt_BR" />
   <meta name="twitter:card" content="summary_large_image" />
 
-  <!-- Favicon: recortado da logo real (images/logo-marca.png) -->
-  <link rel="icon" type="image/png" sizes="192x192" href="images/favicon.png" />
+  <link rel="icon" type="image/svg+xml" href="images/logo-marca.svg" />
+  <link rel="alternate icon" type="image/png" sizes="192x192" href="images/favicon.png" />
   <link rel="apple-touch-icon" href="images/apple-touch-icon.png" />
 
-  <!-- Google Fonts — Montserrat (títulos, peso forte) + Inter (corpo de texto).
-       Para trocar, troque o link abaixo E as variáveis --fonte-titulo/--fonte-corpo
-       em css/style.css (topo do arquivo). -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Montserrat:wght@600;700;800&display=swap"
-    rel="stylesheet"
-  />
-
+  <link rel="preload" href="fonts/montserrat.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="fonts/manrope.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="css/style.css" />
+
+  <!-- Dados estruturados: ajudam o Google a mostrar endereço e telefone. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "DOC International Business Ltda.",
+    "description": "Assessoria em importação, exportação e outsourcing de comércio exterior.",
+    "url": "https://cardosodan.github.io/DOC---International-Business/",
+    "image": "https://cardosodan.github.io/DOC---International-Business/images/og-image.jpg",
+    "telephone": "+55 92 98246-0567",
+    "email": "dirley.cardoso@docworldbusiness.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Rua Costa Azevedo, 9, Sala 901, Edifício Rio Madeira, Centro",
+      "addressLocality": "Manaus",
+      "addressRegion": "AM",
+      "addressCountry": "BR"
+    }
+  }
+  </script>
 </head>
 <body>
-  <!-- Link de acessibilidade: permite pular o menu usando o teclado (Tab) -->
   <a class="pular-conteudo" href="#conteudo-principal">Pular para o conteúdo</a>
 
-  <!-- ==========================================================================
-       CABEÇALHO / MENU
-       TROCAR: número de WhatsApp (já preenchido com o contato real do
-       diretor comercial — troque somente se mudar o canal oficial).
-       De propósito em duas camadas (barra utilitária + menu escuro), pra não
-       repetir o cabeçalho branco/simples usado em outros sites já feitos.
-       ========================================================================== -->
-  <div class="barra-utilitaria">
-    <div class="container barra-utilitaria__conteudo">
-      <div class="barra-utilitaria__contato">
-        <a href="tel:+5592982460567">+55 (92) 98246-0567</a>
-        <a href="mailto:dirley.cardoso@docworldbusiness.com">dirley.cardoso@docworldbusiness.com</a>
-      </div>
-      <span class="barra-utilitaria__selo">Consultoria em comércio exterior desde Manaus, AM</span>
-    </div>
-  </div>
-
+  <!-- ===================== CABEÇALHO ===================== -->
   <header class="cabecalho" id="cabecalho">
     <div class="container cabecalho__conteudo">
-      <a href="#inicio" class="marca">
-        <img class="marca__icone" src="images/logo-marca-branca.png" alt="" width="34" height="39" />
-        <span class="marca__texto">
-          <strong>DOC</strong>
-          <em>International Business</em>
-        </span>
+      <a href="#inicio" class="marca" translate="no">
+        <img src="images/logo-marca.svg" alt="" width="38" height="44" />
+        <span class="marca__texto"><strong>DOC</strong><span>International Business</span></span>
       </a>
 
       <nav class="navegacao" id="navegacao" aria-label="Navegação principal">
-        <ul class="navegacao__lista">
-          <li><a href="#inicio" class="navegacao__link">Início</a></li>
-          <li><a href="#sobre" class="navegacao__link">Sobre</a></li>
-          <li><a href="#mercados" class="navegacao__link">Mercados</a></li>
-          <li><a href="#servicos" class="navegacao__link">Serviços</a></li>
-          <li><a href="#logistica" class="navegacao__link">Logística</a></li>
-          <li><a href="#outsourcing" class="navegacao__link">Outsourcing</a></li>
-          <li><a href="#contato" class="navegacao__link">Contato</a></li>
+        <ul>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#como-funciona">Como funciona</a></li>
+          <li><a href="#logistica">Logística</a></li>
+          <li><a href="#mercados">Mercados</a></li>
+          <li><a href="#outsourcing">Outsourcing</a></li>
+          <li><a href="#duvidas">Dúvidas</a></li>
         </ul>
-        <!-- TROCAR: número no formato 55DDNÚMERO (só dígitos) se o canal mudar -->
-        <a
-          href="https://wa.me/5592982460567?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20DOC%20International%20Business%20e%20gostaria%20de%20falar%20com%20um%20consultor."
-          target="_blank"
-          rel="noopener"
-          class="botao botao--primario navegacao__cta"
-        >
-          Fale com um consultor
-        </a>
+        <a href="#contato" class="botao botao--azul">Falar com a DOC</a>
       </nav>
 
-      <button
-        class="menu-mobile"
-        id="botaoMenuMobile"
-        aria-label="Abrir menu"
-        aria-expanded="false"
-        aria-controls="navegacao"
-      >
-        <span></span><span></span><span></span>
+      <button class="menu-mobile" id="botaoMenuMobile" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="navegacao">
+        <span></span><span></span>
       </button>
     </div>
   </header>
 
   <main id="conteudo-principal">
-    <!-- ==========================================================================
-         HERO / INÍCIO
-         Fundo 100% gráfico (gradiente + rede de pontos/linhas simbolizando
-         conexão internacional) — sem depender de foto de banco de imagens.
-         ========================================================================== -->
+    <!-- ===================== INÍCIO =====================
+         Ilustração: o Encontro das Águas (Rio Negro + Solimões) visto de cima.
+         Os dois rios têm as duas cores da marca. -->
     <section class="hero" id="inicio">
-      <!-- Rede decorativa de pontos/linhas — puramente ilustrativo (aria-hidden) -->
-      <svg class="hero__rede" viewBox="0 0 1200 800" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">
-        <g class="hero__rede-linhas" stroke="#ffffff" stroke-width="1">
-          <line x1="760" y1="120" x2="920" y2="230" />
-          <line x1="920" y1="230" x2="880" y2="400" />
-          <line x1="920" y1="230" x2="1080" y2="180" />
-          <line x1="880" y1="400" x2="1020" y2="480" />
-          <line x1="1020" y1="480" x2="1080" y2="180" />
-          <line x1="1080" y1="180" x2="1150" y2="340" />
-          <line x1="1020" y1="480" x2="960" y2="620" />
-          <line x1="880" y1="400" x2="760" y2="480" />
-          <line x1="760" y1="480" x2="820" y2="640" />
-          <line x1="1150" y1="340" x2="1120" y2="520" />
-          <line x1="1120" y1="520" x2="1020" y2="480" />
-        </g>
-        <g class="hero__rede-pontos" fill="var(--cor-dourado)">
-          <circle cx="760" cy="120" r="4" />
-          <circle cx="920" cy="230" r="5" />
-          <circle cx="1080" cy="180" r="4" />
-          <circle cx="880" cy="400" r="4.5" />
-          <circle cx="1020" cy="480" r="4" />
-          <circle cx="1150" cy="340" r="4" />
-          <circle cx="960" cy="620" r="4" />
-          <circle cx="760" cy="480" r="4" />
-          <circle cx="820" cy="640" r="4" />
-          <circle cx="1120" cy="520" r="4" />
-        </g>
-      </svg>
+      <div class="hero__cena" aria-hidden="true">
+        <picture>
+          <source media="(max-width: 899px)" srcset="images/aguas-celular.svg" />
+          <img class="hero__aguas" src="images/aguas.svg" alt="" width="1600" height="900" />
+        </picture>
+        <div class="hero__navio"><img src="images/navio.svg" alt="" width="1620" height="380" /></div>
+      </div>
 
-      <!-- Ilustração original de skyline portuário + guindastes + contêineres +
-           navio cargueiro — no lugar de foto de banco de imagens (sem direito
-           de uso garantido). Se um dia vocês tiverem uma foto real de porto/
-           avião de carga, é só me passar que eu troco por ela, do mesmo jeito
-           que fiz com a logo. Puramente decorativo (aria-hidden). -->
-      <svg class="hero__horizonte" viewBox="0 0 1600 300" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
-        <defs>
-          <linearGradient id="aguaGradiente" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0" stop-color="var(--cor-primaria)" stop-opacity="0.5" />
-            <stop offset="1" stop-color="var(--cor-noturna)" stop-opacity="0.95" />
-          </linearGradient>
-        </defs>
-
-        <!-- água / doca, com reflexos bem discretos -->
-        <rect x="0" y="256" width="1600" height="44" fill="url(#aguaGradiente)" />
-        <line x1="0" y1="267" x2="1600" y2="267" stroke="rgba(255,255,255,0.06)" stroke-width="1" />
-        <line x1="0" y1="277" x2="1600" y2="277" stroke="rgba(255,255,255,0.045)" stroke-width="1" />
-        <line x1="0" y1="287" x2="1600" y2="287" stroke="rgba(255,255,255,0.03)" stroke-width="1" />
-
-        <!-- skyline distante (mais clara, sensação de neblina/distância) -->
-        <g fill="var(--cor-noturna-clara)">
-          <rect x="-20" y="208" width="45" height="52" /><rect x="32" y="151" width="34" height="109" />
-          <rect x="77" y="203" width="52" height="57" /><rect x="137" y="193" width="29" height="67" />
-          <rect x="175" y="194" width="29" height="66" /><rect x="214" y="192" width="43" height="68" />
-          <rect x="267" y="209" width="50" height="51" /><rect x="329" y="183" width="47" height="77" />
-          <rect x="1065" y="143" width="46" height="117" /><rect x="1124" y="207" width="34" height="53" />
-          <rect x="1165" y="193" width="35" height="67" /><rect x="1214" y="185" width="52" height="75" />
-          <rect x="1276" y="137" width="39" height="123" /><rect x="1323" y="190" width="35" height="70" />
-          <rect x="1368" y="163" width="35" height="97" /><rect x="1416" y="192" width="39" height="68" />
-          <rect x="1469" y="203" width="42" height="57" /><rect x="1515" y="160" width="31" height="100" />
-          <rect x="1558" y="205" width="39" height="55" /><rect x="1605" y="168" width="55" height="92" />
-        </g>
-
-        <!-- skyline próxima (mais definida/escura), concentrada à esquerda pra
-             abrir espaço pros guindastes e navio à direita -->
-        <g fill="var(--cor-grafite-clara)">
-          <rect x="-20" y="189" width="65" height="71" /><rect x="58" y="120" width="59" height="140" />
-          <rect x="125" y="175" width="57" height="85" /><rect x="193" y="66" width="50" height="194" />
-          <rect x="258" y="125" width="43" height="135" /><rect x="309" y="77" width="67" height="183" />
-          <rect x="385" y="111" width="57" height="149" /><rect x="450" y="120" width="61" height="140" />
-          <rect x="525" y="190" width="53" height="70" /><rect x="587" y="69" width="35" height="191" />
-          <rect x="637" y="150" width="64" height="110" /><rect x="707" y="67" width="66" height="193" />
-          <rect x="780" y="181" width="51" height="79" /><rect x="845" y="173" width="62" height="87" />
-        </g>
-
-        <!-- luzinhas de janela, esparsas -->
-        <g fill="var(--cor-dourado)" opacity="0.55">
-          <circle cx="210" cy="100" r="1.6" /><circle cx="325" cy="140" r="1.6" /><circle cx="400" cy="160" r="1.6" />
-          <circle cx="470" cy="180" r="1.6" /><circle cx="600" cy="110" r="1.6" /><circle cx="655" cy="200" r="1.6" />
-          <circle cx="730" cy="120" r="1.6" /><circle cx="860" cy="210" r="1.6" /><circle cx="1080" cy="180" r="1.6" />
-          <circle cx="1290" cy="170" r="1.6" /><circle cx="1420" cy="220" r="1.6" />
-        </g>
-
-        <!-- navio cargueiro -->
-        <g>
-          <path d="M170 260 L200 226 L410 226 L432 260 Z" fill="var(--cor-grafite-clara)" />
-          <rect x="222" y="196" width="26" height="30" fill="var(--cor-grafite-clara)" />
-          <rect x="252" y="204" width="26" height="22" fill="var(--cor-dourado)" opacity="0.65" />
-          <rect x="282" y="196" width="26" height="30" fill="var(--cor-grafite-clara)" />
-          <rect x="312" y="204" width="26" height="22" fill="var(--cor-dourado)" opacity="0.5" />
-          <rect x="342" y="196" width="26" height="30" fill="var(--cor-grafite-clara)" />
-          <rect x="200" y="178" width="16" height="18" fill="var(--cor-grafite-clara)" />
-          <circle cx="208" cy="184" r="1.4" fill="var(--cor-dourado)" opacity="0.7" />
-        </g>
-
-        <!-- guindastes de porto (pórtico) — posicionados mais ao centro
-             (não coladas na borda) porque o preserveAspectRatio="slice" pode
-             cortar as pontas em telas com proporção diferente de 1600x300 -->
-        <g stroke="var(--cor-dourado)" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.85">
-          <path d="M1030 260 L1030 100 M1030 100 L1160 100 M1030 100 L990 150 M1045 130 L1010 130" />
-          <path d="M1140 90 L1140 60 M1140 60 L1080 60 M1140 60 L1180 100" />
-          <line x1="1100" y1="100" x2="1100" y2="130" stroke-width="2" />
-          <rect x="1092" y="130" width="16" height="10" fill="var(--cor-dourado)" stroke="none" opacity="0.8" />
-
-          <path d="M1250 260 L1250 130 M1250 130 L1350 130 M1250 130 L1220 165" />
-          <line x1="1310" y1="130" x2="1310" y2="152" stroke-width="1.8" />
-          <rect x="1303" y="152" width="14" height="8" fill="var(--cor-dourado)" stroke="none" opacity="0.75" />
-        </g>
-
-        <!-- pátio de contêineres -->
-        <g>
-          <rect x="1180" y="228" width="34" height="20" fill="var(--cor-grafite-clara)" />
-          <rect x="1216" y="228" width="34" height="20" fill="var(--cor-dourado)" opacity="0.45" />
-          <rect x="1180" y="206" width="34" height="20" fill="var(--cor-dourado)" opacity="0.35" />
-          <rect x="1216" y="206" width="34" height="20" fill="var(--cor-grafite-clara)" />
-          <rect x="1252" y="228" width="34" height="20" fill="var(--cor-grafite-clara)" />
-          <rect x="1288" y="228" width="30" height="20" fill="var(--cor-grafite-clara)" />
-          <rect x="1252" y="206" width="34" height="20" fill="var(--cor-dourado)" opacity="0.3" />
-        </g>
-      </svg>
-
-      <!-- Overlay escuro por cima da ilustração — garante contraste do texto
-           independente do que estiver desenhado atrás (prédios, guindastes). -->
-      <div class="hero__overlay" aria-hidden="true"></div>
-
-      <div class="container hero__grade">
-        <div class="hero__conteudo reveal">
-          <p class="hero__eyebrow">Consultoria &amp; Assessoria Internacional</p>
-          <h1 class="hero__titulo">Conectamos o Brasil aos principais mercados do mundo</h1>
-          <p class="hero__frase">
-            Assessoria completa em importação, exportação e outsourcing de operações
-            internacionais — para empresas que querem competir no mercado global com
-            segurança, custo-benefício e presença em mais de 30 países.
-          </p>
-          <div class="hero__acoes">
-            <a
-              href="https://wa.me/5592982460567?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20DOC%20International%20Business%20e%20gostaria%20de%20falar%20com%20um%20consultor."
-              target="_blank"
-              rel="noopener"
-              class="botao botao--primario botao--grande"
-            >
-              <svg class="icone" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                <path
-                  d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2Zm5.7 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.1.1-1.8-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 1-2.2.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.4.2.5.7 1.8.8 1.9.1.2.1.3 0 .5-.1.2-.1.3-.3.5l-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.6-.1.2.1 1.5.7 1.8.8.3.1.5.2.5.3.1.2.1.6-.1 1.2Z"
-                />
-              </svg>
-              Fale com um consultor
-            </a>
-            <a href="#mercados" class="hero__link-secundario">
-              Ver mercados de atuação
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                <path d="M9 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round" />
-              </svg>
-            </a>
-          </div>
+      <div class="container hero__conteudo">
+        <h1>Sua importação ou exportação, da negociação à entrega</h1>
+        <p class="hero__frase">
+          A DOC assessora empresas brasileiras em cada etapa do comércio exterior:
+          fornecedores, custos, câmbio, desembaraço e transporte. Você fala direto
+          com o diretor comercial.
+        </p>
+        <div class="hero__acoes">
+          <!-- TROCAR: número no formato 55DDNÚMERO (só dígitos) se o canal mudar -->
+          <a class="botao botao--dourado" href="https://wa.me/5592982460567?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20DOC%20e%20gostaria%20de%20falar%20sobre%20com%C3%A9rcio%20exterior." target="_blank" rel="noopener">
+            <svg class="icone" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2Zm5.7 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.1.1-1.8-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 1-2.2.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.4.2.5.7 1.8.8 1.9.1.2.1.3 0 .5-.1.2-.1.3-.3.5l-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.6-.1.2.1 1.5.7 1.8.8.3.1.5.2.5.3.1.2.1.6-.1 1.2Z"/></svg> Conversar no WhatsApp
+          </a>
+          <a class="link-seta link-seta--claro" href="#como-funciona">Ver como funciona <svg class="seta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
         </div>
+        <ul class="hero__fatos">
+          <li><strong>30</strong> países de atuação</li>
+          <li><strong>18</strong> serviços de comércio exterior</li>
+          <li><strong>Manaus</strong> escritório no Centro</li>
+        </ul>
+      </div>
+      <p class="hero__legenda">Encontro das Águas, Manaus</p>
+    </section>
 
-        <!-- Estatísticas em destaque — tipografia grande "flutuando" sobre a
-           ilustração de fundo, sem nenhum card/quadro em volta (no lugar do
-           painel de rotas anterior, que ficou com cara de "caixa" solta). -->
-        <dl class="hero__estatisticas-destaque reveal">
-          <div class="estatistica-grande">
-            <dt class="estatistica__numero" data-contador="30" data-sufixo="+">0</dt>
-            <dd>Mercados internacionais</dd>
+    <!-- ===================== SOBRE ===================== -->
+    <section class="secao" id="sobre">
+      <div class="container sobre">
+        <div>
+          <h2>Uma equipe em Manaus para comprar e vender no mundo todo</h2>
+          <p class="texto-grande">
+            A DOC International Business atua no intercâmbio comercial entre o Brasil
+            e outros países. Identificamos fornecedores e compradores, estruturamos a
+            operação do zero e acompanhamos cada etapa até o destino final.
+          </p>
+        </div>
+        <dl class="sobre__pontos">
+          <div>
+            <dt>Custo calculado antes da compra</dt>
+            <dd>Análise comercial e cambial, com planilha de custos estimados da importação.</dd>
           </div>
-          <div class="estatistica-grande">
-            <dt class="estatistica__numero" data-contador="5">0</dt>
-            <dd>Continentes atendidos</dd>
+          <div>
+            <dt>Mercado novo, não só papelada</dt>
+            <dd>Prospecção de fornecedores, clientes e parcerias em 30 países.</dd>
           </div>
-          <div class="estatistica-grande">
-            <dt class="estatistica__numero" data-contador="18" data-sufixo="+">0</dt>
-            <dd>Serviços especializados</dd>
+          <div>
+            <dt>Estrutura pensada para o seu setor</dt>
+            <dd>Parte fiscal, aduaneira e logística tratadas juntas, incluindo ICMS e Zona Franca de Manaus.</dd>
           </div>
         </dl>
       </div>
     </section>
 
-    <!-- ==========================================================================
-         SOBRE — Consultoria & Assessoria Internacional
-         TROCAR: apenas se o posicionamento institucional mudar.
-         ========================================================================== -->
-    <section class="secao sobre" id="sobre">
-      <img class="sobre__marca-dagua" src="images/logo-marca.png" alt="" aria-hidden="true" />
-      <div class="container secao__grade sobre__grade">
-        <div class="sobre__texto reveal">
-          <p class="secao__eyebrow">Sobre a DOC International Business</p>
-          <h2 class="secao__titulo">Intercâmbio comercial entre o Brasil e o mundo</h2>
-          <p>
-            A DOC International Business atua no intercâmbio comercial entre o Brasil e
-            outros países, oferecendo consultoria e assessoria completa em comércio
-            exterior. Nosso foco é o desenvolvimento das empresas clientes — buscando
-            sempre o melhor custo-benefício em operações de importação e exportação.
-          </p>
-          <p>
-            Mais do que executar processos, trabalhamos no desenvolvimento de mercado:
-            identificamos fornecedores e compradores estratégicos, estruturamos as
-            operações internacionais do zero e deixamos nossos clientes mais
-            competitivos diante do cenário global.
-          </p>
-
-          <ul class="sobre__diferenciais">
-            <li>
-              <span class="sobre__diferenciais-icone" aria-hidden="true">◆</span>
-              <div>
-                <strong>Melhor custo-benefício</strong>
-                <span>Análises comerciais e cambiais que reduzem o custo real de cada operação.</span>
-              </div>
-            </li>
-            <li>
-              <span class="sobre__diferenciais-icone" aria-hidden="true">◆</span>
-              <div>
-                <strong>Desenvolvimento de mercado</strong>
-                <span>Prospecção de fornecedores, clientes e parcerias em mais de 30 países.</span>
-              </div>
-            </li>
-            <li>
-              <span class="sobre__diferenciais-icone" aria-hidden="true">◆</span>
-              <div>
-                <strong>Competitividade internacional</strong>
-                <span>Estrutura fiscal, aduaneira e logística pensada para o seu setor.</span>
-              </div>
-            </li>
-          </ul>
-        </div>
-
-        <!-- Card editorial (citação em destaque) — sem depender de ícone ou foto -->
-        <div class="sobre__selo reveal">
-          <span class="sobre__selo-aspas" aria-hidden="true">&ldquo;</span>
-          <p class="sobre__selo-frase">
-            Da Amazônia para o mundo — presença direta em mais de 30 mercados,
-            em cinco continentes.
-          </p>
-          <span class="sobre__selo-assinatura">DOC International Business</span>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==========================================================================
-         MERCADOS DE ATUAÇÃO
-         TROCAR: adicione/remova países alterando os itens .pais dentro de
-         cada .mercados__grupo. Cada item usa o emoji de bandeira do país —
-         funciona em qualquer navegador moderno, sem precisar de imagens.
-         ========================================================================== -->
-    <section class="secao secao--escura mercados" id="mercados">
-      <svg class="mercados__fundo" viewBox="0 0 1200 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-        <g stroke="rgba(255,255,255,0.18)" stroke-width="1">
-          <line x1="80" y1="90" x2="260" y2="180" />
-          <line x1="260" y1="180" x2="220" y2="340" />
-          <line x1="260" y1="180" x2="460" y2="120" />
-          <line x1="460" y1="120" x2="620" y2="220" />
-          <line x1="620" y1="220" x2="800" y2="140" />
-          <line x1="800" y1="140" x2="980" y2="230" />
-          <line x1="980" y1="230" x2="1120" y2="150" />
-          <line x1="620" y1="220" x2="700" y2="380" />
-          <line x1="220" y1="340" x2="420" y2="400" />
-          <line x1="420" y1="400" x2="700" y2="380" />
-          <line x1="700" y1="380" x2="900" y2="410" />
-          <line x1="900" y1="410" x2="1100" y2="360" />
-        </g>
-        <g fill="var(--cor-dourado)">
-          <circle cx="80" cy="90" r="3.5" /><circle cx="260" cy="180" r="3.5" />
-          <circle cx="220" cy="340" r="3.5" /><circle cx="460" cy="120" r="3.5" />
-          <circle cx="620" cy="220" r="3.5" /><circle cx="800" cy="140" r="3.5" />
-          <circle cx="980" cy="230" r="3.5" /><circle cx="1120" cy="150" r="3.5" />
-          <circle cx="700" cy="380" r="3.5" /><circle cx="420" cy="400" r="3.5" />
-          <circle cx="900" cy="410" r="3.5" /><circle cx="1100" cy="360" r="3.5" />
-        </g>
-      </svg>
-
-      <div class="container">
-        <div class="secao__cabecalho reveal">
-          <span class="secao__indice" aria-hidden="true">02</span>
-          <div>
-            <p class="secao__eyebrow">Presença global</p>
-            <h2 class="secao__titulo">Mercados de atuação</h2>
-            <p class="secao__subtitulo">
-              Atuação direta em mais de 30 mercados, em cinco continentes — do
-              desenvolvimento de fornecedores na Ásia à abertura de clientes na Europa
-              e nas Américas.
-            </p>
-          </div>
-        </div>
-
-        <!-- 4 grupos com contagem equilibrada (7/7/8/8 países) de propósito —
-             evita o problema de um card quase vazio ao lado de outro lotado
-             (era o caso de "Oriente Médio & África", só 2 países, esticado
-             pra mesma altura de "Américas", com 7). -->
-        <div class="mercados__grade">
-          <div class="mercados__grupo reveal">
-            <h3 class="mercados__grupo-titulo">Ásia-Pacífico, Oriente Médio &amp; África</h3>
-            <ul class="mercados__lista mercados__lista--compacta">
-              <li class="pais"><img class="pais__bandeira" src="images/flags/cn.svg" alt="" width="28" height="21" loading="lazy" /><span class="pais__nome">China</span></li>
-              <li class="pais"><img class="pais__bandeira" src="images/flags/kr.svg" alt="" width="28" height="21" loading="lazy" /><span class="pais__nome">Coreia do Sul</span></li>
-              <li class="pais"><img class="pais__bandeira" src="images/flags/my.svg" alt="" width="28" height="21" loading="lazy" /><span class="pais__nome">Malásia</span></li>
-              <li class="pais"><img class="pais__bandeira" src="images/flags/in.svg" alt="" width="28" height="21" loading="lazy" /><span class="pais__nome">Índia</span></li>
-              <li class="pais"><img class="pais__bandeira" src="images/flags/au.svg" alt="" width="28" height="21" loading="lazy" /><span class="pais__nome">Austrália</span></li>
-              <li class="pais"><img class="pais__bandeira" src="images/flags/ae.svg" alt="" width="28" height="21" loading="lazy" /><span class="pais__nome">Dubai (EAU)</span></li>
-              <li class="pais"><img class="pais__bandeira" src="images/flags/za.svg" alt="" width="28" height="21" loading="lazy" /><span class="pais__nome">África do Sul</span></li>
-            </ul>
-          </div>
-
-          <div class="mercados__grupo reveal">
-            <h3 class="mercados__grupo-titulo">Américas</h3>
-            <ul class="mercados__lista mercados__lista--compacta">
-              <li class="pais"><img class="pais__bandeira" src="images/flags/us.svg" alt="" width="28" height="21" loading="lazy" /><span class="pais__nome">Estados Unidos</span></li>
-              <li class="pais"><img class="pais__bandeira" src="images/flags/ca.svg" alt="" width="28" height="21" loading="lazy" /><span class="pais__nome">Canadá</span></li>
-              <li class="pais"><img class="pais__bandeira" src="images/flags/mx.svg" alt="" width="28" height="21" loading="lazy" /><span class="pais__nome">México</span></li>
-              <li class="pais"><img class="pais__bandeira" src="images/flags/pa.svg" alt="" width="28" height="21" loading="lazy" /><span class="pais__nome">Panamá</span></li>
-              <li class="pais"><img class="pais__bandeira" src="images/flags/ar.svg" alt="" width="28" height="21" loading="lazy" /><span class="pais__nome">Argentina</span></li>
-              <li class="pais"><img class="pais__bandeira" src="images/flags/co.svg" alt="" width="28" height="21" loading="lazy" /><span class="pais__nome">Colômbia</span></li>
-              <li class="pais"><img class="pais__bandeira" src="images/flags/py.svg" alt="" width="28" height="21" loading="lazy" /><span class="pais__nome">Paraguai</span></li>
-            </ul>
-          </div>
-
-          <div class="mercados__grupo reveal">
-            <h3 class="mercados__grupo-titulo">Europa Ocidental</h3>
-            <ul class="mercados__lista mercados__lista--compacta">
-              <li class="pais"><img class="pais__bandeira" src="images/flags/de.svg" alt="" width="28" height="21" loading="lazy" /><span class="pais__nome">Alemanha</span></li>
-              <li class="pais"><img class="pais__bandeira" src="images/flags/be.svg" alt="" width="28" height="21" loading="lazy" /><span class="pais__nome">Bélgica</span></li>
-              <li class="pais"><img class="pais__bandeira" src="images/flags/es.svg" alt="" width="28" height="21" loading="lazy" /><span class="pais__nome">Espanha</span></li>
-              <li class="pais"><img class="pais__bandeira" src="images/flags/fr.svg" alt="" width="28" height="21" loading="lazy" /><span class="pais__nome">França</span></li>
-              <li class="pais"><img class="pais__bandeira" src="images/flags/nl.svg" alt="" width="28" height="21" loading="lazy" /><span class="pais__nome">Holanda</span></li>
-              <li class="pais"><img class="pais__bandeira" src="images/flags/ie.svg" alt="" width="28" height="21" loading="lazy" /><span class="pais__nome">Irlanda</span></li>
-              <li class="pais"><img class="pais__bandeira" src="images/flags/it.svg" alt="" width="28" height="21" loading="lazy" /><span class="pais__nome">Itália</span></li>
-              <li class="pais"><img class="pais__bandeira" src="images/flags/pt.svg" alt="" width="28" height="21" loading="lazy" /><span class="pais__nome">Portugal</span></li>
-            </ul>
-          </div>
-
-          <div class="mercados__grupo reveal">
-            <h3 class="mercados__grupo-titulo">Europa Nórdica &amp; Central</h3>
-            <ul class="mercados__lista mercados__lista--compacta">
-              <li class="pais"><img class="pais__bandeira" src="images/flags/gb.svg" alt="" width="28" height="21" loading="lazy" /><span class="pais__nome">Reino Unido</span></li>
-              <li class="pais"><img class="pais__bandeira" src="images/flags/dk.svg" alt="" width="28" height="21" loading="lazy" /><span class="pais__nome">Dinamarca</span></li>
-              <li class="pais"><img class="pais__bandeira" src="images/flags/no.svg" alt="" width="28" height="21" loading="lazy" /><span class="pais__nome">Noruega</span></li>
-              <li class="pais"><img class="pais__bandeira" src="images/flags/se.svg" alt="" width="28" height="21" loading="lazy" /><span class="pais__nome">Suécia</span></li>
-              <li class="pais"><img class="pais__bandeira" src="images/flags/pl.svg" alt="" width="28" height="21" loading="lazy" /><span class="pais__nome">Polônia</span></li>
-              <li class="pais"><img class="pais__bandeira" src="images/flags/cz.svg" alt="" width="28" height="21" loading="lazy" /><span class="pais__nome">República Tcheca</span></li>
-              <li class="pais"><img class="pais__bandeira" src="images/flags/hu.svg" alt="" width="28" height="21" loading="lazy" /><span class="pais__nome">Hungria</span></li>
-              <li class="pais"><img class="pais__bandeira" src="images/flags/hr.svg" alt="" width="28" height="21" loading="lazy" /><span class="pais__nome">Croácia</span></li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==========================================================================
-         SERVIÇOS — Importação / Exportação (alternados por abas)
-         TROCAR: para adicionar/remover um serviço, duplique ou apague um
-         <li class="servico-item"> dentro do painel certo.
-         ========================================================================== -->
-    <section class="secao servicos" id="servicos">
-      <div class="container">
-        <div class="secao__cabecalho reveal">
-          <span class="secao__indice" aria-hidden="true">03</span>
-          <div>
-            <p class="secao__eyebrow">O que fazemos</p>
-            <h2 class="secao__titulo">Serviços de importação e exportação</h2>
-            <p class="secao__subtitulo">
-              Da análise de viabilidade ao desembaraço aduaneiro — cuidamos de cada
-              etapa da sua operação internacional.
-            </p>
-          </div>
-        </div>
-
-        <div class="abas reveal" role="tablist" aria-label="Serviços de comércio exterior">
-          <button class="abas__botao abas__botao--ativa" id="aba-importacao" role="tab" aria-selected="true" aria-controls="painel-importacao">
-            Importação
-          </button>
-          <button class="abas__botao" id="aba-exportacao" role="tab" aria-selected="false" aria-controls="painel-exportacao" tabindex="-1">
-            Exportação
-          </button>
-        </div>
-
-        <div class="painel-servicos" id="painel-importacao" role="tabpanel" aria-labelledby="aba-importacao">
-          <div class="servicos__grade">
-            <article class="servico-card reveal">
-              <span class="servico-card__icone" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-                  <circle cx="10" cy="10" r="6.5" /><line x1="14.8" y1="14.8" x2="20" y2="20" />
-                  <path d="M7 11.5l2-3 2 2 3.3-4.2" />
-                </svg>
-              </span>
-              <h3>Desenvolvimento &amp; viabilidade</h3>
+    <!-- ===================== SERVIÇOS =====================
+         Para adicionar/remover um serviço, duplique ou apague um <li>. Se o
+         total mudar, atualize também o "18 serviços" do início. -->
+    <section class="servicos" id="servicos">
+      <h2 class="visualmente-oculto">Serviços de importação e exportação</h2>
+      <div class="servicos__lado servicos__lado--importar">
+        <div class="servicos__miolo">
+          <h3>Importação</h3>
+          <p>Para trazer produto, insumo ou equipamento de fora com o custo previsto.</p>
+          <div class="servicos__grupos">
+            <div>
+              <h4>Desenvolvimento e viabilidade</h4>
               <ul>
                 <li>Desenvolvimento de produtos e fornecedores</li>
                 <li>Análise comercial de viabilidade</li>
                 <li>Planilha de custos estimados de importação</li>
               </ul>
-            </article>
-            <article class="servico-card reveal">
-              <span class="servico-card__icone" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M6 3h9l4 4v14a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1Z" /><path d="M15 3v4h4" />
-                  <path d="M8.3 13.3l2 2 4.2-4.6" />
-                </svg>
-              </span>
-              <h3>Documentação &amp; aduaneiro</h3>
+            </div>
+            <div>
+              <h4>Documentação e aduana</h4>
               <ul>
                 <li>Análise documental</li>
-                <li>Preparação de desembaraço/despacho aduaneiro</li>
+                <li>Preparação do despacho e desembaraço aduaneiro</li>
                 <li>Classificação tarifária (NCM)</li>
               </ul>
-            </article>
-            <article class="servico-card reveal">
-              <span class="servico-card__icone" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M7 7h10l-3.2-3.2M17 7l-3.2 3.2" /><path d="M17 17H7l3.2 3.2M7 17l3.2-3.2" />
-                </svg>
-              </span>
-              <h3>Câmbio &amp; benefícios fiscais</h3>
+            </div>
+            <div>
+              <h4>Câmbio e benefícios fiscais</h4>
               <ul>
                 <li>Soluções cambiais junto ao Bacen</li>
-                <li>Benefícios fiscais (ICMS, ZFM)</li>
+                <li>Benefícios fiscais (ICMS e Zona Franca de Manaus)</li>
               </ul>
-            </article>
-            <article class="servico-card reveal">
-              <span class="servico-card__icone" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M3 8l9-5 9 5-9 5-9-5Z" /><path d="M3 8v9l9 5 9-5V8" /><path d="M12 13v9" />
-                </svg>
-              </span>
-              <h3>Projetos especiais</h3>
+            </div>
+            <div>
+              <h4>Projetos especiais</h4>
               <ul>
                 <li>Padronização de embalagens</li>
                 <li>Projetos especiais e créditos tributários</li>
               </ul>
-            </article>
+            </div>
           </div>
+          <a class="botao botao--dourado" href="#contato" data-operacao="importar">Quero importar <svg class="seta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
         </div>
-
-        <div class="painel-servicos" id="painel-exportacao" role="tabpanel" aria-labelledby="aba-exportacao" hidden>
-          <div class="servicos__grade">
-            <article class="servico-card reveal">
-              <span class="servico-card__icone" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-                  <circle cx="12" cy="12" r="9" /><circle cx="12" cy="12" r="5" />
-                  <circle cx="12" cy="12" r="1.2" fill="currentColor" stroke="none" />
-                </svg>
-              </span>
-              <h3>Desenvolvimento de mercado</h3>
+      </div>
+      <div class="servicos__lado servicos__lado--exportar">
+        <div class="servicos__miolo">
+          <h3>Exportação</h3>
+          <p>Para vender lá fora com preço, comprador e documentação bem resolvidos.</p>
+          <div class="servicos__grupos">
+            <div>
+              <h4>Desenvolvimento de mercado</h4>
               <ul>
                 <li>Desenvolvimento de novos mercados e clientes</li>
-                <li>Projetos e parcerias comerciais/industriais</li>
+                <li>Projetos e parcerias comerciais e industriais</li>
                 <li>Apresentação de produtos</li>
               </ul>
-            </article>
-            <article class="servico-card reveal">
-              <span class="servico-card__icone" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M12 3h6a2 2 0 0 1 2 2v6l-9 9a2 2 0 0 1-2.8 0l-5.2-5.2a2 2 0 0 1 0-2.8l9-9Z" />
-                  <circle cx="15.5" cy="8.5" r="1.3" fill="currentColor" stroke="none" />
-                </svg>
-              </span>
-              <h3>Formação de preço &amp; tarifas</h3>
+            </div>
+            <div>
+              <h4>Formação de preço e tarifas</h4>
               <ul>
                 <li>Formação de custo de exportação</li>
                 <li>Classificação tarifária</li>
               </ul>
-            </article>
-            <article class="servico-card reveal">
-              <span class="servico-card__icone" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M6 3h9l4 4v10a1 1 0 0 1-1 1h-4" /><path d="M15 3v4h4" />
-                  <circle cx="8.5" cy="16" r="3" /><path d="M6.7 18.5 6 22l2.5-1.4L11 22l-.7-3.5" />
-                </svg>
-              </span>
-              <h3>Desembaraço &amp; conformidade</h3>
+            </div>
+            <div>
+              <h4>Desembaraço e conformidade</h4>
               <ul>
                 <li>Desembaraço aduaneiro</li>
                 <li>Laudos técnicos</li>
               </ul>
-            </article>
-            <article class="servico-card reveal">
-              <span class="servico-card__icone" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-                  <circle cx="7" cy="7" r="2.2" /><circle cx="17" cy="17" r="2.2" /><line x1="18" y1="6" x2="6" y2="18" />
-                </svg>
-              </span>
-              <h3>Benefícios fiscais</h3>
+            </div>
+            <div>
+              <h4>Benefícios fiscais</h4>
               <ul>
                 <li>Benefícios fiscais para exportação</li>
               </ul>
-            </article>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==========================================================================
-         LOGÍSTICA
-         ========================================================================== -->
-    <section class="secao secao--alt logistica" id="logistica">
-      <div class="container">
-        <div class="secao__cabecalho reveal">
-          <span class="secao__indice" aria-hidden="true">04</span>
-          <div>
-            <p class="secao__eyebrow">Da origem ao destino final</p>
-            <h2 class="secao__titulo">Logística internacional e nacional</h2>
-            <p class="secao__subtitulo">
-              Coordenamos o transporte internacional e a distribuição interna,
-              reduzindo o custo logístico da sua operação de ponta a ponta.
-            </p>
-          </div>
-        </div>
-
-        <!-- Rota/linha do tempo em vez de grid de cards uniforme (repetiria o
-             mesmo padrão de "cartao-modal" já usado, sem variar a composição
-             dentro do site). Zigue-zague no desktop, linha vertical no mobile. -->
-        <div class="logistica__rota">
-          <article class="logistica__parada reveal">
-            <span class="logistica__parada-icone" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M12 3.5c.7 0 1.3.9 1.3 2.9v4.3l6.7 4v1.6l-6.7-2.1v3.6l1.7 1.3v1.3L12 19.4l-2.9.9v-1.3l1.7-1.3v-3.6L4 19.6V18l6.7-4V6.4C10.7 4.4 11.3 3.5 12 3.5Z" />
-              </svg>
-            </span>
-            <h3>Aéreo</h3>
-            <p>Transporte rápido para cargas urgentes ou de alto valor agregado.</p>
-          </article>
-          <article class="logistica__parada reveal">
-            <span class="logistica__parada-icone" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M3 16.5h18l-2.1 4a1.8 1.8 0 0 1-1.6 1H6.7a1.8 1.8 0 0 1-1.6-1L3 16.5Z" />
-                <path d="M6.3 16.5v-5.2a.8.8 0 0 1 .8-.8h3v6" />
-                <path d="M11.6 16.5V7.3a.8.8 0 0 1 .8-.8h1.7a.8.8 0 0 1 .8.8v9.2" />
-                <path d="M16.4 16.5v-3.7a.8.8 0 0 1 .8-.8h1.6a.8.8 0 0 1 .8.8v3.7" />
-              </svg>
-            </span>
-            <h3>Marítimo</h3>
-            <p>A solução de melhor custo-benefício para grandes volumes.</p>
-          </article>
-          <article class="logistica__parada reveal">
-            <span class="logistica__parada-icone" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-                <rect x="2.5" y="7.5" width="11" height="8.5" rx="1" />
-                <path d="M13.5 10h3.4l3.1 3.1v2.9h-6.5V10Z" />
-                <circle cx="7" cy="18" r="1.6" />
-                <circle cx="16.5" cy="18" r="1.6" />
-              </svg>
-            </span>
-            <h3>Rodoviário</h3>
-            <p>Flexibilidade porta a porta, integrando fronteiras terrestres.</p>
-          </article>
-          <article class="logistica__parada reveal">
-            <span class="logistica__parada-icone" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-                <rect x="6" y="3.5" width="12" height="12" rx="2.5" />
-                <path d="M6 11.5h12" />
-                <path d="M9 3.5v8M15 3.5v8" />
-                <path d="M7.5 19.5 5.5 22M16.5 19.5l2 2.5" />
-                <path d="M6 15.5h12l1 4.5H5l1-4.5Z" />
-              </svg>
-            </span>
-            <h3>Ferroviário</h3>
-            <p>Alternativa de baixo custo para rotas e volumes específicos.</p>
-          </article>
-        </div>
-
-        <p class="logistica__nota reveal">
-          Cuidamos também do <strong>transporte interno</strong>, com entrega direta em
-          fábrica, centro de distribuição, armazém ou depósito — reduzindo o custo
-          logístico da sua operação até o destino final.
-        </p>
-      </div>
-    </section>
-
-    <!-- ==========================================================================
-         OUTSOURCING — Administração completa de comércio exterior
-         Faixa de destaque em navy escuro, contrastando com o resto da página.
-         ========================================================================== -->
-    <section class="outsourcing" id="outsourcing">
-      <div class="container outsourcing__grade">
-        <div class="reveal">
-          <p class="secao__eyebrow secao__eyebrow--claro">Outsourcing em comércio exterior</p>
-          <h2 class="outsourcing__titulo">
-            Administração completa das suas operações internacionais
-          </h2>
-          <p class="outsourcing__texto">
-            Terceirize toda a sua área de comércio exterior com uma equipe
-            especializada cuidando de cada etapa do processo — da negociação
-            internacional ao desembaraço aduaneiro.
-          </p>
-
-          <ul class="outsourcing__lista">
-            <li>Indicado para empresas sem expertise própria em comércio exterior</li>
-            <li>Ideal também para grandes empresas que querem reduzir custo operacional</li>
-            <li>Equipe especializada dedicada a toda a operação, do início ao fim</li>
-            <li>Redução de riscos, prazos e retrabalho em cada etapa do processo</li>
-          </ul>
-
-          <a
-            href="https://wa.me/5592982460567?text=Ol%C3%A1!%20Tenho%20interesse%20no%20outsourcing%20completo%20de%20com%C3%A9rcio%20exterior%20da%20DOC%20International%20Business."
-            target="_blank"
-            rel="noopener"
-            class="botao botao--dourado botao--grande"
-          >
-            Quero terceirizar meu comércio exterior
-          </a>
-        </div>
-
-        <div class="outsourcing__selo reveal">
-          <div class="anel-estatistica">
-            <strong>100%</strong>
-            <span>Gestão<br />especializada</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==========================================================================
-         CONTATO
-         TROCAR: dados já preenchidos com as informações reais do diretor
-         comercial. Atualize apenas se o contato responsável mudar.
-         ========================================================================== -->
-    <section class="secao contato" id="contato">
-      <div class="container secao__grade contato__grade">
-        <div class="contato__info reveal">
-          <p class="secao__eyebrow">Fale conosco</p>
-          <h2 class="secao__titulo">Vamos estruturar sua operação internacional</h2>
-          <p>
-            Fale diretamente com o nosso diretor comercial e descubra como levar sua
-            empresa aos principais mercados do mundo.
-          </p>
-
-          <div class="contato__cartao-responsavel">
-            <div class="contato__avatar" aria-hidden="true">DC</div>
-            <div>
-              <strong>Dirley Cardoso</strong>
-              <span>Commercial Director</span>
             </div>
           </div>
-
-          <ul class="contato__lista">
-            <li>
-              <svg class="icone" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                <path
-                  d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2Zm5.7 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.1.1-1.8-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 1-2.2.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.4.2.5.7 1.8.8 1.9.1.2.1.3 0 .5-.1.2-.1.3-.3.5l-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.6-.1.2.1 1.5.7 1.8.8.3.1.5.2.5.3.1.2.1.6-.1 1.2Z"
-                />
-              </svg>
-              <a href="https://wa.me/5592982460567">+55 (92) 98246-0567 — WhatsApp, WeChat &amp; Telegram</a>
-            </li>
-            <li>
-              <svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
-                <rect x="3" y="5" width="18" height="14" rx="2" />
-                <path d="m3.5 6 8.5 6.5L20.5 6" stroke-linecap="round" stroke-linejoin="round" />
-              </svg>
-              <a href="mailto:dirley.cardoso@docworldbusiness.com">dirley.cardoso@docworldbusiness.com</a>
-            </li>
-            <li>
-              <svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
-                <path d="M3 21h18M6 21V9l6-4 6 4v12M10 21v-6h4v6" stroke-linejoin="round" stroke-linecap="round" />
-              </svg>
-              <span>Edifício Rio Madeira</span>
-            </li>
-            <li>
-              <svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
-                <path d="M12 21s-7-6.1-7-11a7 7 0 0 1 14 0c0 4.9-7 11-7 11Z" stroke-linejoin="round" />
-                <circle cx="12" cy="10" r="2.5" />
-              </svg>
-              <span>Rua Costa Azevedo, 9 — Sala 901 — Centro, Manaus/AM</span>
-            </li>
-          </ul>
-
-          <a
-            href="https://wa.me/5592982460567?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20DOC%20International%20Business%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es."
-            target="_blank"
-            rel="noopener"
-            class="botao botao--primario"
-          >
-            Chamar no WhatsApp
-          </a>
-        </div>
-
-        <div class="contato__mapa reveal">
-          <!-- TROCAR: se preferir, substitua pela URL oficial gerada em
-               Google Maps > Compartilhar > Incorporar um mapa. -->
-          <iframe
-            src="https://www.google.com/maps?q=Rua%20Costa%20Azevedo%2C%209%20-%20Centro%2C%20Manaus%20-%20AM&output=embed"
-            title="Localização — Edifício Rio Madeira, Manaus/AM"
-            loading="lazy"
-            referrerpolicy="no-referrer-when-downgrade"
-          ></iframe>
+          <a class="botao botao--marinho" href="#contato" data-operacao="exportar">Quero exportar <svg class="seta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
         </div>
       </div>
+    </section>
+
+    <!-- ===================== COMO FUNCIONA =====================
+         TROCAR: a sequência foi montada a partir da lista de serviços. Ajuste
+         se a DOC trabalhar em outra ordem. -->
+    <section class="secao" id="como-funciona">
+      <div class="container etapas">
+        <div class="etapas__titulo">
+          <h2>Como a sua operação anda, do primeiro contato à entrega</h2>
+          <p>
+            Cada operação tem o seu caminho. Este é o roteiro geral, para você saber
+            o que esperar em cada etapa.
+          </p>
+          <a class="link-seta" href="#contato">Começar pela conversa <svg class="seta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+        </div>
+        <ol class="etapas__lista">
+          <li><div><h3>Conversa inicial</h3><p>Você conta o que quer comprar ou vender, de onde ou para onde, e em que ponto a empresa está.</p></div></li>
+          <li><div><h3>Viabilidade e custos</h3><p>Análise comercial, classificação tarifária (NCM) e estimativa de custos. É aqui que se decide se a operação vale a pena.</p></div></li>
+          <li><div><h3>Fornecedor ou comprador</h3><p>Desenvolvimento de fornecedores na importação, de mercados e clientes na exportação.</p></div></li>
+          <li><div><h3>Câmbio e documentos</h3><p>Soluções cambiais junto ao Bacen, análise documental e benefícios fiscais que se apliquem ao caso.</p></div></li>
+          <li><div><h3>Transporte e desembaraço</h3><p>Escolha do modal, embarque e despacho aduaneiro.</p></div></li>
+          <li><div><h3>Entrega</h3><p>Transporte interno direto até a fábrica, centro de distribuição, armazém ou depósito.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===================== LOGÍSTICA ===================== -->
+    <section class="logistica" id="logistica">
+      <div class="container logistica__titulo">
+        <h2>O transporte certo para cada carga</h2>
+        <p>Coordenamos o trecho internacional e a distribuição dentro do Brasil. O modal depende do prazo, do volume e da rota.</p>
+      </div>
+      <div class="pista pista--ar">
+        <div class="container"><h3>Aéreo</h3><p>Rápido, para cargas urgentes ou de alto valor agregado.</p></div>
+        <img src="images/aviao.svg" alt="" width="560" height="480" loading="lazy" />
+      </div>
+      <div class="pista pista--mar">
+        <div class="container"><h3>Marítimo</h3><p>O melhor custo-benefício para grandes volumes.</p></div>
+        <img src="images/navio.svg" alt="" width="1620" height="380" loading="lazy" />
+      </div>
+      <div class="pista pista--estrada">
+        <div class="container"><h3>Rodoviário</h3><p>Porta a porta, com integração pelas fronteiras terrestres.</p></div>
+        <img src="images/caminhao.svg" alt="" width="520" height="130" loading="lazy" />
+      </div>
+      <div class="pista pista--trilho">
+        <div class="container"><h3>Ferroviário</h3><p>Baixo custo em rotas e volumes específicos.</p></div>
+        <img src="images/trem.svg" alt="" width="1200" height="124" loading="lazy" />
+      </div>
+    </section>
+
+    <!-- ===================== MERCADOS =====================
+         Cada país é um botão com data-pais (código ISO) + um <path> de mesmo
+         código no mapa. O mapa vem do Natural Earth (domínio público). -->
+    <section class="secao mercados" id="mercados">
+      <div class="container">
+        <div class="mercados__topo">
+          <h2>Conectamos o Brasil a 30&nbsp;países em cinco continentes</h2>
+          <p>Escolha um país para ver a rota e perguntar sobre ele.</p>
+        </div>
+      </div>
+      <div class="mapa">
+        <svg viewBox="40 4 1130 516" role="img" aria-label="Mapa-múndi com rotas saindo de Manaus para os 30 países atendidos">
+          <path class="mapa__terra" d="M629.1,407.8L628.8,422L626.4,423.8L620.7,423L619.4,420.4L617.5,422.7L614,417.9L612.8,413.8L612.4,408.8L611.4,405.6L610.8,397.7L608,392.8L604.8,385.1L602.6,381.5L602.4,378.6L602.5,373.1L603.2,372.3L605.1,363.9L608,360.3L609.4,354.6L606.6,346.9L607.9,344.3L604.3,335.5L606.9,334.6L604,334.2L604.8,331.6L606.9,329.9L603.4,331.3L600.4,327.1L594.3,319.3L592.7,314.7L594.3,313.4L595.3,308L596,303.1L596.5,300.1L595.2,297.4L591.9,293.7L583.6,295.5L581.3,291.2L577.1,287.3L572.4,287.4L568.8,288L567.3,288.5L556.7,293.6L553,292.4L553.1,292.2L553.3,292.2L544.9,292.4L538.2,295.2L533,292.5L529.2,288.6L525.1,285.4L521.9,283.5L519.8,280.3L519.3,277.1L518.1,273.7L515.7,272.5L513.7,269.8L512.5,265.9L511.2,266.6L508.3,264.3L508.2,261.6L508.9,259.6L507,255.5L509.3,250.9L511,244.2L511.2,240.5L509.9,237.2L511,233.9L509,230.5L508.4,231.6L508.7,229.2L512.7,219.8L515.7,217.1L518,210.5L520.8,208.6L523.1,204L528.1,202.2L531.3,199.6L534.1,195.5L533.9,190.4L535.9,185.9L538.1,183.6L543.6,180.5L547.1,173.5L550.4,175.4L558.5,176.1L569.6,170.6L577.5,169.2L582.6,170L585.9,168.4L592.5,169L595.9,167.5L598.2,169.8L600.4,169.3L598.5,171.4L600.4,175.6L597.1,179.6L597.3,181L601.6,183.6L604.1,184.8L607.2,184.6L613.2,186.6L614.3,189.5L616.3,191L620.2,191.7L625.3,194.8L627.8,194L629.1,191.7L628.3,188.9L629.7,186.5L633.6,184.5L638.3,185.8L638.9,187.3L643.4,188.1L644.9,189.5L651.6,190.6L657.2,192.6L661.6,190.3L665.2,190.3L667.1,191.7L673.7,190.8L673.9,191.2L674.5,189.8L676.2,184L678.5,178L677.8,173L678,169.1L676.1,170.4L673.5,169.6L670.9,171.9L668.1,172.5L663.4,169.6L661.2,169.3L660.5,171.7L658.4,172L656.2,170L651.4,168.1L650.3,165L647.4,163.8L649.8,163.3L648.4,159.9L646.6,159.3L648.3,155.7L655.4,155.6L657.8,154.4L656,152.5L662,152.9L665,150.5L668.2,149.4L676.5,150.7L678,152.3L683.8,153.6L687,152.9L689.6,153.5L693.2,151.4L692.6,147L687.7,144.1L683.5,140.8L677,137.6L679.9,136.6L680.4,134.2L682.1,133.9L679.7,131.8L684,130.1L680.8,130.1L673.9,131.9L671.2,133.5L671.8,135.3L673.7,137.6L669,140.4L667.7,137.7L664.4,136.5L667.5,133.9L662,133L664.2,131.9L659,132.2L656.1,137.1L654.3,139L653.1,142.8L650.1,147.7L651.9,149.6L654.4,153.4L650.5,153.4L648.4,154.8L646.1,154.4L643.2,153.4L639.1,154.3L637.8,156.4L635.7,155.3L635.6,157.1L637.9,159.9L635.8,161.5L640.2,163.9L640.5,166L637.3,165.4L637.3,168.7L635.5,170.7L634,169.8L631.5,165.5L633.5,163.6L637,165.1L635.4,163.2L631.3,163.4L627.7,158.3L625.6,154.6L625.4,150L622.9,147.8L622.6,147.4L620.2,146.1L620,145.9L614.2,138.9L617.7,137L624.1,138.5L623.6,134.5L627.6,133.8L630,133.3L633.4,127.7L635.1,126.9L632.8,125.2L628,124.7L626.3,126.2L620,127.6L618.2,126.7L616.4,127.6L615.1,131L616.4,132.4L613.8,133.5L613,136.3L607.7,136.1L608.1,135.8L608,132.3L604.1,131.6L603.5,130.1L598.4,131L596.8,132.9L594.8,132.4L593.9,134.9L592.2,132.6L590.4,134.5L588.1,134.5L587.4,132.7L585.3,132.6L590,128.2L592.9,127.6L595.6,128.5L598,129.3L603.6,127.7L606,128.7L605.4,126.1L608.3,123.8L610.9,124.4L611.7,123L617.5,124.4L622.9,121L625.7,122.2L631.2,121.4L633.9,122.7L634.1,120.9L638.1,116L636.5,113.5L635.1,110.8L636.9,109.3L635.6,104.6L633.4,103.1L624.4,102.7L628,99.7L628.1,99.8L628.9,99.8L628.2,96.9L628.1,94.2L629.8,91.5L632.1,90.9L635.3,93.6L637.3,92.4L636.9,90.4L637.4,88.7L635.3,88.7L634.3,85.7L639.7,84.1L646.6,84.7L649.5,82.9L647.6,80.5L645.7,81L639.9,81.7L632.7,83.5L631.5,81.5L628.4,80.8L628.6,77.3L627,73.7L628.1,71.7L630.1,71.4L635.6,66.3L637.5,66.1L637.5,64L634.3,62.9L632.9,60.6L633.5,59.5L632,57.4L632.3,55.7L630,54.3L624.4,52.2L626.8,51.4L629,53.2L632.6,52.9L635.4,53.6L637.4,52.3L639,49.3L642.4,48.8L645.7,50.1L645.5,52.2L650,49.7L652.7,49.2L655.2,49.8L653.9,50.7L662.8,51.6L669.9,54.4L676.8,56.5L678.1,58.2L676.5,60.7L671.2,62L663.5,60.9L653.8,58.3L661.9,62.7L661.2,64.3L662.8,67.1L667.1,69L670,69.6L671.1,67.9L667,66.1L667.8,65L675.7,67L677.4,66.4L675.2,63.6L680.8,60.5L683.5,60.8L686.1,62.2L686.6,60L684.6,58.3L684.5,54.5L682.4,53.6L688.8,54L691.3,56.1L688.4,56.4L687.2,57.7L690.3,59.4L694.5,59L694.6,56.9L701.5,54.4L708.4,52.3L709.3,54.1L711,54.7L714.4,53.4L717.3,53.7L721.7,52.3L722.4,54.1L726.5,52.3L723.9,50.3L725.7,49.5L731.8,50.1L742,52.7L746.2,54.5L747.3,52.4L743.7,50.7L740.5,50.1L740.3,46.6L738.6,44.9L741.4,43.6L742,40.5L743.1,39.8L747.6,39.7L751.2,40.4L751.6,42.3L750.7,44.3L752.9,45.3L753.9,48.1L756.4,52.7L759,53.7L759,56L756.4,59.7L754.6,60.5L752,59.4L750.6,60.3L758.1,61.4L761.9,58.9L763.3,56.3L761.4,53.1L765.8,52.3L768.6,54L769.4,56.3L770.8,54.7L768.9,52.6L764.3,51.5L759.3,51.9L757.4,50L758.1,47.1L753.7,44.4L754.6,43.1L757.3,42.1L755.8,40L759,41.7L759.4,44.7L765.3,45.3L766.7,44.9L761.4,43.9L760.3,42.9L765.6,42.7L763.4,42L767.9,41.4L774,43.4L777.7,43.4L776.9,45L777.9,47.3L779.2,46.1L780.4,48.1L781.6,47.2L779.2,45.5L779.4,43.9L774.9,41.8L771.1,41.1L768.7,37.7L775.7,37.4L782.7,36.6L781.6,37.9L784.5,37.5L784.2,36.7L779.3,34.3L781.3,34.2L782.9,32.8L788,31.4L795.4,30.7L793.6,30L800.9,30L802.3,30.5L806.6,29.5L806.4,28.8L811.1,28.6L810.4,27.3L813.8,25.4L815.6,25.1L821.2,26.1L817.6,26.9L825.6,27.5L824.3,28.7L827.5,28.1L834.7,28.1L841.1,29.5L844.2,31.9L843.5,33.2L837.8,35.3L835.4,37.3L831.4,38.5L835.5,38.9L841.7,37.2L839,37.2L839.6,36.3L844.9,37.2L845.9,36.4L847.9,38L852.6,37.2L860.4,37.6L861.3,38.7L865.2,39.5L873.6,39.6L872.4,37.8L874.4,37.1L880.8,38.4L881.4,37.7L886.9,38.8L889.2,40.4L887.6,40.9L890.7,41.6L890.2,42.3L886.4,41.2L894.9,45.4L899.4,46.6L899.8,42.8L902.9,44.2L906.4,44.6L908.6,43.8L914.7,45.1L914.3,44L919.2,44.2L915.1,42.1L915.1,41L918.5,40.7L916.6,39.8L931.6,41.2L927.1,41.8L931,41.9L932.7,43.4L934.8,41.5L940.5,42.1L940.6,43.2L948.5,44.9L952.3,46.3L959.9,45.5L965.4,45.7L969.5,46.5L972.8,48L974.2,49.7L979.9,51L981.1,50.2L993,50.6L994,49.9L1002.5,53L1005,52.1L1000.8,50.2L999.8,48.7L1008.8,49.4L1013.8,49.3L1023.6,51L1027.6,52.2L1028.1,52.3L1045,56.6L1047.6,57.7L1050.3,60.1L1052.8,61.1L1052,59.6L1049.6,58.5L1057.1,59.1L1064.2,61.7L1065.3,63.5L1061.8,64.1L1063.5,65.4L1062.1,66L1064.3,68L1054.1,65.6L1051.7,64L1048.6,63.5L1045.8,64L1040.5,61.1L1040,62.2L1043,63.9L1043,65.4L1042.7,65.5L1040.8,67L1033,65.7L1036,66.9L1040.9,67.8L1050.6,73.5L1050.7,74.8L1044.8,73.8L1038.1,76.9L1037,79.2L1034.2,81.3L1035.1,83L1029.9,80.8L1024.7,81.8L1024.4,83.3L1022.5,81.2L1020.3,82.5L1016.6,83.5L1017.9,85.3L1017.4,88.4L1020.4,90.8L1022.4,90.7L1024.2,94.2L1027.4,96.3L1024.3,96.8L1025.4,99.5L1028.3,101.7L1025.1,102.4L1024.6,105.2L1026.9,107.6L1023.5,108.5L1024.9,112.5L1023.2,115.6L1016,108.1L1008,99.5L1005.5,94.6L1006,91.9L1004.7,90.9L1007.8,89.9L1010.9,81.4L1013.9,79.7L1010.8,74.9L1013.3,74.2L1009.6,73.5L1007.6,74L1009.2,76.6L1008,77.1L1006.5,80.2L1003.2,79.5L1002,76.6L998.2,76.2L994.3,76.6L991.9,81.5L992.1,84.5L995.9,85.7L990.9,85.6L990.4,86.6L986.3,86.8L987.9,85.6L984.9,84.5L979.1,83.7L974.7,85.5L971.3,84.9L962.6,85.1L960.4,86.4L958.2,91.1L956.3,93.7L955.7,96.6L951.7,101L954.3,102.3L956.8,102.1L958.9,103.9L961.4,104.6L960.5,105.9L963.8,105.1L963,103.2L965.9,103.4L973.4,107.4L974.7,110.4L976.1,111.1L976,114.6L979.2,120.7L980.5,124.7L978.9,130.2L978.8,134.9L976.1,140.4L975.5,143.7L971,146.8L965.9,144.7L964.2,148.4L962.4,150.6L963.6,153.9L958.8,158L959.1,160.2L963.1,162.5L962.5,163.7L959.4,164L958.9,165.8L955.9,165L955,166L952.4,164.4L953.5,162.3L952.4,159L948.6,157.2L952.2,153.7L953.5,150.3L958,151.9L956.7,149.6L959.3,149.4L960.9,147.7L960.6,145.7L963.3,147.5L964,144.2L960.7,138.4L962.3,136.8L966.1,137.9L966.5,133.3L965.3,129.3L966.2,127.8L963.5,125.3L959.6,127.6L955.2,127.8L951.5,123.5L947.3,121.5L942.6,120.8L936.3,115.1L931.9,110.3L928.6,107.9L921.7,106.1L914.8,107L913.2,108.9L915.3,109.7L916.5,111.9L915.5,113.2L915.1,117.7L916.1,118.9L913,121L909,119.8L909,126.9L914.8,128L917.6,126.7L922.7,129.9L923.7,132L919.3,131.5L914.8,133.1L913.6,136.3L910.2,136.7L908.4,139L902.9,137.8L902.4,140.5L905,143L902.8,144.4L901.8,146.5L899.3,147.8L891.4,148.4L887.4,150.5L882.8,150.5L876.9,148.7L875.8,147.7L861.7,146.5L859.3,146.7L854.2,140.8L848.3,138.4L839.6,137.3L837.4,130.6L834.8,127.9L830.6,126.7L826.7,124.6L825.5,122.3L824.1,122.6L822.6,124.7L820.4,125.2L821.5,129.5L819.4,131.1L814.3,129.8L813.5,135.8L814.5,137.6L811.9,136.7L807.4,138L811.5,145.1L810.1,147L810.7,148.8L805.9,151.9L805.4,153.1L801.5,153.4L800.9,155.5L798.1,154.9L793.7,157L793.1,159.3L794.3,162.6L797.3,162.9L799.3,167.3L798.7,167.9L797.8,168.7L802.2,170.1L803.8,173.3L805.8,174L807.1,176.1L803.4,178.4L798.8,177.4L797.6,179.1L798.9,183.3L801.5,186.1L803.8,187.1L801.6,189.3L802.4,191.9L799.1,196.2L798.1,199.7L796.5,200.8L795.4,203.8L792.3,204.8L790.7,203.6L788.3,208.3L790.7,209.6L794.5,217.7L790.3,218.6L787.1,218.2L785.5,219.8L783.9,220L781.8,216.3L780.3,215.9L779.1,213.1L773.5,214.6L763.6,214.6L755.3,213.7L749.6,212.3L748,208L745.9,206.8L741.4,209.3L737.6,208.6L733.3,205.2L729.2,203.2L724.6,195.2L721.3,194.7L719.8,196.1L718,196L720,201.6L721.4,204.8L725.5,208.2L725.9,211L728.8,216.2L728.5,213.6L729.9,210.9L731.3,214.8L730.4,216.9L731.5,218.1L735.1,223.4L743.7,224.3L745,215.9L746.9,215.4L749.9,219.5L754.4,220.6L758.9,226.1L755.2,233.2L753.9,232.5L752.9,236.3L753.4,238.6L749.7,240.2L748.6,242.7L746.1,243.1L744.9,246.2L741.6,246.3L738.5,247.7L736.1,249.1L735.8,251.6L726.6,255.5L724.4,257.8L714.6,260.5L712.6,262.5L709,263.3L707.4,262.5L704.5,251.6L704.7,248.8L702.8,244.7L701,242.9L697.4,235.7L693.5,232.7L691.7,229.7L691.1,224L688.5,219.6L686,218.1L684.5,214.2L677.6,203.6L675.8,203.1L676.6,198.4L676.6,197.7L676.4,198L674.6,204.6L671.3,201.5L668.8,196L668.2,197.4L670.2,201.5L672.4,204.1L674,208.9L679.6,219.5L680.3,223.3L684.3,227L685.5,230.1L685.9,236.4L686.8,239.3L690.6,242.5L693.2,250.5L694.9,253.6L699.6,255.6L703.8,261L706.3,263L707.3,265L704.8,267.4L706.8,267.6L710.7,271.8L715.4,270.2L717.9,270.5L720.6,268.9L725.7,268.6L729.6,267.5L731.8,265.8L733.3,266.3L732.2,275.6L727.5,285L726.6,288.2L723.1,294.7L716.8,302.5L711.1,306.6L703.3,315.8L701.8,318.5L697.4,322.4L697,324.5L694,330.1L692.7,336.4L694.8,339.5L694,344.6L695.5,350.2L697.7,352.4L697.9,360.8L697.4,371.7L694.9,375.5L692.4,377.5L686.2,380.5L683,384.6L678.4,388.5L678.3,392.4L679.9,400.7L678.2,406.9L672.3,409.7L669.7,412.5L670.5,415.8L668,415.8L667.4,417.6L664.6,416.8L663.8,414.1L665.9,411.5L667.6,412.4L668,406.6L666,398.6L659.8,397.8L656,399.7L651.9,403.6L651.3,405.7L648.3,407.7L647.1,411L644.4,411.8L639.7,409.7L637.6,412.8L634.3,415.8L631.4,415.8L631.6,412.2ZM595.8,130.2L595.6,129.4L595.8,130.2ZM677.7,186.6L675.9,187.5L677.7,190.2ZM704.1,158.5L708.5,161.5L707.2,159.6L704,158.3ZM726.6,150.3L726.3,146.6L722.1,145L718.6,139.5L721.1,136.7L726.5,136.8L725.1,135.9L725.7,133.5L724.6,130.6L722.2,131.1L719.3,130L714,133L709.3,135.8L707.5,139.4L709.7,141.9L710.6,145.5L714.6,150.1L717,153.2L720.9,156.1L718.4,156.4L717.2,163.2L718.3,166.2L721.6,167.2L725,169.8L728.4,170.2L733.9,169.5L733.4,167.4L732.5,161.6L730,160L730.7,157.5L728.9,157.5L728.4,153.2L731.1,154.6L733.9,153.8L730.5,149.2L727.9,149.6L728,152.5ZM904.5,266.8L900.2,263L897.3,262.9L897.4,260.2L894.3,260.5L894.6,265L892.4,272.2L893.5,276.5L894.6,276.1L896.7,280.1L897.4,284.3L901,285.5L903.1,287.9L899.9,290.3L899.6,287.9L896.5,287.2L892.7,281.6L889.8,279L890.9,272.7L890,270.8L890.6,267.3L889.6,261.2L886.4,254.6L885.4,248L882.6,245.1L881.8,248L875.6,250.6L874.1,250.2L874.6,244.2L872.4,239.2L870.2,237.2L871.8,236.9L865.6,231.7L861.7,223.6L860.1,224.7L858.7,222.6L859.1,226L855.4,228.1L854.2,226.6L851.7,220.5L851.9,218.2L849.4,216.8L851.3,213.4L848.8,211.9L849.8,209.5L854.4,211.7L854.9,214.2L862.1,214.7L863.3,215.3L860.2,220.9L862.1,223.2L863.7,220.5L865.8,227.1L867,227L867.7,222.6L866.9,219.1L869.7,219.7L871.5,211.3L871.1,209.1L873.6,206.7L876.8,207.2L876.9,202.9L877.8,201.8L880.5,205.4L881.7,205.4L882.9,212.1L881.6,213L880.3,217.3L881,219.7L884.8,218.9L885.5,222.4L887.1,222.7L887.2,226.5L889.6,226.9L891,229.1L893.9,228.7L896.1,230.3L895.1,225.2L896.6,225.5L902.3,224.9L906.2,221.8L908.3,223.4L911.5,224L911.7,227.1L916.2,228.9L914,231.1L912.4,230.9L912.3,233.6L910.7,235L910.1,238.7L916.3,246.8L919.4,248.9L922.5,252.6L924.8,258.5L924.7,268.3L917.8,273L916.6,275.1L911.5,278.8L912.2,273.8L909.9,271.8L905.5,269.9ZM383.1,291.3L382.1,292.7L383.5,298.2L381.3,303L380.1,302L376.3,303.1L375.1,304.5L373,304.2L365.9,306.7L363.4,301.6L365,296.8L363.2,294.6L363.7,292.4L361.2,291.9L360.2,294.5L352.5,296.9L347.5,295.7L349.4,298.2L349.9,302.3L352.1,302.7L349.6,305.8L344.8,309.3L342.3,309.1L340.4,307.3L339.4,302.8L337.3,300.8L339.1,298.8L337.4,294.6L338.6,287.9L332.4,288.4L330.3,285.2L324.3,285L322.5,283L322.8,279.7L321.7,276.9L319.9,276.4L321.9,271.5L325.2,267L327.4,266.2L325.2,268L326.1,270.6L324.2,274.1L325.4,277L327.7,274.6L326.6,269.7L332.9,267.7L336.9,268.9L337.5,271.5L343.9,271L345.1,272.4L348.4,273L351.7,271.3L354.9,271.4L356.7,274.3L359.1,273.8L361.7,275.9L359.8,279.6L364.1,279L366.7,280.9L373,288.2L373,290.6L373.8,288.9L377.2,289.6L380.9,288.9L383.5,289.6ZM397.1,442.6L396.3,445.1L393.2,447.2L389.3,447.1L385.7,445.3L383.6,445.4L381.4,443.3L380.9,437.7L381.2,428.8L383.6,428.5L386.9,432.3L388.2,431.5L394.7,436.1L397.2,438.7L396.2,440.4ZM347,240.8L347.3,242.6L343.3,242.5L343.6,240.6ZM978.3,346.5L981.4,344.8L986.4,344.5L978.6,348.7L976.3,351.1L973.6,351.8L975.3,348L976.7,347.4ZM957.9,224.6L957.9,227.3L954.4,222.5L954.2,220.6L956,215.2L958.9,215.5L958.7,222.4ZM828.9,274.1L831.4,275.9L835.7,283.9L835,287.2L832,288.9L829.9,288.3L828.3,280.9L829.3,276.9ZM687.5,16.2L690.9,16.9L685,17.7L682.5,18.4L680,17.9ZM733.8,29.5L719.9,32.3L715.5,34.8L711.7,38.3L705.2,38.3L703.5,37L705.4,36.4L709.1,32.2L710.9,32.2L713.3,30.7L718,30L718.3,29.4L722.5,29.5L725.8,29.1L732.1,27.2L734.5,27.4L736,28.5ZM707.7,38.5L710.5,38.8L708.7,41.1L709.1,42.8L711.6,44.7L716.2,46.7L715.2,47.1L708.7,46.8L705.5,46.2L707.2,45.4L704.8,44.1L701,44.2L699.9,42.4L701.4,42.2L703.4,39.7L703,38.7ZM790,15.9L793.7,16.6L793.7,18.1L786.8,18.7L780.7,17.8L783.5,16.6L782.6,16.1L787.9,15.3ZM795,18.3L796,19.4L797.3,18.6L801.4,19.3L802.3,22L798,22L791.1,21.2L789,20.4L786.2,20.1L789.1,18.5ZM809.1,20.8L809.1,21.9L811.2,21.1L815.4,22L816.6,22.9L813.6,23.6L803.9,24.2L805.4,20.9L807.3,20.3ZM905.6,30.7L907.5,31.3L908,29.8L918.7,31.5L917.6,33.1L914,32.8L907.1,34.3L901.1,32.9L899.3,31L901.7,29.6ZM923.1,32.1L926.9,32L931.5,32.6L933.8,33.4L931.9,33.9L928.1,33.8L922.2,32.6ZM974.3,103L978.7,107.3L981.1,111.4L987.3,118.1L993,123.6L989.2,121.8L987.7,122.2L989.3,127.7L994,132.1L991.6,131.6L991.7,134.6L989.8,132.5L987.6,126.6L985,123.9L984,120.8L979.6,113.9L977.8,112.7L974.3,106.8L976,106.4ZM1018,44.1L1022.1,44.1L1025.3,45.6L1020.2,45.8L1019.9,45.9L1017.8,46.4L1016.5,45.1L1017.8,44.1ZM699.3,51.7L695.6,53.2L694.5,51.1L696.4,50.6ZM717,16.8L714.9,16.5L720.3,15.7L721.2,16.2ZM714.1,16.5L712.2,17.6L708.3,17.4L708.4,16.5ZM697.1,15.8L704.2,16.6L699.9,17L696,16.5ZM917,36.6L920.9,37.7L922.3,38.7L913.9,37.9L914.4,36.7ZM724.2,49.2L724.4,49.9L720.5,49.4L719.9,47.5ZM961.1,240.1L965.1,240.9L965.1,243.8L966.6,245.9L965.9,249.5L964,252.8L965.8,257.3L968.1,256.7L971,257.7L973.5,262.1L971.4,261.7L968.2,258.4L969.2,260.9L965.9,258.2L962.2,258.7L962.8,255.5L959.9,254.7L958.3,249L960.2,249.4L959.2,243.9L959.5,240.5ZM953.2,279.4L958.3,272.1L959.5,268.2L960.4,271.3L957.6,273.7L956.7,276.3ZM969.3,267.2L971.6,267.5L970.5,270.2L968.1,271.7L968,267.1ZM972.3,277L970.3,275.4L971.2,270L973.2,270.4ZM978,263.7L980.1,268.9L978.6,269L974.9,263.5ZM962.6,260L965.5,261.3L964.9,264.9L961.6,259.8ZM981.8,276L983,277.9L984.3,284L983.1,285.6L981.8,283.7L980.5,285.8L981.6,288.9L980.4,290.3L976.7,288L976.4,283.5L973.9,281.9L970.6,282.4L969,285.1L969.4,281.9L973.5,278.4L974.7,280.9L980.2,277.2L980.1,274.4ZM345.7,400.2L345.9,404.9L342.5,408L344.6,416.5L343.1,417L340.9,425.4L342,429.5L341,434.2L344.9,440.8L345.6,444.5L344.7,448.7L345.6,451.6L344,453.4L344.9,458.2L346.6,461.9L345.4,462.9L345.8,469.5L347.9,474.9L347.8,478.3L350.4,481.9L350.7,485.2L353,486.8L352.3,488.1L353.8,492.4L353.1,496.8L354.2,498.7L353.3,502.2L353.4,505.3L355.3,507.6L357,507.1L358.7,510.5L360.7,512.2L366.4,512.3L371.3,513.6L368.8,513L365.1,515.1L366.1,518.8L362.5,518.2L363.4,515.1L361.1,516.9L355.7,514.6L354.1,512.7L357.4,512.7L353.7,511.1L354,509.8L349.6,507.3L350.7,504.7L348.7,499.5L346.5,496.2L347.2,494.2L343.5,492L342.8,489.3L345.3,488.9L346,490.3L347.6,487.3L346.7,485.9L348.1,483.8L345.9,482.8L346.1,480.7L344.6,473.2L341.5,473.5L340,471.1L340.1,463.8L337.1,457.9L338,455.9L338.2,449.7L339,447.8L339.4,442.2L339,437.3L336.7,431L337.1,426.7L335.8,423.9L336.5,421.8L336.6,409.3L334.9,401.1L335.6,395L334.4,388.1L332.9,382.8L328.7,378.8L316.2,371.5L311.3,365.5L311.9,364.2L307.8,357L306.3,355.6L300.9,343.7L296.9,337.6L293.4,335.4L294.2,334.2L292.7,328.7L295.7,325.1L297.7,321.9L295.8,322.4L294.2,320L293.7,316.2L296.2,312L296.4,309L300.5,306.4L308.3,311.1L309,310.3L312.4,312.4L314,312.8L317.8,316.8L319.6,320.8L322.1,321.4L327,320.6L329.9,322.6L327.7,326.6L330.3,328.3L327.6,328.1L320.7,331.8L320.1,336.9L317.4,341.1L321.1,346.7L320.5,348.3L323.2,348.7L324,350.6L327.1,350.4L329.3,348.4L329.4,354.5L332.9,354.3L336.8,354.5L342.1,350.5L346.5,349.5L346.9,355.4L350.4,360L354.9,360.9L359.4,364.2L363.7,365.2L365.7,374.8L371.1,375L371.9,378.5L373.8,379.6L375,382.6L373.8,389.9L373.6,388.5L370.4,386.5L367.4,386.5L361.9,387.9L360.6,391.4L360.2,397.9L355.8,397.3L355.1,400.2L353.8,397.9L348.3,396.2ZM1069.3,328.6L1070.9,328.7L1069.9,332.7L1063.9,336.2L1061.3,336.3L1057.2,333.4L1065.9,332.9ZM1033.1,322.1L1044.8,326.9L1048.7,330.6L1048.5,332.8L1055.2,336.4L1052.8,337.9L1052.8,340.5L1055.7,343.3L1056.9,346.9L1061.2,349.3L1060.8,350.6L1063.3,351.6L1062,353.1L1060.2,351.9L1053.8,350.8L1050.6,346.8L1048.8,343.2L1043.9,341.2L1038.9,344.1L1039.6,346.6L1037.1,348L1031.6,347.2L1028.5,343.2L1024.9,343.4L1025.8,341.3L1024.4,338.8L1022.9,333.1L1016.2,329.5L1013.6,329.2L1008.6,325L1006.2,327.8L1005.6,324.7L1003.1,322.8L1008.6,321.8L1009.7,320.1L1004.3,320.6L1003.1,318L1000,317.5L1000.8,315.3L1005.4,313.4L1009.9,314.9L1010.4,320.5L1013.3,324.8L1014.7,324.9L1017.9,320.8L1022.6,317.7L1029.2,321.1ZM1082.2,337.8L1080.1,337.9L1078.5,335L1079.6,333.7ZM289.4,275.1L288,280.9L285.7,277.1L282.5,274.8L279.4,273.8L279.3,269.3L273.7,262.2L274.8,261.9L273.4,260.3L269.8,260.7L266,259L262.6,258.3L259.3,255.9L259.8,252.9L261.7,250L265.9,250L266.2,248.7L263.4,245.4L265.1,243.2L271.1,243.2L274.3,240.7L274.7,242L273.2,247.8L270.9,250.7L273,251.3L275.1,250.6L279.2,251.1L281.2,250.2L286.2,250.9L289.4,254.1L287.1,263.1L286.3,269.9ZM1095.6,471.7L1099.9,470.7L1098.1,473.5L1089.6,479.7L1089.4,481.7L1083.9,482.7L1077.8,488.6L1072.6,491.8L1068.6,492L1067.5,490.5L1064.7,490.5L1065,489L1068.2,486.4L1074.7,482.5L1076.3,482.1L1086,477.2L1089.5,473.7L1095.9,468.8ZM1109.2,447.2L1111.9,448.4L1111.4,452.5L1110.1,454.6L1112.6,457.5L1115.8,459L1118.8,457.4L1120.2,457.9L1114.9,463.9L1113.7,463.3L1104.6,471.5L1101.6,473L1100.3,471.8L1104.4,467.9L1102.1,464.9L1102.4,463.6L1105.7,462.1L1108.8,458.3L1109.1,453.3L1108.3,448.3ZM847.6,204.2L848.4,209.8L846,210.1L839.3,208.6L834.9,205.7L832.4,206.1L827.5,204.2L821.2,200.5L822,196.3L823.3,195.3L826.5,194.7L832.2,199.1L833.8,199L837.7,202.5L840.6,204ZM727.5,360L728.8,362.4L730.2,371.4L729.1,373.6L727.4,372.1L727.5,376.9L725.9,382.8L720.2,398.5L717.1,407.8L715.6,409.2L710.2,410.8L706.9,408.6L705.9,406.2L706.2,402.9L705.1,397.2L709.3,388.9L708.4,379.2L710.2,374.6L716.4,372.7L721.4,368.5L722.4,364.5L725,363.2L725,360.1ZM656.6,428.5L654.2,430.6L652.2,429.3L651.3,426.8L653.6,423.9L656.5,422.6L658.8,425.2ZM1000.6,141.4L1003.9,142.1L1007.6,145L1004,145.8L1002.9,149.5L997.6,147.3L993.4,148.2L997,150.3L994.6,151.7L991.5,147L991.8,144.5L994.8,144.9L992.1,136.1ZM979,181.9L981.7,183.3L982.3,190.5L980.7,192L978.8,190.9L977.8,187.8L978.6,185.8L977.1,183.9L975.8,185.3L974.4,183.4L977.9,180.9ZM988.1,179.4L989.9,181.1L988.9,183.3L986.8,182.3L984.7,185.2L983.1,182.6L983.5,180.4ZM998,151.9L1003.1,158L1004.1,160.6L1003,165.1L1004.7,168.8L1004.4,170.7L1006.4,173.7L1004.6,176.9L1002,175.4L1001.8,178L1000.2,176.2L999.7,178.1L995.3,177.3L994,182.1L992.5,182.1L988.6,177.4L984.2,179.2L977.6,180.5L981.8,174.5L988.5,173.6L990.5,174.6L991.8,169.8L996.1,167.9L998,164.4L997.8,159.5L996,157.5L995.7,152.5L998.5,153.8ZM310.5,240.7L313.3,241.9L310.3,243.6L307.3,240.8ZM916.8,318.4L918.8,323.8L916.5,322.9L915.9,320.4L913.7,319.9L915.2,317.9ZM884.6,291.8L887.8,291.8L890.8,296.2L895.6,299.7L899.6,304.5L900.1,303.3L904.9,309L907.8,310L909.1,315.4L911.2,316L911.7,319L915.2,321.6L916.7,324L916,325.9L915.6,333.9L911.5,334.8L909.1,331.6L904.9,328L899.4,320.3L897.7,315.2L893.9,310.6L891.8,304.7L888.9,302.9L886.4,298.2L881.4,293.6L880.4,290.5ZM971.3,345.2L967.5,346.3L961.7,346.2L964.2,343.8L967.1,345.1ZM961.9,348.2L964.4,350.7L963,351.7L959.1,348.2ZM956.3,344.1L959.2,345.4L952.2,347.1L951.6,344.9ZM979.6,308.2L978.1,310.2L964.9,310L963.4,312.8L965.5,317.3L968.4,315.3L974.6,314.5L967.8,319.5L971.2,324.3L970.6,326L972.7,328.8L969.3,330.7L968.4,327.8L966.2,325.7L966.7,322.6L964,323.8L964.6,326.3L964.2,333.6L960.8,332.9L961.8,327.6L959.4,325.1L959.2,322.7L961,319.4L962.4,312.3L964.4,308.2L966.3,307L973,308.7L976.1,308.8L979.9,305.4ZM920.7,335.2L923.7,336.2L924.9,338.2L930.7,338.8L931.8,337L937.7,338.7L938.4,341.1L942.6,341.4L944.1,345.8L939.8,344L937.8,344.4L931,343.4L928.6,342.2L923.9,342.1L917.4,340.4L917.7,339.2L914.3,338.2L916.4,334.8ZM928.7,304.2L928.8,305.8L931.7,308.7L935.9,308.1L939.8,306L942.1,307.2L945.1,306.3L945.9,303.3L948,300.3L949.4,295.2L955,295.9L955.7,297.8L953.7,298L956.8,303.1L955.9,304.2L959.9,308.2L956.3,307.8L955.1,311.1L955.2,314.8L950.9,318.9L951.7,321.7L949.6,325.9L945.4,328.1L944.9,325L942.5,325.3L940,323.3L938.5,325.1L935.9,325.6L935.9,323.8L930.9,323.5L930,317.4L927.6,314.8L926.5,310.6L926.9,306.2ZM989.1,308.7L992.3,305.9L990.9,309.2L993,311.2L989.9,310.2L989,312.9L988,307.2L988.7,304.9L990,306.9ZM995.7,323L997.8,323.5L999.1,326.9L995.9,324.8L989.4,324.4L990.5,323ZM1023.8,343.9L1020.9,344.4L1022.2,341.5L1024.8,340.5ZM531.1,61.5L532.7,63L535.7,63.8L535.5,65.5L532.9,67.3L521.2,71L517.2,70.5L514.7,69.2L510.9,69.6L513.9,67.7L512.1,66.3L508,66.1L513.8,65.4L514.2,64.1L511.5,63.6L508.8,64.2L509.7,62L513.1,62L513.4,60.8L515.7,62.1L515.9,64.7L518.5,62.1L525.7,62.4L530.1,60.5ZM328.3,242.3L323.1,241.5L321.3,242.3L320.5,239.9L325.1,240.8L326.7,239.9L325.6,235L329.1,235.8L331.9,235.1L335.8,238.2L339.8,240.1L338.4,241.6L335,240.8L330.8,241.4L329.3,243.9ZM1100.9,390.2L1107.9,397.4L1107,398.5L1102.2,394.3ZM770.8,501.5L774.2,501.3L773,503.7L769.1,503.5ZM1149.8,379.1L1150.4,381.8L1146,381.8L1147.5,379.4ZM1156.2,375.9L1156.1,375.8L1156.2,375.7L1156.2,375.9ZM512.4,9.8L520.6,10.4L520,10.5L507.3,10.9L518,10.9L522.2,10.7L523.3,11.4L529.3,12L523.9,12.8L511.2,13.1L510.5,13.6L514.9,13.4L520.7,13.5L522.3,14.2L525.2,13.5L529.2,13.3L528.9,14.5L524.1,16.2L526.8,15.9L531.6,14.6L537.1,15L541.6,13.9L548.4,14.3L550.5,14.8L543.1,16.7L537.9,17.2L539.6,17.6L537.3,18.2L531.6,18L529.6,19.3L531.4,19.6L531.5,21.1L526.6,22.7L524.1,24.9L526.3,24.6L529.3,25.1L526.5,25.4L527.3,26.2L531.6,26.6L530.8,27.9L525.2,27.6L522.8,28.5L523.6,29.4L526.7,29.6L527.8,32.1L523.6,33L524.3,34.1L526,33.3L526.9,35.4L522.5,36L519.8,35.4L520.4,36.4L524.2,36.8L523.5,37.9L519.3,38.6L514.9,37L508.1,39.1L515.2,38.2L519.4,39.7L518.1,42.2L514.1,41L513.2,39.3L512.6,41.2L518.6,43.4L518.8,47.3L515.8,47.6L512.8,46.9L511.8,45.1L508.8,44L508.8,45.2L506.2,45.9L502.3,45.8L502.4,46.9L500,47.5L506.2,47.7L503.3,48.6L508.6,47.9L516.6,48.6L504.8,53.3L493.8,55.2L489.7,54.1L489.7,55.6L486.8,56.8L483.4,59.8L476.6,62.8L472.3,63.2L474.8,61.1L470.5,63.5L466.3,63.8L467.7,64.5L463.5,65.3L465.2,67.4L463.3,68.2L463.4,69.9L458.2,73.5L454.2,80.2L452.3,82.7L449.4,83.5L445,80.7L446.2,78.7L443,80L439.4,79.9L438,78.4L437.6,75.1L434.3,70.2L435.8,66.9L433.9,68.3L434.5,64L432.5,63.6L434.1,61.4L432.2,61.7L434.7,59.5L432.9,58.4L436.4,54.9L440.1,55.4L441.5,54.5L435.9,54.6L437.2,53.6L440.7,53.8L446.2,49L441.3,48.8L437.5,47.7L437.7,46.4L441,46.6L443.7,47.6L445.1,45.4L441.1,45.2L440.7,43.9L437.3,44.6L435.3,44L436.7,41.2L439.5,39.8L437.3,37.7L438.3,36.6L436.9,35.6L438.5,34.7L434.4,32.1L435.1,31.2L429.3,29.7L424.7,29.2L419.5,29.8L413.1,30L410.9,28.9L414.1,28.2L409.2,27.8L409,26.7L414.7,26.2L419.7,26.4L419.8,25.2L413.2,25.9L406.7,23.9L408.4,22.9L417,21.9L421.4,21.1L424.6,21.1L430,18.4L424.3,18.4L426.3,17.3L432,16.1L435,16.4L435.9,15.5L439.2,15.7L440.9,14.3L444.4,13.7L450,14.9L445.9,13.5L456.6,12.6L459.3,13.8L460.3,12.7L464.1,13.8L467.1,13.7L465,12.4L469.5,12.5L476.3,13.9L478,13.9L479.5,12.6L477.4,11.7L486.4,11.6L476.3,11.4L483.5,10.5L487.2,10.8L489.7,10.3L493.6,11.1L493.2,10.2L495.4,9.9L505.9,9.7ZM440,49.2L440.9,50.7L436.8,51.4L434.1,49.9L436.4,48ZM477.7,13.3L474,12.6L475.5,11.8L478.5,12.5ZM509.4,46L509.2,46.9L502.8,47.5L503.7,46.1ZM298.3,222.5L302.2,222.7L306.2,225.4L308.1,225.6L314,229.8L317.3,230.9L321.6,233.6L318.3,235.1L309.7,235.3L311.8,232.2L309.3,232L307.7,228.9L302,226.7L297.8,226.2L297.8,224.4L295.1,224.3L288.7,227.9L289.6,225.5L293.6,223.2ZM371.2,514.6L374.4,522.7L369.1,522.5L365.5,521.4L367.8,520.9L372.6,521.1L368.5,518.7L370.3,517.7L366.8,516.7L368.5,514ZM343.3,479.6L341.3,479L340.6,473.7L342.3,474.1L343.9,478.1ZM349.1,501.6L350.1,504.8L348.2,503.1L346.9,504L347.5,500ZM859,204.6L861,208.1L853.7,208.7L850.6,207.7L850.5,206.4L852,203.3L858.7,203.9Z" />
+          <path class="mapa__brasil" d="M340.4,307.3L342.3,309.1L344.8,309.3L349.6,305.8L352.1,302.7L349.9,302.3L349.4,298.2L347.5,295.7L352.5,296.9L360.2,294.5L361.2,291.9L363.7,292.4L363.2,294.6L365,296.8L363.4,301.6L365.9,306.7L373,304.2L375.1,304.5L376.3,303.1L380.1,302L381.3,303L386.8,303.6L391.3,296.3L392.8,296.2L395.2,304.9L397,307.5L392.4,312.3L390.2,318.1L393.7,315.6L395.4,319.8L399.3,319.4L403,314.8L405.3,314.4L413.1,317.7L415.2,320.4L414.3,324.1L418.8,321.2L425.7,323.3L430.2,323L435.2,326.3L439.6,330.9L445,331.8L446.1,333.5L447.7,340.1L446.7,346.4L442.8,352.4L441.1,353.7L437.1,361.6L435.6,360.7L434.5,364.4L435.7,373.2L435.3,380.4L433.6,384L433.9,386.5L430.9,392.8L430.2,397.3L427.6,400.7L419.2,401.1L416.8,404L412.4,405.7L409.5,408.6L407.8,411.8L408.4,417.2L408.4,422.5L405.8,425.6L404.7,429.7L401.7,428.9L401.3,432.2L399.9,433.4L399,440.2L397.1,442.6L396.2,440.4L397.2,438.7L394.7,436.1L388.2,431.5L386.9,432.3L383.6,428.5L381.2,428.8L386,421.1L391.4,416.9L390.4,411.2L388,410.9L388.4,404.9L384.6,404.6L382.4,398.2L375.4,397.4L375.3,393.1L373.8,389.9L375,382.6L373.8,379.6L371.9,378.5L371.1,375L365.7,374.8L363.7,365.2L359.4,364.2L354.9,360.9L350.4,360L346.9,355.4L346.5,349.5L342.1,350.5L336.8,354.5L332.9,354.3L329.4,354.5L329.3,348.4L327.1,350.4L324,350.6L323.2,348.7L320.5,348.3L321.1,346.7L317.4,341.1L320.1,336.9L320.7,331.8L327.6,328.1L330.3,328.3L332,316.6L329.8,312.5L329.8,309.8L332.8,309.5L330.5,307.9L330.5,305.4L336.1,305.4L338.4,303.9ZM397.9,312.9L402.1,313.4L400.3,317.7L395,318.9L394.1,315.9L394.5,313.1Z" />
+          <g class="mapa__paises">
+            <path data-pais="us" d="M120.9,71.7L121.1,71.8L120.7,71.9L120.9,71.7ZM1079.3,71.9L1077.5,72.1L1070.9,70.2L1070.9,70.2L1073.4,70L1079.1,71.7L1079.3,71.9ZM117.9,81.5L117.6,83.2L115.7,83.7L113.7,82.1ZM145.3,90.6L146.4,91.5L138.6,93.9L139.9,91.5ZM203.4,97.5L200.5,100.7L198.8,101.6L200.6,97.1L196.7,98.1L199,96.6L198.6,91L197.6,88.6L197.7,85.7L196.3,88.9L191.8,89.1L189.5,86.1L186.4,83.8L180.1,82.5L176.5,82.8L174.5,80.6L172.4,80.4L173.6,78.9L167.1,80.1L166,82.3L153,85.7L155.7,84.3L154.7,83.6L159.3,80.3L162.8,79.3L163.2,78.3L159.5,79.4L146.2,85.9L147.6,86.9L142.7,89.4L140.1,89.9L133.7,92.4L132.3,93.5L125.4,95.6L125,96.4L113.3,99.3L108.6,100.1L112.5,98.2L125.4,94L131,91.6L137.1,86.8L133.9,87.7L132.7,86.7L131.1,88.4L128.9,86.2L124.8,87.6L125.1,85.4L126.8,84.3L126.2,82.9L121.9,83.6L120.6,81L122.6,79.5L122.5,77.1L134.1,71.5L135.3,72.3L140,70.6L142.5,70.7L145,69.6L146,67.2L148.1,65.9L141.8,67.7L140.2,67L136.6,67.4L133.8,67L134,65.1L136.5,64.6L132.9,63.4L142.8,60.9L148,60.2L146,62L150.8,62L154.9,59L150.3,58.2L150.9,56.9L147.1,54.4L150.7,52.7L155.8,52.5L160.5,51L166.5,48.4L169.6,48L176.1,46.2L179.2,46.3L185.3,44.5L188.6,46.4L191.4,46L194.5,47.7L199.7,47.4L202.5,48.3L208.1,49L213.4,48.6L217.3,50.2L186,81.8L190.3,82.6L192,85.6L191.5,86.7L194.6,85.9L196.7,84.3L199.5,83.6L200.8,87.4L201,95ZM196.9,89.4L198,89.4L196.6,92.3L194.1,93.4ZM194.2,89.1L195.6,89.8L194.2,91.8L191.9,92L191.1,90.1ZM194.7,95.9L195.7,96L196,100L194.2,101.8L192.8,97.9ZM54.1,238.6L53.3,235.7L54.6,233.7L57.2,236.6ZM342.7,138L352.2,138L357,134.6L358.9,131.6L362.2,128.7L366,130.1L364.3,135.4L365.6,137.4L364.8,139.3L355.5,142.4L350.4,148.2L353,150.7L343.4,152.3L338.6,154.9L339.1,155.9L335,161L333.4,159.2L333.7,163L331.2,165.1L330.8,160.3L329,164.2L327.8,169.2L329,169.1L328.7,173L326.8,175.2L316.8,181.5L315.1,183.6L307.8,188.6L305.6,192.5L305.5,196.7L306.6,209.3L304.7,214.1L302.1,214.8L298.7,204.3L300.2,200.3L296.8,195.5L292.4,197.2L289.4,194.4L281.6,194.3L278.7,195.3L279.6,196.6L274.5,199.3L271.5,196.6L270.1,197.7L264.9,196.7L262,197.7L257.7,201.2L253.3,203.3L251,206.4L251,211.6L245.1,209.7L244.9,205.5L243.1,202.4L242.7,199.5L240.6,196.7L238.4,196.4L234.3,199.8L231.1,197.2L230.7,193.4L227.3,189.1L221.7,189L221.2,190.8L212.2,190.8L201.7,186.2L202.3,185.4L194.5,186.1L194.5,183.1L192.2,180.3L186.7,178.6L187.1,176.2L185.2,171.4L186.2,169L185.6,165.6L183.9,161.4L185,157.7L184.7,155.3L187.2,151.9L188.6,146.4L191.5,143L197.4,133.6L199.9,125.3L205,126.2L203.8,129.4L206.4,126.6L206.9,123L228.4,120.6L249.2,119.9L269.2,120.6L288.1,123L289.2,123.9L293.8,124.4L297.2,126.5L299.4,125.9L303.8,126.6L306.9,125.5L315,130.8L315.2,132.5L319.6,136.7L318.3,143.5L313.1,149.6L314.8,150.8L319.1,148.7L322.4,148.1L327.2,146L328.7,143.3L334.5,143.3L341.1,138.4Z" />
+            <path data-pais="ca" d="M191.2,103.9L194,103.9L190.7,107.1L188.9,106.2ZM197.9,116.8L202.1,118L202.5,121.3L203.9,122.1L203.1,125.4L199.5,123.8L196.6,118.7L194.7,118.7L194.8,116.4ZM203.4,97.5L201,95L200.8,87.4L199.5,83.6L196.7,84.3L194.6,85.9L191.5,86.7L192,85.6L190.3,82.6L186,81.8L217.3,50.2L221.4,50.6L225.5,52.6L227.7,52.5L229.5,51.3L236.3,50.9L245.4,48.6L247,49L240,50.5L241.7,50.9L252.8,48.2L255.7,51.1L257.7,49.6L260.5,48.7L258.2,50.9L260.3,51L263.1,49.6L267.8,50.1L273.2,52.1L277.7,52.8L279.2,52.4L281.8,54.2L276.6,55.9L280.5,56.6L287.7,56.3L290.5,55.6L293.3,56.9L293.3,59.8L295.1,59.3L295.3,56.5L296.5,55.4L300.5,54.9L303,53.8L294.9,54.6L296.8,53.6L303.1,52.5L305.7,55.5L307.8,55.2L311.6,56.6L314.8,56.1L318.1,56.5L320.9,55.9L320.7,54.4L324.4,54.1L324.9,55.4L327.2,54.7L324.4,57.2L326.7,58L326.8,56.4L334.1,53.5L332.4,52.6L334.5,50.8L330.9,49.6L330.9,48L333.2,47.2L332.1,46.4L333.7,44.9L340,42.7L342.2,45L341.7,48.9L338.5,50.1L344,50.6L341.7,51.3L342.7,52.7L342,54.7L345.1,52.2L347.2,51.4L348.7,52.9L346,56.3L347.1,58.3L349.7,57.2L355.1,53L357.7,49.5L364.9,50.2L363.6,50.7L366.4,51.9L364.3,52.7L365.6,53.4L361.9,54.1L363.1,57.4L361.9,58.6L352.1,61.6L350,60.3L347.3,60.4L347.7,62.2L343,64.4L341.2,64.4L337.9,62.4L338.6,64.4L343.3,64.9L338.3,68.4L332.4,69.1L331.5,70.2L327.3,70L329.5,71.2L328.3,72.6L324,73.1L324.7,73.7L316,78.3L311.1,83L309,86.7L312.7,87.3L311.9,92.6L310.4,93.8L315.5,92.7L320.8,94.1L323.1,96.9L327.2,98.4L328.7,99.7L335.5,100.2L334.4,105.1L332.6,108.2L333.4,110.9L335.1,112.7L334.9,114.3L336.8,115L342.2,110.8L343.1,104L342.9,101.9L348.9,99.9L353.9,96.8L356.1,92.2L355.8,89.9L353.2,87.5L359,82.7L358.1,80L361.3,77.4L361.3,74.7L363.6,73.9L370.2,75.2L373,74.3L375.3,75.7L377,78.8L382,79.3L379.3,83.1L378.3,86.9L381.2,87.2L382.7,89.2L389.5,86L391.1,83.6L393.9,81.7L397.8,90.5L395.7,91.9L398.2,93.5L396.4,97.2L399.2,97.9L397.4,100.5L400.2,99.6L402.3,101.3L405.9,102.3L401.7,104.2L398,105L395.8,107.1L403.2,103.6L405.6,105.3L408.3,105.9L407.7,111.3L403.2,113.8L398.8,114.3L392.7,118.2L385.1,118.1L373.9,118.4L370.2,121.6L365,123.6L360.7,127.3L355.3,131.2L349.4,133.5L342.7,138L341.1,138.4L334.5,143.3L328.7,143.3L327.2,146L322.4,148.1L319.1,148.7L314.8,150.8L313.1,149.6L318.3,143.5L319.6,136.7L315.2,132.5L315,130.8L306.9,125.5L303.8,126.6L299.4,125.9L297.2,126.5L293.8,124.4L289.2,123.9L288.1,123L269.2,120.6L249.2,119.9L228.4,120.6L206.9,123L203.5,119.1L203.8,117.3L199.9,117.1L200.9,115.3L197.7,114.9L200.3,110.7L198.1,112.5L200,108.7L200,105.7L197.7,107.2L196.7,105.4L198.3,102.9L203.5,99.1ZM323,22.5L322.9,23.4L318,23.5L314.5,23.2L322,22.2ZM319.7,24L317.8,24.8L318.4,25.7L313.7,26.2L311.5,25.7L312.6,24.6ZM305.4,26.2L302.8,26.9L301.3,28.4L298.1,29.3L296.5,28.9L298.2,27.9L292.6,29.2L290.1,30.6L288,30.2L284.5,30.4L286.2,29L288.1,28.9L297,26.3ZM318.2,30L318.1,30.8L322.7,30L323.9,31L321.4,32.7L317.5,33.5L313.9,33L305.3,34.8L301.9,35.1L299.4,34.2L309.2,32.6L297.1,33.3L293.7,32.6L298.6,30L302.2,28.9L305.5,28.9L308.3,29.6L310.1,31.6L314.7,31.7L315.4,30.1L314.4,29.2L317.9,28L319.9,28ZM292.7,40.7L297.1,39.5L301,40.3L298.4,41.5L303.5,40.5L304.9,39.5L306.7,41L305.8,43.4L308.4,42.9L309.6,39.1L310.8,38.3L315.2,39.4L314.7,43.9L313.1,45.4L319.1,48.9L318.4,49.9L315.4,49.5L312.2,50L311.6,51.6L314.9,50.9L314.2,52.2L311.1,52.9L305.7,52.5L303.2,50.8L300,52.3L288.9,53.8L284.2,53.9L284.8,51.6L278.3,50.9L278.7,48.7L285.8,48L293.1,48L288.9,46.8L279.2,47L278.3,45.9L286.9,44L281.2,44.5L282,43.7L279.3,43.6L282.5,41.2L287,39.7L294.8,38.3L295.6,38.6ZM284.8,36L291.1,35.8L293,38.1L282.1,40.4L277.7,41.9L274.4,44.2L271.4,44.4L267.6,45.5L266.5,43.6L263,42.7L267.1,40.7L269,39.2L273.9,37L273.6,35.2L281.3,34.6L285.6,35.6ZM426.2,11L432.6,11.2L427.5,11.9L435.8,11.3L438.9,12.1L442.2,12.3L439.6,13.4L433.6,14.2L428.8,14.5L424.2,15.4L430.5,14.8L430.6,15.3L422.1,16.9L413.7,19.4L409,19.4L408.6,20.1L403.5,20.3L400.6,20.1L404.8,21.3L400.8,21.5L404.3,22.3L399.3,22.8L401.6,23.4L399.3,24.3L394.2,24.5L391.1,26.2L385.3,26.4L391.2,27.3L390.3,28.5L383.7,29.7L381.9,28.7L373.5,29.3L371.1,28.5L370.1,29.1L363.6,28.7L364.6,27.8L367.9,26.9L371.7,26.7L370.3,25.1L373.2,24.6L375.4,25.9L378.9,23.4L372.7,23.8L376.1,22.1L380,21.8L384.2,22.1L382.3,19.8L379.9,19.1L381.6,17.9L387.1,18.1L389.9,19.5L391.8,19.6L388.9,18L404.3,16.4L400.6,16.3L401.9,15.6L394.4,17L387.2,17.2L377.1,16.6L378.9,16.1L376,15.6L380.5,14.6L375.9,15L377.6,14.5L373.6,14.4L381.9,13.3L388.9,13.4L386.6,13L391.1,12.4L401.3,13.9L396.9,12.8L397.8,12L400.2,11.7L405.2,11.8L402.9,11.3L408.3,11.3L411.9,12L409.7,11L419.3,10.9ZM353.3,24.9L357.7,25L357,25.8L351.3,25.8ZM350.3,33.2L349.4,34.2L346.5,34.3L343.1,33.1L346.6,31.6L349.7,31.4ZM331.9,36.5L333.4,37.2L337.6,36.7L338.4,37.4L333.2,39.4L337,40.4L334.6,43.1L327.1,44.6L325.6,42.1L323.3,41.6L322.1,40.1L324.8,39.3L325.4,40.2L329,39.6L327,38.1ZM349,64.7L350.2,64.1L355.2,66.8L355.2,68.5L358.1,69.8L355.5,70.8L350,68.8L345.7,71.4L343,72L343.4,70L339.5,70.4L343.1,68.5L343.7,67.1L347.2,63.2L348.7,62.5ZM344.4,28.8L342.3,32L340.7,32.9L334.3,33.2L334.1,32.2L337.6,31.3L330.2,31.7L332.7,30.6L334.5,28.9L337.4,30.4L336.9,28.8L342.7,28.1ZM339.8,20.6L340.3,21.8L342.9,21.3L346.2,22.7L345,24.7L341.8,24.6L341.6,23.8L338.3,23.3L334.4,23.6L333.6,22.8L336.4,22.8L337.1,21.5L334.9,22L335.3,20.6ZM371.6,15.7L372.6,17.1L378.6,17.7L377.3,18.5L378.8,19L377.2,19.9L381,19.8L380.7,20.9L374,22.4L369.9,23.8L368.2,22.6L368.3,23.8L362.9,23.6L359.9,21.5L367.4,20.5L364.3,20.2L358.6,20.7L357.5,18.4L362,18.6L358.9,17.9L361,17.7L360.7,16.9L365.2,17.2L362.5,16.5L368.4,15.5ZM353.6,27.5L355.9,28.4L358.9,28.2L363.2,29.7L360.8,30.1L362.5,31.9L366.8,31.4L369.3,31.7L375.2,30.8L379.4,30.7L383.3,31.3L383.8,33.5L381,34.5L361.2,34.8L362.1,33.9L357.9,34.6L353.5,33.9L353.9,32.1L355.7,30.7L354.9,29.2L349.5,29.4L347.1,28L350.4,27ZM353.8,22.8L356.3,23.3L354.8,24.3L349.9,24.9L348.8,23.1L350.1,22ZM349,35.8L355,36.7L348,40.2L342.8,40.2L343.6,41.3L341.4,42.5L338.6,42.5L341.8,37.3L343.8,36.4ZM327,50.2L329.1,51.2L329.2,53.1L326.7,54L320.1,52.5L323.6,51.2L325.2,49.8ZM384.6,134.5L387.4,133.1L388.4,134.4L383.6,135.9L383.4,134.5L387.9,130.4L386.4,133.6ZM365.6,137.4L364.3,135.4L366,130.1L362.2,128.7L358.9,131.6L357,134.6L352.2,138L342.7,138L346.7,136.4L348.6,134.2L353.2,131.9L357.8,130.3L364,125.7L373.5,122.1L377.5,122.2L378.8,123.2L377.9,125.1L374.7,126.6L371.3,126.4L373.6,127.9L376,127.7L373.4,130.1L374.6,133.3L380.1,135.7L381.9,134.7L384,136.9L374.9,140L374.4,139.4L370.9,142.4L367.9,143.5L367.8,140.5L374.2,136.9L372.5,136.6L374.8,134.9L369.4,137.2ZM407.7,113.5L402.4,119L405.7,119.2L403.4,121.2L408.3,120.9L410.4,122.4L408.2,125.1L411.4,124.2L408.1,127.4L411.5,128.4L409.2,131.8L407.2,127.2L402.9,130.8L404.9,128.3L402.3,127.4L398.8,128.3L392.3,128.3L392.4,126.7L394.7,124.4L401.4,116.6L403.6,114.4ZM357.4,45.8L361.4,45.3L363.5,43.8L361.3,42.6L363.4,41.9L364,40L366.7,38.4L373.3,37.2L376.1,37.5L376.9,40.2L373.6,41.6L373.6,42.9L376.7,41.3L380.9,41.5L381.3,40.7L385.1,40.3L388.5,41.1L390.1,42.5L389,43.6L395.6,44.1L396.9,45.5L394.5,47.4L398.5,46.3L401.7,47.5L396.7,48.8L402,48L403.2,49.9L399.7,50.4L402.4,50.7L403.2,51.8L400.6,52.2L399,53.8L403.2,54.6L401.9,56.1L405.9,55.4L407.5,58L409.5,58.1L407.1,59.5L411.9,58.8L413,60.1L407.9,63.4L406.1,63.5L404.2,65.8L402,65.2L401.1,62.8L398.7,60.4L394.5,63L396.3,65.7L398,66L399.9,68.9L399.1,71.5L398.1,69.8L398,72.6L396.3,73.6L394.3,72.1L388.2,70L393.4,75.2L392.1,76.3L385.5,74.5L384.8,73.3L380.8,72.3L377.5,67.6L374.6,67.1L368.5,68.2L365.9,67.8L366.2,65.8L369.2,64.1L373.2,64.5L379.2,64L378.1,61.8L385.9,58L385.3,54.4L382.8,53.7L382.4,52.3L377.6,53.3L380.8,51.2L377.4,49.5L377.7,48.2L375.3,47.1L374.8,48.9L373.2,49.4L369.1,48.7L365.9,49.5L356.1,48.5L355.9,47.7L352.4,48.2L350.7,47.3L350.4,45.6L355.9,45.8L350.5,44.2L352.6,41.3L355.7,39.2L361,37.2L363.6,36.8L367.6,37.3L363.9,38.6L361.3,40.2L360.5,43.3L362.1,44.7ZM386.2,122.6L381.4,121.4L379.4,119.8L383.9,120.3ZM351.9,72.6L347.7,75.2L345.9,74.2L348.2,72.8ZM379.1,54.5L380.3,54.8L379,57.1L376.8,57.9L373.6,58L373.7,56.6L376.2,54.8ZM380.7,37.4L386,37.9L386.5,40L383.2,39.8L378.8,40.2L377,38.2L377.8,37.1ZM316.2,39.7L313.9,37.9L318.1,37L319.7,37.5ZM332.4,30.2L329.1,30.9L327.9,29.7L332.4,29.4Z" />
+            <path data-pais="mx" d="M194.5,186.1L202.3,185.4L201.7,186.2L212.2,190.8L221.2,190.8L221.7,189L227.3,189.1L230.7,193.4L231.1,197.2L234.3,199.8L238.4,196.4L240.6,196.7L242.7,199.5L243.1,202.4L244.9,205.5L245.1,209.7L251,211.6L247.9,217.7L245.9,224.6L245.8,228.5L246.8,232.4L249.8,239.6L251.8,239.8L253.6,241.8L262.4,239.7L266.8,237.3L269.1,230.8L276.8,228.5L280.9,229.2L280.4,231.3L277,236.2L277.8,236.4L275.6,241.5L274.3,240.7L271.1,243.2L265.1,243.2L263.4,245.4L266.2,248.7L265.9,250L261.7,250L259.8,252.9L259.3,255.9L254.5,250L251.4,248.6L245.7,251.6L241.8,250.4L238.8,248.2L232.3,245.6L229.5,242.8L224.5,241.2L220.3,237.4L218.7,233.3L221,229L220,224.6L217.1,219.2L214.8,216.8L214.9,215.2L211.7,213L212.4,210.3L209.4,206.3L209.8,204.2L208,203.8L205.9,199.7L205,192.8L205.6,191.4L200.6,188.5L199.4,195.8L202.9,202.1L202.7,204.4L205.2,208.7L206.1,216.2L209,221.2L206.8,223.6L206.1,220.8L201.7,216L202.1,210.6L200.3,207.8L198.7,208.7L195.3,204.3L198.2,203.6L199,201.4L195.5,196.9L195.6,192.8Z" />
+            <path data-pais="pa" d="M306.4,278.6L306.8,281L304.4,284.1L302.8,280.9L303.9,279.7L299.7,277.3L296.1,280.8L297.4,283.1L294.6,284.1L293.7,281.7L288.7,279.9L288,280.9L289.4,275.1L290.4,277.2L293.2,278.1L299.4,275L304.2,276.4Z" />
+            <path data-pais="co" d="M327.4,266.2L325.2,267L321.9,271.5L319.9,276.4L321.7,276.9L322.8,279.7L322.5,283L324.3,285L330.3,285.2L332.4,288.4L338.6,287.9L337.4,294.6L339.1,298.8L337.3,300.8L339.4,302.8L340.4,307.3L338.4,303.9L336.1,305.4L330.5,305.4L330.5,307.9L332.8,309.5L329.8,309.8L329.8,312.5L332,316.6L330.3,328.3L327.7,326.6L329.9,322.6L327,320.6L322.1,321.4L319.6,320.8L317.8,316.8L314,312.8L312.4,312.4L309,310.3L308.3,311.1L300.5,306.4L301.4,303.1L304.5,300.9L306.6,296.9L305.7,296.8L306,286.9L304.4,284.1L306.8,281L306.4,278.6L307.9,278.9L312.4,275.5L313.3,271.1L315.5,269.1L316.9,270.5L318.2,268.2L320.6,268.4L326.3,264.1Z" />
+            <path data-pais="ar" d="M381.2,428.8L380.9,437.7L380.7,442.3L382.4,446.2L385.8,448.2L386.7,451.9L389.2,454.6L387.5,459.4L385.9,460.8L381.1,462.3L375.8,462.9L373.3,462.4L374.8,464.4L375.2,470.2L371.3,471.2L366.8,470.2L368.2,474.4L373.3,477.6L370.1,476.5L371.5,478.2L369.4,480.7L369.9,486L366.3,486.9L365.8,491.1L368.9,493.6L371.4,493.9L373,497.1L370.3,499.7L369.2,502L369.7,504.3L367.1,506.2L367.2,508.5L371.3,513.6L366.4,512.3L360.7,512.2L358.7,510.5L357,507.1L355.3,507.6L353.4,505.3L353.3,502.2L354.2,498.7L353.1,496.8L353.8,492.4L352.3,488.1L353,486.8L350.7,485.2L350.4,481.9L347.8,478.3L347.9,474.9L345.8,469.5L345.4,462.9L346.6,461.9L344.9,458.2L344,453.4L345.6,451.6L344.7,448.7L345.6,444.5L344.9,440.8L341,434.2L342,429.5L340.9,425.4L343.1,417L344.6,416.5L342.5,408L345.9,404.9L345.7,400.2L348.3,396.2L353.8,397.9L355.1,400.2L355.8,397.3L360.2,397.9L366.3,403.8L370.1,405.1L377.4,409.2L378.5,410.7L376,417.2L383.5,418.5L385.3,418L387.9,415.1L388,410.9L390.4,411.2L391.4,416.9L386,421.1ZM374.4,522.7L371.2,514.6L372.5,516.9L380.8,521.5L384,522.1L380.7,523.4Z" />
+            <path data-pais="py" d="M373.8,389.9L375.3,393.1L375.4,397.4L382.4,398.2L384.6,404.6L388.4,404.9L388,410.9L387.9,415.1L385.3,418L383.5,418.5L376,417.2L378.5,410.7L377.4,409.2L370.1,405.1L366.3,403.8L360.2,397.9L360.6,391.4L361.9,387.9L367.4,386.5L370.4,386.5L373.6,388.5Z" />
+            <path data-pais="de" d="M595.6,128.5L592.9,127.6L590,128.2L591.6,123L587.5,122.3L586.4,121.2L585.8,118.7L585.4,116.4L585.4,112.6L587.7,112.1L589.1,107L589.4,105.6L592.8,106.2L594.2,104.7L593.4,101.1L596.4,101.4L600,103L601.1,104.6L604.5,102.7L607.8,103.8L609.3,105.4L609,108.5L610.4,109.8L611.1,116L609.8,115.8L604.2,117.9L604.8,121.2L608.3,123.8L605.4,126.1L606,128.7L603.6,127.7L598,129.3Z" />
+            <path data-pais="be" d="M580.4,114L581.9,113.6L585,115L585.4,116.4L585.8,118.7L584.7,120.9L580,119.3L575.4,115.1L577.8,114.1Z" />
+            <path data-pais="es" d="M561.3,144.1L562.2,145.4L570.9,147.2L571.7,147.6L576.3,147.9L576.4,149.7L572.7,152.2L569.5,153.1L565.1,159L566.6,162L558.9,169.8L552.1,169.9L548,172.5L545.5,169L542.7,168.1L544.1,164.7L543.2,163.1L544.4,160.8L542.9,158.5L544.5,158.3L545.1,153.3L547.4,151.3L546.3,149.7L539.7,149.7L538.6,145.8L543.5,142.8L544.8,143.4L553,144.1Z" />
+            <path data-pais="fr" d="M595.4,146.4L594.5,151.9L592.6,148.1ZM590,128.2L585.3,132.6L587.4,132.7L588.1,134.5L588.5,136.5L586.9,137.6L587.6,140.6L589.4,142.7L589.2,142.8L589.1,142.9L585.2,145.4L579,143.4L575.9,146L576.3,147.9L571.7,147.6L570.9,147.2L562.2,145.4L561.3,144.1L562.2,143.5L564,135.2L563.8,133.1L561.9,132.3L560.2,128.7L553.7,126.5L553.7,124.7L558.2,123.5L559.7,124.7L563.6,124.2L562.4,120.4L567.3,121.8L568.4,120.3L572.6,118.2L572.6,116.4L575.4,115.1L580,119.3L584.7,120.9L586.4,121.2L587.5,122.3L591.6,123ZM381.3,303L383.5,298.2L382.1,292.7L383.1,291.3L384.2,289.7L387.3,291.1L390.9,294.4L391.3,296.3L386.8,303.6Z" />
+            <path data-pais="nl" d="M585.4,116.4L585,115L581.9,113.6L580.4,114L578.2,113.5L581.2,110.6L581.9,108.8L585.9,106.6L589.1,107L587.7,112.1L585.4,112.6Z" />
+            <path data-pais="ie" d="M548.5,100.4L545.7,102.9L547.8,104L548.7,102.9L551,104.1L551.2,108.3L550.1,110.8L546.6,111.4L542.7,113.3L539.7,113.7L538.3,111.3L541.8,107.7L539.7,106.1L540.1,103.5L544.4,103.5L544,101.9L545.5,100.2Z" />
+            <path data-pais="it" d="M588.1,134.5L590.4,134.5L592.2,132.6L593.9,134.9L594.8,132.4L596.8,132.9L598.4,131L603.5,130.1L604.1,131.6L608,132.3L608.1,135.8L603.8,136.3L604.2,141L607.6,143.3L609.1,146.9L612.7,149.8L615.1,149.7L615.3,151.7L621.3,154.7L623,156.8L618.2,155.4L617,157.7L619.1,161.1L614.7,165.1L616.1,162L614.4,157.2L608.4,152.4L605,151.5L599.1,145.9L597.1,141.8L593.3,140.2L589.4,142.7L587.6,140.6L586.9,137.6L588.5,136.5ZM614.2,164.1L612.7,167L612.8,170L610.9,169.6L604.5,165.6L605.4,164.2L608.3,164.9ZM595.8,153.8L595.7,159.7L593.5,161.4L592,160.3L592.5,157.8L591.5,153.7L594.6,152.4Z" />
+            <path data-pais="pt" d="M539.7,149.7L546.3,149.7L547.4,151.3L545.1,153.3L544.5,158.3L542.9,158.5L544.4,160.8L543.2,163.1L544.1,164.7L542.7,168.1L537.7,168.7L538.5,163.2L536.7,162.1L539.8,153.2Z" />
+            <path data-pais="gb" d="M560.5,113.2L558.6,114L553,112.2L556.9,109.8L556.7,107.3L559.5,106.6L560.5,103.8L557.6,101.6L554.3,101.3L555.8,98.9L555.5,97L552.7,99.3L554.7,94.4L552.1,94.6L553.9,92.7L553.9,90.4L555.7,88.1L561.2,87.7L557.9,91.5L563.7,91L564.5,91.8L561.7,96L564.3,98.7L565.2,101.6L568.5,104L569.5,107.5L573.4,110L570.1,114L572.2,114.8L568.6,116.3L563.9,115.8L562.1,116.9L558.1,116.8L552.6,119.1L552.3,118.3L556,114.8L559,114.7ZM551,104.1L548.7,102.9L547.8,104L545.7,102.9L548.5,100.4L551.6,100L552.8,103.4Z" />
+            <path data-pais="dk" d="M604.4,97.9L602.4,101.6L599.9,98.1L604.4,96.9ZM596.4,101.4L593.4,101.1L591.9,98.6L592.1,95L593.4,93.1L596,92.7L598.7,90.9L598,94.9L599.6,95.3L596,99Z" />
+            <path data-pais="no" d="M624.4,52.2L622.9,54.4L618.8,53.7L617.7,55.7L616.1,55.2L613.2,57.5L613.9,58.7L609.2,61.8L609.1,64.6L607,67L607.8,69L604.4,69.2L602.7,71.4L603.5,74.9L603.1,76.9L605.1,78.1L603.5,79.4L604.1,82.5L601.1,86.3L598.8,84.3L593.2,88.9L590.2,89.9L585.4,88.1L583.9,84L584.6,79L583.6,76.9L584.3,75.3L592.3,72.1L593.1,70.6L596.5,70.3L598.9,67.6L601.4,66.5L605.5,61.5L605.7,60.1L610.2,57L610.4,55.7L612.8,54.8L613.5,55.9L614.4,53.5L616.2,52.9L620.6,49.8L627.3,49L625.9,48.3L631,48.2L634.2,45.8L636.8,46.3L635.2,48.7L638.6,46.1L639,47.7L643.2,45.9L643,48.1L645.1,46.2L649.9,48.1L646.7,49.1L650,49.7L645.5,52.2L645.7,50.1L642.4,48.8L639,49.3L637.4,52.3L635.4,53.6L632.6,52.9L629,53.2L626.8,51.4ZM624.3,22.6L628,24.3L632.2,25L627.5,26.4L627.3,25.7L623.4,26L624.6,24.6L621.5,22.9ZM622.2,18L625.4,18.6L629.8,17.7L635.7,18.3L636.6,19L633.3,20.4L629.5,20.9L627,20.3L622.4,20.4L618,19.4L615.6,18.3ZM613.1,19L614.8,19L618.4,21L620.9,21.1L623.8,22.2L620.1,22.5L617.2,24.3L613.4,28.5L607.8,26.6L607.1,25.6L614,24.9L608.3,25L606.2,24.2L613.3,23.3L613.3,22.4L605,23.6L601.8,22.3L602.9,21.8L600.5,21.1L599.7,19.3L602.9,19.5L606.1,19.1L606.7,20.5L608.1,19.3L612.1,21.5L610.9,19.6Z" />
+            <path data-pais="se" d="M601.1,86.3L604.1,82.5L603.5,79.4L605.1,78.1L603.1,76.9L603.5,74.9L602.7,71.4L604.4,69.2L607.8,69L607,67L609.1,64.6L609.2,61.8L613.9,58.7L613.2,57.5L616.1,55.2L617.7,55.7L618.8,53.7L622.9,54.4L624.4,52.2L630,54.3L632.3,55.7L632,57.4L633.5,59.5L632.9,60.6L634.3,62.9L629.6,62.8L626.6,66.3L627.7,67.4L625.8,69.5L618.4,73L616.7,76.8L617,80.4L618.9,80.8L621.8,83.7L620,86L616,87.9L615.4,93.3L614,96.3L610.4,96.7L609,99.3L605.3,99.3L604,93.9L600.7,88.3Z" />
+            <path data-pais="pl" d="M636.5,113.5L638.1,116L634.1,120.9L633.9,122.7L631.2,121.4L625.7,122.2L622.9,121L615.8,117.1L611.1,116L610.4,109.8L609,108.5L609.3,105.4L609.2,104.9L609.1,104.6L614.7,103.3L615.8,102.4L620.7,101.4L621.8,102.8L624.4,102.7L633.4,103.1L635.6,104.6L636.9,109.3L635.1,110.8Z" />
+            <path data-pais="cz" d="M622.9,121L617.5,124.4L611.7,123L610.9,124.4L608.3,123.8L604.8,121.2L604.2,117.9L609.8,115.8L611.1,116L615.8,117.1Z" />
+            <path data-pais="hu" d="M632.8,125.2L635.1,126.9L633.4,127.7L630,133.3L627.6,133.8L623.6,134.5L620.4,135L616.4,132.4L615.1,131L616.4,127.6L618.2,126.7L620,127.6L626.3,126.2L628,124.7Z" />
+            <path data-pais="hr" d="M607.7,136.1L613,136.3L613.8,133.5L616.4,132.4L620.4,135L623.6,134.5L624.1,138.5L617.7,137L614.2,138.9L620,145.9L617.9,144.2L615.1,143.7L612.4,140.9L611.6,137.7L609.9,136.8L608.9,138.7Z" />
+            <path data-pais="cn" d="M916.2,228.9L911.7,227.1L911.5,224L908.3,223.4L906.2,221.8L902.3,224.9L896.6,225.5L895.1,225.2L896.1,230.3L893.9,228.7L891,229.1L889.6,226.9L887.2,226.5L887.1,222.7L885.5,222.4L884.8,218.9L881,219.7L880.3,217.3L881.6,213L882.9,212.1L881.7,205.4L880.5,205.4L877.8,201.8L876.9,202.9L874.4,201.9L871.8,198.1L870.1,199.6L867.4,198.6L863.4,201.4L862.1,203.9L859,204.6L858.7,203.9L852,203.3L850.5,206.4L849.1,203.3L847.6,204.2L840.6,204L837.7,202.5L833.8,199L832.2,199.1L826.5,194.7L823.3,195.3L815.3,190.8L813.3,186.1L815.9,186.2L813.9,182.3L813.9,179.5L811.4,177.9L809.2,174.6L805.8,174L803.8,173.3L802.2,170.1L797.8,168.7L798.7,167.9L799.3,167.3L797.3,162.9L794.3,162.6L793.1,159.3L793.7,157L798.1,154.9L800.9,155.5L801.5,153.4L805.4,153.1L805.9,151.9L810.7,148.8L810.1,147L811.5,145.1L807.4,138L811.9,136.7L814.5,137.6L813.5,135.8L814.3,129.8L819.4,131.1L821.5,129.5L820.4,125.2L822.6,124.7L824.1,122.6L825.5,122.3L826.7,124.6L830.6,126.7L834.8,127.9L837.4,130.6L839.6,137.3L848.3,138.4L854.2,140.8L859.3,146.7L861.7,146.5L875.8,147.7L876.9,148.7L882.8,150.5L887.4,150.5L891.4,148.4L899.3,147.8L901.8,146.5L902.8,144.4L905,143L902.4,140.5L902.9,137.8L908.4,139L910.2,136.7L913.6,136.3L914.8,133.1L919.3,131.5L923.7,132L922.7,129.9L917.6,126.7L914.8,128L909,126.9L909,119.8L913,121L916.1,118.9L915.1,117.7L915.5,113.2L916.5,111.9L915.3,109.7L913.2,108.9L914.8,107L921.7,106.1L928.6,107.9L931.9,110.3L936.3,115.1L942.6,120.8L947.3,121.5L951.5,123.5L955.2,127.8L959.6,127.6L963.5,125.3L966.2,127.8L965.3,129.3L966.5,133.3L966.1,137.9L962.3,136.8L960.7,138.4L964,144.2L963.3,147.5L960.6,145.7L960.9,147.7L959.3,149.4L956.7,149.6L958,151.9L953.5,150.3L952.2,153.7L948.6,157.2L945,158.5L941.9,161.6L940,159.6L941.3,155.1L937.4,153.7L936.3,156.3L934,157.6L933,160.4L929.6,160.5L929.6,162.5L931.6,164.2L934.7,164.7L935.7,167.5L937.5,168.3L940.6,165.6L943.9,167L946.9,167.1L947.3,169L943,170.3L939.8,175.4L939.8,177.5L943.7,179.3L947.2,184.2L951.9,189.3L947.9,188.2L951.6,190.8L951.2,194.8L954.6,196.4L954.8,199.3L953.1,202.6L951.1,210.2L951,213.9L949.5,213.7L948.3,217L943.1,221.7L942.9,223.3L936,224.9L935.2,225L933.8,226L933.7,226.2L930.2,228L924.3,229.6L924.1,233.7L922.1,230.4L922.6,229ZM926.7,234.8L927.4,236.1L926.1,239.6L923.3,241.6L920.4,240.4L920,237.3L921.6,235.1Z" />
+            <path data-pais="kr" d="M958.9,165.8L959.4,164L962.5,163.7L963.1,162.5L968.1,167.7L970.6,172.5L970.7,175.8L966.3,176.7L963.3,179L961.5,175.9L962,173.5L960,170Z" />
+            <path data-pais="my" d="M896.5,287.2L899.6,287.9L899.9,290.3L903.1,287.9L907.7,293.3L908,300.7L910.9,306.5L907.8,306L900.9,300.9L898.8,296.7ZM955,295.9L949.4,295.2L948,300.3L945.9,303.3L945.1,306.3L942.1,307.2L939.8,306L935.9,308.1L931.7,308.7L928.8,305.8L928.7,304.2L933.6,306.6L934.1,302.6L935.6,301L940,299.6L943.2,294.3L945.1,296.5L946.4,293.1L946.8,293.1L948.1,292.4L951.7,285.1L956.1,288.6L960.3,291.1L957.1,292.8L958.3,294.8Z" />
+            <path data-pais="in" d="M785.5,219.8L787.1,218.2L790.3,218.6L794.5,217.7L790.7,209.6L788.3,208.3L790.7,203.6L792.3,204.8L795.4,203.8L796.5,200.8L798.1,199.7L799.1,196.2L802.4,191.9L801.6,189.3L803.8,187.1L801.5,186.1L798.9,183.3L797.6,179.1L798.8,177.4L803.4,178.4L807.1,176.1L809.2,174.6L811.4,177.9L813.9,179.5L813.9,182.3L815.9,186.2L813.3,186.1L815.3,190.8L823.3,195.3L822,196.3L821.2,200.5L827.5,204.2L832.4,206.1L834.9,205.7L839.3,208.6L846,210.1L848.4,209.8L847.6,204.2L849.1,203.3L850.5,206.4L850.6,207.7L853.7,208.7L861,208.1L859,204.6L862.1,203.9L863.4,201.4L867.4,198.6L870.1,199.6L871.8,198.1L874.4,201.9L876.9,202.9L876.8,207.2L873.6,206.7L871.1,209.1L871.5,211.3L869.7,219.7L866.9,219.1L867.7,222.6L867,227L865.8,227.1L863.7,220.5L862.1,223.2L860.2,220.9L863.3,215.3L862.1,214.7L854.9,214.2L854.4,211.7L849.8,209.5L848.8,211.9L851.3,213.4L849.4,216.8L851.9,218.2L851.7,220.5L854.2,226.6L854.5,228.3L850,228.3L847.5,229.9L848.2,232L846.3,235.1L843,236.6L839.9,241.4L834.4,246.6L834.5,248.1L831.4,248.9L830.6,251.2L828.3,251.3L827.7,253.8L829.2,260.4L828,265.7L828.3,272.2L826.8,272.2L825.7,276.2L823.2,277.7L821.1,280.8L819.2,279.6L816.9,275.5L816.8,273.7L814.5,268.2L812.5,265.5L809.2,256.1L805.8,250L801.8,235.4L802.2,232.6L799.6,226.3L799.1,230.3L796,231.9L794.2,231.5L788.9,226.2L792.5,224.8L787.3,222.4Z" />
+            <path data-pais="ae" d="M746.3,212.8L746.9,215.4L745,215.9L743.7,224.3L735.1,223.4L731.5,218.1L732.7,219.3L739.1,218.9L745.5,211.2Z" />
+            <path data-pais="au" d="M1037.7,358.1L1038.3,367.4L1040.7,366.9L1043,369.7L1042.5,375.3L1043.9,380.1L1043.1,382.2L1043.9,385.7L1046.8,386.8L1050,389.8L1051.4,395.4L1051.2,398L1054.7,399.2L1054.1,402.7L1056.7,405.5L1058.8,412.4L1057.2,417.2L1057.3,421.2L1050.9,433.6L1047.9,437.5L1042.4,442L1038,448.2L1035.4,450.7L1031.7,457.3L1026,458.4L1017.6,462.4L1015.9,461.2L1015.4,458.7L1009.6,462.3L1007.4,460.8L1003.9,460.5L1001.9,459.2L1000.6,456.2L1001.7,453.9L1000.6,449.7L998.1,449.8L1000.4,446.6L1000,444.3L997.3,448L998.1,444.2L1000.3,442L1000.9,439L998,442.2L994.9,443.7L991.2,447.2L990,438L986.1,435.7L984.3,435.9L981.6,433.9L974.3,434.7L968.5,436.9L964,437L957.3,440.2L954.9,443L950,443.6L947.9,442.9L942.8,443.5L936.2,447.4L931.1,447.4L927.2,444.6L928,441.7L930.6,440.5L932.2,435.4L931.5,430.2L932.3,425.9L931.1,420.6L931.3,417.8L929.9,414.2L932.3,414.1L933.2,412L931.8,406.5L933.7,402.5L934,399.5L936.1,396.3L935.7,398.9L938.5,396L945.3,391.8L947.6,392.1L959.6,388L965.6,381.6L965.4,378.9L968.5,375.5L969.8,379.7L970.2,375.7L973.5,375.1L973.9,371.8L980.4,366L983,365L986.7,368.9L992.1,369.2L990.8,367.5L994.1,362L998.3,358.6L1002.7,358.4L1003,356.9L1000.3,355.5L1011.2,359.2L1013.2,357.9L1014.5,360L1015.7,358.1L1016.9,359.6L1014.8,363L1013,363.3L1010.8,369.9L1021,377.2L1023.8,380.4L1026.7,379.2L1028.5,376.3L1030.8,370.1L1031.1,365.2L1032.5,359.7L1035.9,353.3ZM1010.7,469.8L1013.9,471.3L1020.4,470.4L1018.3,474.6L1015.1,478.9L1013.6,478L1010.8,480.7L1008.5,480.4L1008,478L1009.2,470.6Z" />
+            <path data-pais="za" d="M659.8,397.8L666,398.6L668,406.6L667.6,412.4L665.9,411.5L663.8,414.1L664.6,416.8L667.4,417.6L668,415.8L670.5,415.8L668.2,422.7L665,425.6L661.4,431.8L653.3,439.9L648.6,442.7L643.5,444.3L639.6,443.5L635.4,443.9L633.9,445L627.1,446.5L623.5,443.2L621.7,439L622.9,438.4L622.9,434.8L621.2,432L617.5,422.7L619.4,420.4L620.7,423L626.4,423.8L628.8,422L629.1,407.8L631.6,412.2L631.4,415.8L634.3,415.8L637.6,412.8L639.7,409.7L644.4,411.8L647.1,411L648.3,407.7L651.3,405.7L651.9,403.6L656,399.7ZM656.6,428.5L658.8,425.2L656.5,422.6L653.6,423.9L651.3,426.8L652.2,429.3L654.2,430.6Z" />
+          </g>
+          <g class="mapa__rotas">
+            <path data-pais="us" pathLength="1" d="M363.4 324Q358 254 305.5 207.6" />
+            <path data-pais="ca" pathLength="1" d="M363.4 324Q381 226 326.8 143" />
+            <path data-pais="mx" pathLength="1" d="M363.4 324Q319 256 239.5 237.1" />
+            <path data-pais="pa" pathLength="1" d="M363.4 324Q341 288 299.5 277.3" />
+            <path data-pais="co" pathLength="1" d="M363.4 324Q346 300 317 293.9" />
+            <path data-pais="ar" pathLength="1" d="M363.4 324Q397 381 381.9 445.9" />
+            <path data-pais="py" pathLength="1" d="M363.4 324Q388 364 378.2 409.8" />
+            <path data-pais="de" pathLength="1" d="M363.4 324Q437 170 597.1 109.9" />
+            <path data-pais="be" pathLength="1" d="M363.4 324Q431 177 580.8 116.2" />
+            <path data-pais="es" pathLength="1" d="M363.4 324Q425 202 554.9 155.7" />
+            <path data-pais="fr" pathLength="1" d="M363.4 324Q430 184 574.2 128.6" />
+            <path data-pais="nl" pathLength="1" d="M363.4 324Q431 173 583.3 110.3" />
+            <path data-pais="ie" pathLength="1" d="M363.4 324Q412 179 547 107.3" />
+            <path data-pais="it" pathLength="1" d="M363.4 324Q448 187 603 145.7" />
+            <path data-pais="pt" pathLength="1" d="M363.4 324Q419 206 539.6 159.1" />
+            <path data-pais="gb" pathLength="1" d="M363.4 324Q421 177 564.9 110.7" />
+            <path data-pais="dk" pathLength="1" d="M363.4 324Q434 164 595.8 97.1" />
+            <path data-pais="no" pathLength="1" d="M363.4 324Q431 155 595.9 79.4" />
+            <path data-pais="se" pathLength="1" d="M363.4 324Q440 154 612.3 82.9" />
+            <path data-pais="pl" pathLength="1" d="M363.4 324Q452 166 624.5 111.8" />
+            <path data-pais="cz" pathLength="1" d="M363.4 324Q447 172 612.9 119.9" />
+            <path data-pais="hu" pathLength="1" d="M363.4 324Q455 175 624.6 129.7" />
+            <path data-pais="hr" pathLength="1" d="M363.4 324Q452 180 615 136.1" />
+            <path data-pais="cn" pathLength="1" d="M363.4 324Q631 140 951.3 191.3" />
+            <path data-pais="kr" pathLength="1" d="M363.4 324Q631 127 961.2 168.8" />
+            <path data-pais="my" pathLength="1" d="M363.4 324Q628 204 902.2 300" />
+            <path data-pais="in" pathLength="1" d="M363.4 324Q566 193 803.2 238.6" />
+            <path data-pais="ae" pathLength="1" d="M363.4 324Q531 193 743.2 214.6" />
+            <path data-pais="au" pathLength="1" d="M363.4 324Q726 248 1041.2 442.8" />
+            <path data-pais="za" pathLength="1" d="M363.4 324Q527 310 654.8 413.3" />
+          </g>
+          <circle class="mapa__origem" cx="363.4" cy="324" r="6" />
+          <circle class="mapa__destino" id="mapaDestino" r="6" cx="363.4" cy="324" />
+        </svg>
+      </div>
+      <div class="container">
+        <div class="mercados__escolha" id="escolhaPais" aria-live="polite">
+          <p><span id="rotaTexto">30 destinos a partir de Manaus</span></p>
+          <a class="botao botao--azul" id="rotaLink" href="#contato">Perguntar sobre um país <svg class="seta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+        </div>
+        <div class="mercados__regioes">
+          <div>
+            <h3>Américas</h3>
+            <ul>
+              <li><button type="button" class="pais" data-pais="us" data-artigo="os Estados Unidos" aria-pressed="false"><img src="images/flags/us.svg" alt="" width="24" height="18" loading="lazy" />Estados Unidos</button></li>
+              <li><button type="button" class="pais" data-pais="ca" data-artigo="o Canadá" aria-pressed="false"><img src="images/flags/ca.svg" alt="" width="24" height="18" loading="lazy" />Canadá</button></li>
+              <li><button type="button" class="pais" data-pais="mx" data-artigo="o México" aria-pressed="false"><img src="images/flags/mx.svg" alt="" width="24" height="18" loading="lazy" />México</button></li>
+              <li><button type="button" class="pais" data-pais="pa" data-artigo="o Panamá" aria-pressed="false"><img src="images/flags/pa.svg" alt="" width="24" height="18" loading="lazy" />Panamá</button></li>
+              <li><button type="button" class="pais" data-pais="co" data-artigo="a Colômbia" aria-pressed="false"><img src="images/flags/co.svg" alt="" width="24" height="18" loading="lazy" />Colômbia</button></li>
+              <li><button type="button" class="pais" data-pais="ar" data-artigo="a Argentina" aria-pressed="false"><img src="images/flags/ar.svg" alt="" width="24" height="18" loading="lazy" />Argentina</button></li>
+              <li><button type="button" class="pais" data-pais="py" data-artigo="o Paraguai" aria-pressed="false"><img src="images/flags/py.svg" alt="" width="24" height="18" loading="lazy" />Paraguai</button></li>
+            </ul>
+          </div>
+          <div>
+            <h3>Europa Ocidental</h3>
+            <ul>
+              <li><button type="button" class="pais" data-pais="de" data-artigo="a Alemanha" aria-pressed="false"><img src="images/flags/de.svg" alt="" width="24" height="18" loading="lazy" />Alemanha</button></li>
+              <li><button type="button" class="pais" data-pais="be" data-artigo="a Bélgica" aria-pressed="false"><img src="images/flags/be.svg" alt="" width="24" height="18" loading="lazy" />Bélgica</button></li>
+              <li><button type="button" class="pais" data-pais="es" data-artigo="a Espanha" aria-pressed="false"><img src="images/flags/es.svg" alt="" width="24" height="18" loading="lazy" />Espanha</button></li>
+              <li><button type="button" class="pais" data-pais="fr" data-artigo="a França" aria-pressed="false"><img src="images/flags/fr.svg" alt="" width="24" height="18" loading="lazy" />França</button></li>
+              <li><button type="button" class="pais" data-pais="nl" data-artigo="a Holanda" aria-pressed="false"><img src="images/flags/nl.svg" alt="" width="24" height="18" loading="lazy" />Holanda</button></li>
+              <li><button type="button" class="pais" data-pais="ie" data-artigo="a Irlanda" aria-pressed="false"><img src="images/flags/ie.svg" alt="" width="24" height="18" loading="lazy" />Irlanda</button></li>
+              <li><button type="button" class="pais" data-pais="it" data-artigo="a Itália" aria-pressed="false"><img src="images/flags/it.svg" alt="" width="24" height="18" loading="lazy" />Itália</button></li>
+              <li><button type="button" class="pais" data-pais="pt" data-artigo="Portugal" aria-pressed="false"><img src="images/flags/pt.svg" alt="" width="24" height="18" loading="lazy" />Portugal</button></li>
+            </ul>
+          </div>
+          <div>
+            <h3>Europa Nórdica e Central</h3>
+            <ul>
+              <li><button type="button" class="pais" data-pais="gb" data-artigo="o Reino Unido" aria-pressed="false"><img src="images/flags/gb.svg" alt="" width="24" height="18" loading="lazy" />Reino Unido</button></li>
+              <li><button type="button" class="pais" data-pais="dk" data-artigo="a Dinamarca" aria-pressed="false"><img src="images/flags/dk.svg" alt="" width="24" height="18" loading="lazy" />Dinamarca</button></li>
+              <li><button type="button" class="pais" data-pais="no" data-artigo="a Noruega" aria-pressed="false"><img src="images/flags/no.svg" alt="" width="24" height="18" loading="lazy" />Noruega</button></li>
+              <li><button type="button" class="pais" data-pais="se" data-artigo="a Suécia" aria-pressed="false"><img src="images/flags/se.svg" alt="" width="24" height="18" loading="lazy" />Suécia</button></li>
+              <li><button type="button" class="pais" data-pais="pl" data-artigo="a Polônia" aria-pressed="false"><img src="images/flags/pl.svg" alt="" width="24" height="18" loading="lazy" />Polônia</button></li>
+              <li><button type="button" class="pais" data-pais="cz" data-artigo="a República Tcheca" aria-pressed="false"><img src="images/flags/cz.svg" alt="" width="24" height="18" loading="lazy" />República Tcheca</button></li>
+              <li><button type="button" class="pais" data-pais="hu" data-artigo="a Hungria" aria-pressed="false"><img src="images/flags/hu.svg" alt="" width="24" height="18" loading="lazy" />Hungria</button></li>
+              <li><button type="button" class="pais" data-pais="hr" data-artigo="a Croácia" aria-pressed="false"><img src="images/flags/hr.svg" alt="" width="24" height="18" loading="lazy" />Croácia</button></li>
+            </ul>
+          </div>
+          <div>
+            <h3>Ásia, Oceania e África</h3>
+            <ul>
+              <li><button type="button" class="pais" data-pais="cn" data-artigo="a China" aria-pressed="false"><img src="images/flags/cn.svg" alt="" width="24" height="18" loading="lazy" />China</button></li>
+              <li><button type="button" class="pais" data-pais="kr" data-artigo="a Coreia do Sul" aria-pressed="false"><img src="images/flags/kr.svg" alt="" width="24" height="18" loading="lazy" />Coreia do Sul</button></li>
+              <li><button type="button" class="pais" data-pais="my" data-artigo="a Malásia" aria-pressed="false"><img src="images/flags/my.svg" alt="" width="24" height="18" loading="lazy" />Malásia</button></li>
+              <li><button type="button" class="pais" data-pais="in" data-artigo="a Índia" aria-pressed="false"><img src="images/flags/in.svg" alt="" width="24" height="18" loading="lazy" />Índia</button></li>
+              <li><button type="button" class="pais" data-pais="ae" data-artigo="Dubai" aria-pressed="false"><img src="images/flags/ae.svg" alt="" width="24" height="18" loading="lazy" />Dubai (EAU)</button></li>
+              <li><button type="button" class="pais" data-pais="au" data-artigo="a Austrália" aria-pressed="false"><img src="images/flags/au.svg" alt="" width="24" height="18" loading="lazy" />Austrália</button></li>
+              <li><button type="button" class="pais" data-pais="za" data-artigo="a África do Sul" aria-pressed="false"><img src="images/flags/za.svg" alt="" width="24" height="18" loading="lazy" />África do Sul</button></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== OUTSOURCING ===================== -->
+    <section class="outsourcing" id="outsourcing">
+      <img class="outsourcing__marca" src="images/logo-marca-branca.svg" alt="" width="172" height="198" loading="lazy" />
+      <div class="container">
+        <h2>Terceirize toda a sua área de comércio exterior</h2>
+        <p class="texto-grande">
+          Uma equipe especializada assume a operação do início ao fim, da negociação
+          internacional ao desembaraço aduaneiro.
+        </p>
+        <div class="outsourcing__perfis">
+          <div>
+            <h3>Sua empresa não tem área de comex</h3>
+            <p>Você opera no exterior sem precisar montar um departamento nem formar especialistas.</p>
+          </div>
+          <div>
+            <h3>Sua empresa já tem, e quer gastar menos</h3>
+            <p>Grandes empresas reduzem custo operacional, prazos, riscos e retrabalho em cada etapa.</p>
+          </div>
+        </div>
+        <a class="botao botao--dourado" href="#contato" data-operacao="terceirizar">Quero terceirizar <svg class="seta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </section>
+
+    <!-- ===================== DÚVIDAS ===================== -->
+    <section class="secao" id="duvidas">
+      <div class="container duvidas">
+        <h2>Dúvidas comuns antes de começar</h2>
+        <div>
+          <details open>
+            <summary>Minha empresa nunca importou nem exportou. Vocês atendem?</summary>
+            <p>Sim. Estruturamos a operação do zero, e o outsourcing é indicado justamente para empresas sem experiência própria em comércio exterior.</p>
+          </details>
+          <details>
+            <summary>Quanto custa importar o meu produto?</summary>
+            <p>Depende do produto, da classificação tarifária (NCM), da origem, do volume e do transporte. Por isso fazemos a planilha de custos estimados, que reúne esses itens antes de você fechar a compra.</p>
+          </details>
+          <details>
+            <summary>Preciso ter o Radar Siscomex?</summary>
+            <p>Para importar ou exportar em nome próprio, a empresa precisa estar habilitada na Receita Federal, o que o mercado chama de Radar. Se a sua ainda não está, conte isso na primeira conversa.</p>
+          </details>
+          <details>
+            <summary>O que devo informar no primeiro contato?</summary>
+            <p>O produto, o país de origem ou destino e, se souber, o volume aproximado. Se ainda não tiver tudo definido, mande o que já sabe.</p>
+          </details>
+          <details>
+            <summary>Com quem eu vou falar?</summary>
+            <p>Com Dirley Cardoso, diretor comercial da DOC. O mesmo número atende por WhatsApp, WeChat e Telegram.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CONTATO =====================
+         O formulário não envia nada para servidor nenhum: ele só monta a
+         mensagem e abre o WhatsApp (ou o e-mail) da pessoa. -->
+    <section class="contato" id="contato">
+      <div class="container contato__grade">
+        <div class="contato__dados">
+          <h2>Conte o que você quer comprar ou vender</h2>
+          <!-- TROCAR: quando houver uma foto do Dirley, coloque aqui. Rosto de
+               verdade é um dos sinais de confiança mais fortes do site. -->
+          <p class="contato__pessoa"><strong>Dirley Cardoso</strong>Diretor comercial. É quem responde a sua mensagem.</p>
+          <dl>
+            <div><dt>WhatsApp, WeChat e Telegram</dt><dd><a href="https://wa.me/5592982460567" target="_blank" rel="noopener">+55 (92) 98246-0567</a></dd></div>
+            <div><dt>E-mail</dt><dd><a href="mailto:dirley.cardoso@docworldbusiness.com">dirley.cardoso@docworldbusiness.com</a></dd></div>
+            <div><dt>Escritório</dt><dd>Edifício Rio Madeira, Sala 901<br />Rua Costa Azevedo, 9, Centro, Manaus/AM<br /><a class="link-seta link-seta--claro" href="https://www.google.com/maps/search/?api=1&amp;query=Rua%20Costa%20Azevedo%2C%209%2C%20Centro%2C%20Manaus%20-%20AM" target="_blank" rel="noopener">Abrir no Google Maps <svg class="seta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></dd></div>
+          </dl>
+        </div>
+
+        <form class="formulario" id="formulario" action="https://wa.me/5592982460567" method="get" target="_blank">
+          <fieldset>
+            <legend>O que você precisa?</legend>
+            <div class="opcoes">
+              <label><input type="radio" name="operacao" value="importar" checked /><span>Importar</span></label>
+              <label><input type="radio" name="operacao" value="exportar" /><span>Exportar</span></label>
+              <label><input type="radio" name="operacao" value="terceirizar" /><span>Terceirizar</span></label>
+            </div>
+          </fieldset>
+          <div class="campo campo--largo">
+            <label for="produto">Produto ou segmento</label>
+            <input id="produto" name="produto" type="text" autocomplete="off" maxlength="120" placeholder="Ex.: componentes eletrônicos…" />
+          </div>
+          <div class="campo">
+            <label for="pais" id="rotuloPais">País de origem</label>
+            <select id="pais" name="pais">
+              <option value="">Ainda não sei</option>
+              <option value="za">África do Sul</option>
+              <option value="de">Alemanha</option>
+              <option value="ar">Argentina</option>
+              <option value="au">Austrália</option>
+              <option value="be">Bélgica</option>
+              <option value="ca">Canadá</option>
+              <option value="cn">China</option>
+              <option value="co">Colômbia</option>
+              <option value="kr">Coreia do Sul</option>
+              <option value="hr">Croácia</option>
+              <option value="dk">Dinamarca</option>
+              <option value="ae">Dubai (EAU)</option>
+              <option value="es">Espanha</option>
+              <option value="us">Estados Unidos</option>
+              <option value="fr">França</option>
+              <option value="nl">Holanda</option>
+              <option value="hu">Hungria</option>
+              <option value="in">Índia</option>
+              <option value="ie">Irlanda</option>
+              <option value="it">Itália</option>
+              <option value="my">Malásia</option>
+              <option value="mx">México</option>
+              <option value="no">Noruega</option>
+              <option value="pa">Panamá</option>
+              <option value="py">Paraguai</option>
+              <option value="pl">Polônia</option>
+              <option value="pt">Portugal</option>
+              <option value="gb">Reino Unido</option>
+              <option value="cz">República Tcheca</option>
+              <option value="se">Suécia</option>
+              <option value="outro">Outro país</option>
+            </select>
+          </div>
+          <div class="campo">
+            <label for="nome">Seu nome e empresa</label>
+            <input id="nome" name="nome" type="text" autocomplete="name" maxlength="120" placeholder="Ex.: Ana, Metal Norte…" />
+          </div>
+          <div class="previa">
+            <p class="previa__rotulo">Sua mensagem fica assim</p>
+            <output class="previa__balao" id="previa" for="produto pais nome">Olá! Vim pelo site da DOC e quero importar.</output>
+          </div>
+          <button class="botao botao--azul botao--cheio" type="submit"><svg class="icone" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2Zm5.7 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.1.1-1.8-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 1-2.2.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.4.2.5.7 1.8.8 1.9.1.2.1.3 0 .5-.1.2-.1.3-.3.5l-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.6-.1.2.1 1.5.7 1.8.8.3.1.5.2.5.3.1.2.1.6-.1 1.2Z"/></svg> Abrir no WhatsApp</button>
+          <p class="formulario__nota">
+            Nada fica guardado neste site. Você revisa a mensagem no WhatsApp antes de enviar.
+            Prefere e-mail? <a id="linkEmail" href="mailto:dirley.cardoso@docworldbusiness.com">Mandar por e-mail</a>.
+          </p>
+        </form>
+      </div>
+      <img class="contato__aguas" src="images/aguas-faixa.svg" alt="" width="1600" height="220" loading="lazy" />
     </section>
   </main>
 
-  <!-- ==========================================================================
-       RODAPÉ
-       TROCAR: links de redes sociais quando existirem perfis oficiais.
-       ========================================================================== -->
+  <!-- ===================== RODAPÉ =====================
+       TROCAR: assim que tiver, acrescente o CNPJ depois da razão social e o
+       link do LinkedIn oficial. São duas coisas que comprador B2B confere. -->
   <footer class="rodape">
     <div class="container rodape__grade">
-      <div class="rodape__coluna rodape__coluna--marca">
-        <div class="rodape__marca">
-          <img src="images/logo-marca-branca.png" alt="" width="26" height="30" />
-          <span>DOC International Business</span>
-        </div>
-        <p>
-          Consultoria e assessoria em comércio exterior — conectando empresas
-          brasileiras a mais de 30 mercados internacionais.
-        </p>
-        <div class="rodape__redes">
-          <!-- TROCAR: coloque os links reais das redes/perfis quando existirem -->
-          <a href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
-              <rect x="3" y="3" width="18" height="18" rx="3" />
-              <path d="M8 10.5V17M8 7.5v.01M12.5 17v-4a2 2 0 1 1 4 0v4M12.5 10.5V17" stroke-linecap="round" />
-            </svg>
-          </a>
-          <a href="mailto:dirley.cardoso@docworldbusiness.com" aria-label="E-mail">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
-              <rect x="3" y="5" width="18" height="14" rx="2" />
-              <path d="m3.5 6 8.5 6.5L20.5 6" stroke-linecap="round" stroke-linejoin="round" />
-            </svg>
-          </a>
-          <a href="https://wa.me/5592982460567" target="_blank" rel="noopener" aria-label="WhatsApp">
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-              <path
-                d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2Zm5.7 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.1.1-1.8-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 1-2.2.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.4.2.5.7 1.8.8 1.9.1.2.1.3 0 .5-.1.2-.1.3-.3.5l-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.6-.1.2.1 1.5.7 1.8.8.3.1.5.2.5.3.1.2.1.6-.1 1.2Z"
-              />
-            </svg>
-          </a>
-        </div>
+      <div class="rodape__marca" translate="no">
+        <img src="images/logo-marca.svg" alt="" width="52" height="60" loading="lazy" />
+        <p><strong>DOC International Business Ltda.</strong><br />Rua Costa Azevedo, 9, Sala 901, Centro, Manaus/AM</p>
       </div>
-
-      <div class="rodape__coluna">
-        <h3>Navegação</h3>
-        <ul>
-          <li><a href="#sobre">Sobre</a></li>
-          <li><a href="#mercados">Mercados de atuação</a></li>
-          <li><a href="#servicos">Serviços</a></li>
-          <li><a href="#logistica">Logística</a></li>
-          <li><a href="#outsourcing">Outsourcing</a></li>
-        </ul>
-      </div>
-
-      <div class="rodape__coluna">
-        <h3>Contato</h3>
-        <ul>
-          <li><a href="https://wa.me/5592982460567">+55 (92) 98246-0567</a></li>
-          <li><a href="mailto:dirley.cardoso@docworldbusiness.com">dirley.cardoso@docworldbusiness.com</a></li>
-          <li><span>Rua Costa Azevedo, 9 — Centro, Manaus/AM</span></li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="rodape__base">
-      <div class="container rodape__base-conteudo">
-        <p class="rodape__copyright">
-          &copy; <span id="anoAtual"></span> DOC International Business Ltda. Todos os direitos reservados.
-        </p>
-        <p class="rodape__creditos">
-          Desenvolvido por <a href="https://www.dcodes.com.br/" target="_blank" rel="noopener">DCodes</a>
-        </p>
-      </div>
+      <ul>
+        <li><a href="https://wa.me/5592982460567" target="_blank" rel="noopener">+55 (92) 98246-0567</a></li>
+        <li><a href="mailto:dirley.cardoso@docworldbusiness.com">dirley.cardoso@docworldbusiness.com</a></li>
+      </ul>
+      <p class="rodape__base">
+        <span>&copy; <span id="anoAtual">2026</span> DOC International Business Ltda.</span>
+        <span>Desenvolvido por <a href="https://www.dcodes.com.br/" target="_blank" rel="noopener">DCodes</a></span>
+      </p>
     </div>
   </footer>
 
-  <!-- Botão flutuante de WhatsApp — visível em toda a navegação -->
-  <a
-    href="https://wa.me/5592982460567?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20DOC%20International%20Business%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es."
-    target="_blank"
-    rel="noopener"
-    class="whatsapp-flutuante"
-    aria-label="Falar no WhatsApp"
-  >
-    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-      <path
-        d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2Zm5.7 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.1.1-1.8-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 1-2.2.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.4.2.5.7 1.8.8 1.9.1.2.1.3 0 .5-.1.2-.1.3-.3.5l-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.6-.1.2.1 1.5.7 1.8.8.3.1.5.2.5.3.1.2.1.6-.1 1.2Z"
-      />
-    </svg>
+  <a class="whatsapp-flutuante" href="https://wa.me/5592982460567?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20DOC%20e%20gostaria%20de%20falar%20sobre%20com%C3%A9rcio%20exterior." target="_blank" rel="noopener" aria-label="Conversar no WhatsApp">
+    <svg class="icone" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2Zm5.7 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.1.1-1.8-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 1-2.2.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.4.2.5.7 1.8.8 1.9.1.2.1.3 0 .5-.1.2-.1.3-.3.5l-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.6-.1.2.1 1.5.7 1.8.8.3.1.5.2.5.3.1.2.1.6-.1 1.2Z"/></svg>
   </a>
 
   <script src="js/main.js"></script>

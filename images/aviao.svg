@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 480">
+<defs><linearGradient id="f" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".6" stop-color="#f1f5fb"/><stop offset="1" stop-color="#b9c8de"/></linearGradient><linearGradient id="a" x1="0" x2="1"><stop offset="0" stop-color="#b9c8de"/><stop offset="1" stop-color="#e9eff8"/></linearGradient></defs>
+<g id="s" fill="#0a1a40" fill-opacity=".16" transform="translate(-34 58)"><path d="M530 210C528 196 500 184 462 184H96L40 170V250L96 236H462C500 236 528 224 530 210Z"/><path d="M340 190L214 20H176L236 190ZM340 230L214 400H176L236 230ZM100 192L48 116H22L46 196ZM100 228L48 304H22L46 224Z"/></g>
+<g fill="#12377a"><rect x="262" y="104" width="54" height="22" rx="10"/><rect x="226" y="50" width="48" height="20" rx="9"/><rect x="262" y="294" width="54" height="22" rx="10"/><rect x="226" y="350" width="48" height="20" rx="9"/></g><g fill="#b08d4c"><rect x="306" y="104" width="10" height="22" rx="4"/><rect x="264" y="50" width="10" height="20" rx="4"/><rect x="306" y="294" width="10" height="22" rx="4"/><rect x="264" y="350" width="10" height="20" rx="4"/></g>
+<path fill="url(#a)" d="M344 192L216 16Q212 12 206 12H180L238 192ZM344 228L216 404Q212 408 206 408H180L238 228Z"/>
+<path fill="#164f97" d="M216 16Q212 12 206 12H180L190 44H236ZM216 404Q212 408 206 408H180L190 376H236Z"/>
+<path fill="none" stroke="#8fa5c6" stroke-width="2" d="M232 176L186 34M232 244L186 386"/>
+<path fill="url(#a)" d="M104 196L54 120Q52 117 48 117H26L50 198ZM104 224L54 300Q52 303 48 303H26L50 222Z"/><path fill="#164f97" d="M54 120Q52 117 48 117H26L33 140H67ZM54 300Q52 303 48 303H26L33 280H67Z"/>
+<path fill="url(#f)" d="M536 210C534 196 506 183 468 183H130C90 184 40 200 20 210C40 220 90 236 130 237H468C506 237 534 224 536 210Z"/>
+<path fill="#0a1a40" d="M508 194C518 199 524 204 526 210C524 216 518 221 508 226C512 216 512 204 508 194Z"/>
+<path fill="#164f97" d="M20 208L118 206Q124 210 118 214L20 212Z"/><path fill="none" stroke="#8fa5c6" stroke-opacity=".5" stroke-width="1.500" d="M440 184V236M170 184V236"/></svg>

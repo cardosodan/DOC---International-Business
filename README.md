@@ -13,7 +13,8 @@ hospedagem, inclusive as gratuitas (Netlify, Vercel, GitHub Pages).
 ## Por que uma página só (com âncoras)?
 
 Uma `index.html` só, com seções navegadas por âncoras (`#sobre`,
-`#mercados`, `#servicos`, `#logistica`, `#outsourcing`, `#contato`), em vez
+`#servicos`, `#como-funciona`, `#logistica`, `#mercados`, `#outsourcing`,
+`#duvidas`, `#contato`), em vez
 de páginas separadas por assunto. Motivos:
 
 - **O visitante-alvo (decisor de compras/operações de outra empresa) quer
@@ -33,35 +34,28 @@ de páginas separadas por assunto. Motivos:
 ## Estrutura de pastas
 
 ```
-doc-international-business/
-├── index.html              → todo o conteúdo do site (seções comentadas)
-├── css/
-│   └── style.css            → TODO o visual: cores, fontes, layout, animações
-├── js/
-│   └── main.js                → menu mobile, scroll reveal, abas de serviços,
-│                                  contador animado, ano do rodapé
-├── images/
-│   ├── logo-marca.png            → logo oficial (recortada do cartão, fundo
-│   │                                transparente) — cabeçalho e Sobre
-│   ├── logo-marca-branca.png      → mesma logo, recolorida em branco, usada
-│   │                                sobre fundos escuros (rodapé)
-│   ├── logo-marca-quadrado.png      → logo com padding, canvas quadrado —
-│   │                                  só serve de base pros favicons
-│   ├── favicon.png                    → favicon (192×192, gerado a partir da logo)
-│   ├── apple-touch-icon.png            → ícone para tela inicial (iOS)
-│   ├── favicon-512.png                  → versão em alta resolução do ícone
-│   ├── og-image.jpg                      → imagem de preview ao compartilhar o link
-│   └── flags/                              → bandeiras SVG dos 30 mercados (seção 2.4)
-└── README.md                → este arquivo
+├── index.html            → todo o conteúdo (seções comentadas)
+├── css/style.css         → todo o visual; variáveis no topo
+├── js/main.js            → menu, formulário, mapa, botão flutuante
+├── fonts/                → Montserrat e Manrope (licença OFL)
+└── images/
+    ├── logo-marca.svg, logo-marca-branca.svg → logo redesenhada em vetor
+    ├── logo-marca.png         → recorte original do cartão (referência)
+    ├── aguas*.svg             → Encontro das Águas (início e rodapé)
+    ├── navio, aviao, caminhao, trem (.svg)   → veículos vistos de cima
+    ├── favicon*.png, apple-touch-icon.png, og-image.jpg
+    └── flags/                 → bandeiras (flag-icons, licença MIT)
 ```
 
-Não há fotografias de banco de imagens no projeto — o visual é 100%
-gráfico (gradiente em azul-marinho + rede de pontos/linhas em SVG,
-simbolizando conexão internacional), o que evita depender de fotos de
-stock genéricas e mantém o site leve. As bandeiras em `images/flags/`
-são arquivos SVG locais (não um link ao vivo pra CDN nenhuma) do pacote
-open source [flag-icons](https://github.com/lipis/flag-icons) (licença
-MIT, uso comercial livre) — o site continua 100% autocontido.
+## A ideia do visual
+
+- **Os dois rios.** O azul-marinho e o dourado da marca são também as cores
+  do Rio Negro e do Solimões. Aparecem em campos grandes no início, nos
+  serviços e no rodapé.
+- **O "D" da logo.** Lado esquerdo reto, lado direito arredondado. Botões,
+  painéis e formulário usam esse recorte.
+- As ilustrações são originais. O mapa usa dados do Natural Earth (domínio
+  público).
 
 ---
 
@@ -90,32 +84,16 @@ um clique direito em `index.html` → "Open with Live Server".
 
 ## 2. Customização
 
-### 2.1. Cores (1 arquivo só: `css/style.css`)
+### 2.1. Cores
 
-Abra `css/style.css`, bloco `:root` no topo do arquivo:
-
-```css
-:root {
-  --cor-primaria: #12377a;      /* azul-marinho: títulos, botões, ícones */
-  --cor-primaria-escura: #0a1a40;
-  --cor-dourado: #b08d4c;       /* detalhe premium, usar com moderação */
-  --cor-fundo-alt: #f4f6f9;     /* cinza muito claro das seções alternadas */
-  ...
-}
-```
-
-Troque só esses valores hexadecimais — o resto do site (botões, ícones,
-sombras, hover, faixa de outsourcing) se ajusta sozinho, porque tudo
-referencia essas variáveis.
+Bloco `:root` no topo de `css/style.css`. As ilustrações em `images/*.svg`
+têm as cores dentro do próprio arquivo e não acompanham essas variáveis.
 
 ### 2.2. Fontes
 
-O site usa **Montserrat** (títulos, peso forte) + **Inter** (corpo de
-texto), carregadas via Google Fonts. Para trocar:
-
-1. No `index.html`, troque o link do Google Fonts no `<head>`.
-2. No `css/style.css`, troque `--fonte-titulo`/`--fonte-corpo` no `:root`
-   para o nome exato da fonte nova.
+**Montserrat** (títulos) e **Manrope** (texto), servidas da pasta `fonts/`,
+sem chamada ao Google. Para trocar, substitua os `.woff2` e ajuste os
+`@font-face` no topo do CSS.
 
 ### 2.3. Textos e dados de contato
 
@@ -126,80 +104,48 @@ conteúdo (nome da empresa, serviços de importação/exportação, mercados de
 atuação, dados de contato do diretor comercial) já está preenchido com as
 informações reais fornecidas pela empresa:
 
-- **WhatsApp / telefone**: `+55 (92) 98246-0567` — aparece em
-  `wa.me/5592982460567` em 5 lugares (menu, hero, outsourcing, contato,
-  botão flutuante). Se o número mudar, use Buscar-e-substituir do seu
-  editor para trocar todas as ocorrências de uma vez.
+- **WhatsApp / telefone**: `+55 (92) 98246-0567`. Aparece como
+  `5592982460567` no `index.html` e na constante `WHATSAPP` do
+  `js/main.js`. Se mudar, troque nos dois arquivos.
 - **E-mail**: `dirley.cardoso@docworldbusiness.com`
 - **Endereço**: Edifício Rio Madeira, Rua Costa Azevedo, 9 — Sala 901 —
   Centro, Manaus/AM
 - **Responsável comercial**: Dirley Cardoso, Commercial Director
 
-### 2.4. Mercados de atuação (seção `#mercados`)
+### 2.4. Mercados (seção `#mercados`)
 
-Cada país é um `<li class="pais">` com um emoji de bandeira
-(`<span class="pais__bandeira">🇵🇹</span>`) + nome. Para adicionar, remover
-ou mover um país entre grupos (Ásia & Oceania / Oriente Médio & África /
-Américas / Europa), edite a lista dentro do `<div class="mercados__grupo">`
-correspondente — cada item é independente, não precisa reindexar nada.
+Cada país aparece em três lugares, ligados pelo código ISO (`cn`, `us`...):
 
-Cada bandeira é um `<img src="images/flags/xx.svg">`, onde `xx` é o
-código ISO 3166-1 alpha-2 do país (`cn` = China, `us` = Estados Unidos,
-`gb` = Reino Unido, etc.). Para adicionar um país que ainda não tenha
-bandeira baixada, pegue o SVG equivalente em
-[github.com/lipis/flag-icons](https://github.com/lipis/flag-icons/tree/main/flags/4x3)
-e salve em `images/flags/xx.svg` — o CSS já reserva o tamanho certo
-(26×19px, cantos levemente arredondados), não precisa ajustar layout.
+1. o botão `.pais` na lista (`data-artigo` é o nome com artigo, "a China",
+   usado para montar as frases);
+2. dois `<path data-pais="..">` no mapa: o território e a rota;
+3. a `<option>` no formulário de contato.
 
-### 2.5. Serviços (abas Importação/Exportação)
+Para remover um país, apague os três e atualize o "30 países".
 
-Cada serviço é um `<li class="servico-item">` dentro do painel certo
-(`#painel-importacao` ou `#painel-exportacao`). Duplique ou apague um item
-para adicionar/remover um serviço da lista — o layout em grade se ajusta
-sozinho.
+### 2.5. Serviços
 
-### 2.6. Logo oficial
+Cada serviço é um `<li>` em `#servicos`. Se o total mudar, atualize também
+o "18" do início da página.
 
-`images/logo-marca.png` é a logo real da empresa (o monograma "DC"),
-recortada e com fundo transparente a partir do cartão de visita enviado —
-não é mais um placeholder. Aparece em três lugares: cabeçalho
-(`.marca__icone`), marca d'água bem discreta atrás do card de citação da
-seção "Sobre" (`.sobre__marca-dagua`) e rodapé (nesse caso usando
-`images/logo-marca-branca.png`, a mesma logo recolorida em branco — sobre
-o azul-marinho escuro do rodapé, a versão azul original ficava com pouco
-contraste). Favicon e `og-image.jpg` também já foram gerados a partir dela.
+### 2.6. Formulário de contato
 
-Se um dia a empresa mandar um arquivo vetorial oficial (SVG/AI/EPS) mais
-nítido que este recorte (a fonte é uma foto de cartão de visita, então a
-resolução é limitada — ainda assim nítida o bastante em qualquer tamanho
-usado no site hoje):
+Não usa servidor e não guarda nada: monta a mensagem e abre o WhatsApp ou o
+e-mail de quem está visitando. A lógica está em `ativarFormulario()`.
 
-1. Repita o recorte com fundo transparente (mesma técnica: qualquer editor
-   de imagem, ou peça pra eu processar de novo) e sobrescreva
-   `images/logo-marca.png` — mantendo o nome do arquivo, nada mais no
-   `index.html`/`css/style.css` precisa mudar.
-2. Gere também `images/logo-marca-branca.png` (mesma logo, só recolorida
-   em branco sólido) e `images/logo-marca-quadrado.png` (canvas quadrado,
-   com folga) a partir do arquivo novo.
-3. Regenere `images/favicon.png`, `apple-touch-icon.png`, `favicon-512.png`
-   (redimensionando `logo-marca-quadrado.png`) e `images/og-image.jpg`.
+### 2.7. O que ainda falta para passar mais confiança
 
-### 2.7. Redes sociais e mapa
-
-- **LinkedIn/redes**: no rodapé, troque `href="https://www.linkedin.com/"`
-  pelo perfil real da empresa. Se não existir ainda, pode apagar o `<a>`
-  daquele ícone.
-- **Mapa (Google Maps)**: já aponta para "Rua Costa Azevedo, 9 - Centro,
-  Manaus - AM" via busca por texto. Para um pino exato (não só busca),
-  use o método oficial: Google Maps → busque o endereço → **Compartilhar**
-  → **Incorporar um mapa** → copie o `<iframe>` gerado e cole no lugar do
-  atual, na seção `#contato`.
+- **CNPJ** no rodapé.
+- **Foto do Dirley** no bloco de contato.
+- **LinkedIn oficial**. O ícone antigo levava para a página inicial do
+  LinkedIn, por isso saiu.
+- **Depoimentos ou casos de clientes**, com autorização.
 
 ### 2.8. SEO e Open Graph
 
 No `<head>` do `index.html`, `<title>`/`meta description`/tags `og:*` já
-estão preenchidas com o posicionamento real da empresa. Atualize apenas
-`og:url` e `<link rel="canonical">` para o domínio definitivo assim que o
+estão preenchidas com o posicionamento real da empresa. Atualize
+`og:url`, `og:image` e `<link rel="canonical">` para o domínio definitivo assim que o
 site for publicado (ver seção 3).
 
 ---
@@ -292,12 +238,10 @@ não é erro de configuração. Acompanhe em
 
 - [ ] Todos os `TROCAR` no `index.html` foram revisados (Ctrl+F por
       "TROCAR")
-- [x] Logo oficial aplicada (ver seção 2.6) — recortada do cartão de
-      visita; trocar por um vetor oficial se/quando a empresa mandar um
-- [ ] Link do LinkedIn/redes sociais atualizado no rodapé
-- [ ] Número de WhatsApp testado nos 5 pontos do site (menu, hero,
-      outsourcing, contato, botão flutuante)
-- [ ] Mapa mostra o pino certo (abra o `iframe` isoladamente para conferir)
+- [ ] CNPJ, foto e LinkedIn incluídos (ver seção 2.7)
+- [ ] Número de WhatsApp testado no início, no formulário, no rodapé e no
+      botão flutuante
+- [ ] Link "Abrir no Google Maps" cai no endereço certo
 - [ ] `og:url` e `<link rel="canonical">` apontando para o domínio final,
       não mais o placeholder
 - [ ] Testado o preview de compartilhamento colando o link publicado numa
