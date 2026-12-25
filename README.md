@@ -89,6 +89,10 @@ um clique direito em `index.html` → "Open with Live Server".
 Bloco `:root` no topo de `css/style.css`. As ilustrações em `images/*.svg`
 têm as cores dentro do próprio arquivo e não acompanham essas variáveis.
 
+**Ao mudar o CSS ou o JS, troque o código `?v=` no `index.html`** (na linha
+do `style.css` e na do `main.js`). Sem isso, quem já visitou o site recebe a
+página nova com o arquivo antigo guardado no navegador, e o layout quebra.
+
 ### 2.2. Fontes
 
 **Montserrat** (títulos) e **Manrope** (texto), servidas da pasta `fonts/`,

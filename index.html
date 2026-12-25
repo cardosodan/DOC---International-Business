@@ -31,7 +31,10 @@
 
   <link rel="preload" href="fonts/montserrat.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="fonts/manrope.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="css/style.css" />
+  <!-- O "?v=" obriga o navegador a baixar o arquivo novo. SEMPRE troque esse
+       código (aqui e no main.js, no fim da página) ao mudar o CSS ou o JS. Sem
+       isso, quem já visitou o site vê a página nova com o visual antigo. -->
+  <link rel="stylesheet" href="css/style.css?v=aab27215" />
 
   <!-- Dados estruturados: ajudam o Google a mostrar endereço e telefone. -->
   <script type="application/ld+json">
@@ -583,6 +586,6 @@
     <svg class="icone" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2Zm5.7 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.1.1-1.8-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 1-2.2.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.4.2.5.7 1.8.8 1.9.1.2.1.3 0 .5-.1.2-.1.3-.3.5l-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.6-.1.2.1 1.5.7 1.8.8.3.1.5.2.5.3.1.2.1.6-.1 1.2Z"/></svg>
   </a>
 
-  <script src="js/main.js"></script>
+  <script src="js/main.js?v=073b8d7e"></script>
 </body>
 </html>
