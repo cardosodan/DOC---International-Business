@@ -765,10 +765,9 @@ a:hover > .seta {
   }
 }
 
-/* --h é a altura da cena. Os veículos são medidos por ela para ficarem na
-   mesma escala da pista (largura do caminhão x largura da faixa, etc.). */
+/* --h é a altura da cena. O navio é medido por ela para manter a escala. */
 .pista {
-  --h: clamp(190px, 17vw, 250px);
+  --h: clamp(200px, 19vw, 340px);
   position: relative;
   display: flex;
   align-items: center;
@@ -810,15 +809,31 @@ a:hover > .seta {
   height: auto;
   translate: 0 -50%;
 }
+/* Fotos: ocupam o lado direito e nascem do azul do texto. Os 108% de largura
+   são a sobra que o movimento da rolagem usa. */
+.pista--foto .pista__cena {
+  left: 24%;
+  overflow: hidden;
+}
+.pista--foto .pista__cena::after {
+  background: linear-gradient(90deg, var(--marinho) 4%, rgb(10 29 71 / 0.6) 15%, rgb(10 29 71 / 0) 30%);
+}
+.pista--foto img {
+  inset: 0 0 auto auto;
+  width: 108%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 50%;
+  translate: none;
+}
 .pista--ar {
   height: calc(var(--h) * 1.3);
 }
 .pista--ar .pista__cena {
-  background-image: url("../images/real/pista-ar.webp");
+  left: 38%;
 }
 .pista--ar img {
-  width: calc(var(--h) * 1.28);
-  right: 17%;
+  object-position: 50% 45%;
 }
 .pista--mar .pista__cena {
   background-image: url("../images/real/pista-mar.webp");
@@ -826,22 +841,6 @@ a:hover > .seta {
 .pista--mar img {
   width: calc(var(--h) * 5);
   right: -3%;
-}
-.pista--estrada .pista__cena {
-  background-image: url("../images/real/pista-estrada.webp");
-}
-.pista--estrada img {
-  width: calc(var(--h) * 2.85);
-  right: 11%;
-  translate: 0 -41.9%;
-}
-.pista--trilho .pista__cena {
-  background-image: url("../images/real/pista-trilho.webp");
-}
-.pista--trilho img {
-  width: calc(var(--h) * 5.28);
-  right: -1%;
-  translate: 0 -42.5%;
 }
 
 @media (max-width: 999px) {
@@ -857,25 +856,25 @@ a:hover > .seta {
     max-width: none;
     margin-bottom: 22px;
   }
-  .pista__cena {
+  .pista .pista__cena {
     position: relative;
+    left: 0;
     height: var(--h);
   }
-  .pista__cena::after {
+  .pista .pista__cena::after {
     content: none;
   }
   .pista--ar .pista__cena {
     height: calc(var(--h) * 1.35);
   }
   .pista--estrada img {
-    width: calc(var(--h) * 2.2);
-    right: 2%;
+    object-position: 63% 50%;
   }
   .pista--mar img {
     width: calc(var(--h) * 4);
   }
   .pista--trilho img {
-    right: 6%;
+    object-position: 97% 50%;
   }
 }
 
@@ -885,6 +884,14 @@ a:hover > .seta {
     .pista__cena img {
       animation: passar linear both;
       animation-timeline: view();
+    }
+    .pista--foto img {
+      animation-name: passar-foto;
+    }
+    @keyframes passar-foto {
+      to {
+        transform: translateX(7.4%);
+      }
     }
     @keyframes passar {
       from {

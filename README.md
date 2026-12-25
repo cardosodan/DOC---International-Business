@@ -41,8 +41,9 @@ de páginas separadas por assunto. Motivos:
 └── images/
     ├── logo-marca.svg, logo-marca-branca.svg → logo redesenhada em vetor
     ├── logo-marca.png         → recorte original do cartão (referência)
-    ├── real/                  → cenas realistas em 3D (as que o site usa):
-    │                            água, navio, avião, caminhão, trem e pistas
+    ├── real/                  → cenas realistas (as que o site usa):
+    │                            aguas*, navio*, pista-mar → 3D
+    │                            foto-aviao, foto-caminhao, foto-trem → IA
     ├── aguas*.svg, navio.svg, aviao.svg, caminhao.svg, trem.svg
     │                          → versão em desenho, guardada para voltar atrás
     ├── favicon*.png, apple-touch-icon.png, og-image.jpg
@@ -56,8 +57,10 @@ de páginas separadas por assunto. Motivos:
   serviços e no rodapé.
 - **O "D" da logo.** Lado esquerdo reto, lado direito arredondado. Botões,
   painéis e formulário usam esse recorte.
-- As cenas são originais, modeladas e renderizadas em 3D (Blender) com os
-  programas da pasta `ferramentas/cenas-3d/`. Não são fotos de operações reais.
+- Água e navio são cenas 3D (Blender) feitas com os programas da pasta
+  `ferramentas/cenas-3d/`. Avião, caminhão e trem são imagens geradas por IA no
+  Canva da conta do dono do site. Nenhuma é foto de operação real da DOC.
+  Para voltar às versões 3D de avião, caminhão e trem, use o commit `d77b50b`.
   Para voltar aos desenhos, recupere o `index.html` e o `css/style.css` do
   commit `272fdaa`.
 - O mapa usa dados do Natural Earth (domínio
