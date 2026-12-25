@@ -41,8 +41,10 @@ de páginas separadas por assunto. Motivos:
 └── images/
     ├── logo-marca.svg, logo-marca-branca.svg → logo redesenhada em vetor
     ├── logo-marca.png         → recorte original do cartão (referência)
-    ├── aguas*.svg             → Encontro das Águas (início e rodapé)
-    ├── navio, aviao, caminhao, trem (.svg)   → veículos vistos de cima
+    ├── real/                  → cenas realistas em 3D (as que o site usa):
+    │                            água, navio, avião, caminhão, trem e pistas
+    ├── aguas*.svg, navio.svg, aviao.svg, caminhao.svg, trem.svg
+    │                          → versão em desenho, guardada para voltar atrás
     ├── favicon*.png, apple-touch-icon.png, og-image.jpg
     └── flags/                 → bandeiras (flag-icons, licença MIT)
 ```
@@ -54,7 +56,11 @@ de páginas separadas por assunto. Motivos:
   serviços e no rodapé.
 - **O "D" da logo.** Lado esquerdo reto, lado direito arredondado. Botões,
   painéis e formulário usam esse recorte.
-- As ilustrações são originais. O mapa usa dados do Natural Earth (domínio
+- As cenas são originais, modeladas e renderizadas em 3D (Blender) com os
+  programas da pasta `ferramentas/cenas-3d/`. Não são fotos de operações reais.
+  Para voltar aos desenhos, recupere o `index.html` e o `css/style.css` do
+  commit `272fdaa`.
+- O mapa usa dados do Natural Earth (domínio
   público).
 
 ---

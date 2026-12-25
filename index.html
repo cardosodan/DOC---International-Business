@@ -34,7 +34,7 @@
   <!-- O "?v=" obriga o navegador a baixar o arquivo novo. SEMPRE troque esse
        código (aqui e no main.js, no fim da página) ao mudar o CSS ou o JS. Sem
        isso, quem já visitou o site vê a página nova com o visual antigo. -->
-  <link rel="stylesheet" href="css/style.css?v=aab27215" />
+  <link rel="stylesheet" href="css/style.css?v=3dae7a42" />
 
   <!-- Dados estruturados: ajudam o Google a mostrar endereço e telefone. -->
   <script type="application/ld+json">
@@ -94,10 +94,15 @@
     <section class="hero" id="inicio">
       <div class="hero__cena" aria-hidden="true">
         <picture>
-          <source media="(max-width: 899px)" srcset="images/aguas-celular.svg" />
-          <img class="hero__aguas" src="images/aguas.svg" alt="" width="1600" height="900" />
+          <source media="(max-width: 899px)" srcset="images/real/aguas-celular.webp" />
+          <img class="hero__aguas" src="images/real/aguas.webp" alt="" width="2400" height="1350" fetchpriority="high" />
         </picture>
-        <div class="hero__navio"><img src="images/navio.svg" alt="" width="1620" height="380" /></div>
+        <div class="hero__navio">
+          <picture>
+            <source media="(max-width: 899px)" srcset="images/real/navio-celular.webp" />
+            <img src="images/real/navio.webp" alt="" width="2400" height="563" />
+          </picture>
+        </div>
       </div>
 
       <div class="container hero__conteudo">
@@ -266,19 +271,19 @@
       </div>
       <div class="pista pista--ar">
         <div class="container"><h3>Aéreo</h3><p>Rápido, para cargas urgentes ou de alto valor agregado.</p></div>
-        <img src="images/aviao.svg" alt="" width="560" height="480" loading="lazy" />
+        <div class="pista__cena"><img src="images/real/aviao.webp" alt="" width="760" height="718" loading="lazy" /></div>
       </div>
       <div class="pista pista--mar">
         <div class="container"><h3>Marítimo</h3><p>O melhor custo-benefício para grandes volumes.</p></div>
-        <img src="images/navio.svg" alt="" width="1620" height="380" loading="lazy" />
+        <div class="pista__cena"><img src="images/real/navio-celular.webp" alt="" width="1500" height="352" loading="lazy" /></div>
       </div>
       <div class="pista pista--estrada">
         <div class="container"><h3>Rodoviário</h3><p>Porta a porta, com integração pelas fronteiras terrestres.</p></div>
-        <img src="images/caminhao.svg" alt="" width="520" height="130" loading="lazy" />
+        <div class="pista__cena"><img src="images/real/caminhao.webp" alt="" width="1400" height="425" loading="lazy" /></div>
       </div>
       <div class="pista pista--trilho">
         <div class="container"><h3>Ferroviário</h3><p>Baixo custo em rotas e volumes específicos.</p></div>
-        <img src="images/trem.svg" alt="" width="1200" height="124" loading="lazy" />
+        <div class="pista__cena"><img src="images/real/trem.webp" alt="" width="2300" height="268" loading="lazy" /></div>
       </div>
     </section>
 
@@ -558,7 +563,7 @@
           </p>
         </form>
       </div>
-      <img class="contato__aguas" src="images/aguas-faixa.svg" alt="" width="1600" height="220" loading="lazy" />
+      <img class="contato__aguas" src="images/real/aguas-faixa.webp" alt="" width="2400" height="382" loading="lazy" />
     </section>
   </main>
 

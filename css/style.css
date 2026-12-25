@@ -409,6 +409,20 @@ a:hover > .seta {
   object-fit: cover;
   object-position: 50% 100%;
 }
+/* escurece só o lado do texto, para a leitura não disputar com a água */
+.hero__cena::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(90deg, rgb(10 29 71 / 0.72), rgb(10 29 71 / 0.5) 38%, rgb(10 29 71 / 0) 60%);
+}
+.hero__cena {
+  isolation: isolate;
+}
+.hero__navio {
+  z-index: 2;
+}
 .hero__navio {
   position: absolute;
   width: max(1500px, 104vw);
@@ -501,6 +515,9 @@ a:hover > .seta {
     align-items: start;
     min-height: 0;
     padding-bottom: min(92vw, 520px);
+  }
+  .hero__cena::before {
+    background: linear-gradient(180deg, rgb(10 29 71 / 0.72) 40%, rgb(10 29 71 / 0) 66%);
   }
   .hero__conteudo {
     padding-block: 44px 0;
@@ -748,11 +765,16 @@ a:hover > .seta {
   }
 }
 
+/* --h é a altura da cena. Os veículos são medidos por ela para ficarem na
+   mesma escala da pista (largura do caminhão x largura da faixa, etc.). */
 .pista {
+  --h: clamp(190px, 17vw, 250px);
   position: relative;
   display: flex;
   align-items: center;
-  height: clamp(180px, 17vw, 236px);
+  height: var(--h);
+  background: var(--marinho);
+  color: #fff;
   overflow: hidden;
 }
 .pista .container {
@@ -769,123 +791,98 @@ a:hover > .seta {
   margin-top: 8px;
   line-height: 1.45;
 }
-.pista > img {
+.pista__cena {
   position: absolute;
+  inset: 0;
+  background: 50% 50% / cover no-repeat;
+}
+/* por cima do veículo: ele sai do azul, sem nunca disputar com o texto */
+.pista__cena::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, var(--marinho) 22%, rgb(10 29 71 / 0.6) 34%, rgb(10 29 71 / 0) 48%);
+}
+.pista__cena img {
+  position: absolute;
+  top: 50%;
   max-width: none;
   height: auto;
+  translate: 0 -50%;
 }
 .pista--ar {
-  background: linear-gradient(90deg, #cfe1f8, #9dc0ea);
-  color: var(--marinho);
+  height: calc(var(--h) * 1.3);
 }
-.pista--ar > img {
-  width: clamp(230px, 27vw, 380px);
-  right: 16%;
+.pista--ar .pista__cena {
+  background-image: url("../images/real/pista-ar.webp");
 }
-.pista--mar {
-  background: linear-gradient(90deg, var(--marinho), #15417f);
-  color: #fff;
+.pista--ar img {
+  width: calc(var(--h) * 1.28);
+  right: 17%;
 }
-.pista--mar > img {
-  width: clamp(640px, 78vw, 1240px);
-  right: -4%;
+.pista--mar .pista__cena {
+  background-image: url("../images/real/pista-mar.webp");
 }
-.pista--estrada {
-  color: #fff;
-  background:
-    linear-gradient(#fff, #fff) 0 14px / 100% 3px no-repeat,
-    linear-gradient(#fff, #fff) 0 calc(100% - 14px) / 100% 3px no-repeat,
-    #39465f;
+.pista--mar img {
+  width: calc(var(--h) * 5);
+  right: -3%;
 }
-.pista--estrada > img {
-  width: clamp(330px, 42vw, 600px);
-  right: 12%;
+.pista--estrada .pista__cena {
+  background-image: url("../images/real/pista-estrada.webp");
 }
-.pista--trilho {
-  color: var(--marinho);
-  background:
-    linear-gradient(#5b4a2a, #5b4a2a) 0 calc(50% - 22px) / 100% 4px no-repeat,
-    linear-gradient(#5b4a2a, #5b4a2a) 0 calc(50% + 22px) / 100% 4px no-repeat,
-    repeating-linear-gradient(90deg, #96763b 0 9px, transparent 9px 26px) 0 50% / 100% 74px no-repeat,
-    var(--areia);
+.pista--estrada img {
+  width: calc(var(--h) * 2.85);
+  right: 11%;
+  translate: 0 -41.9%;
 }
-.pista--trilho .container > * {
-  margin-left: max(var(--margem), calc((100vw - var(--largura-max)) / 2));
+.pista--trilho .pista__cena {
+  background-image: url("../images/real/pista-trilho.webp");
 }
-.pista--trilho > img {
-  width: clamp(620px, 74vw, 1080px);
-  right: -6%;
-}
-/* o texto do trilho fica numa plataforma, para não disputar com os dormentes */
-.pista--trilho .container {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  width: max(37vw, 330px);
-  max-width: none;
-  height: 100%;
-  margin-left: 0;
-  padding: 0;
-  background: var(--areia);
-  border-radius: 0 60px 60px 0;
-}
-@media (min-width: 1000px) {
-  .pista--trilho > img {
-    right: -12%;
-  }
+.pista--trilho img {
+  width: calc(var(--h) * 5.28);
+  right: -1%;
+  translate: 0 -42.5%;
 }
 
-@media (max-width: 699px) {
-  .pista {
-    height: 236px;
-    align-items: flex-start;
+@media (max-width: 999px) {
+  .pista,
+  .pista--ar {
+    --h: clamp(176px, 26vw, 230px);
+    flex-direction: column;
+    align-items: stretch;
+    height: auto;
     padding-top: 26px;
   }
   .pista p {
     max-width: none;
+    margin-bottom: 22px;
   }
-  .pista > img {
-    top: auto;
-    bottom: 18px;
+  .pista__cena {
+    position: relative;
+    height: var(--h);
   }
-  .pista--ar {
-    height: 300px;
+  .pista__cena::after {
+    content: none;
   }
-  .pista--ar > img {
-    width: 230px;
-    bottom: -18px;
-    right: 8%;
+  .pista--ar .pista__cena {
+    height: calc(var(--h) * 1.35);
   }
-  .pista--mar > img {
-    width: 660px;
-    bottom: -18px;
-    right: 4%;
+  .pista--estrada img {
+    width: calc(var(--h) * 2.2);
+    right: 2%;
   }
-  .pista--estrada {
-    padding-top: 34px;
+  .pista--mar img {
+    width: calc(var(--h) * 4);
   }
-  .pista--estrada > img {
-    width: 340px;
-    bottom: 26px;
-  }
-  .pista--trilho {
-    background-position: 0 calc(100% - 78px), 0 calc(100% - 38px), 0 calc(100% - 22px), 0 0;
-  }
-  .pista--trilho .container {
-    width: 100%;
-    height: auto;
-    background: none;
-  }
-  .pista--trilho > img {
-    width: 620px;
-    bottom: 24px;
+  .pista--trilho img {
+    right: 6%;
   }
 }
 
 /* Os veículos avançam conforme a página rola (navegadores com suporte) */
 @media (prefers-reduced-motion: no-preference) {
   @supports (animation-timeline: view()) {
-    .pista > img {
+    .pista__cena img {
       animation: passar linear both;
       animation-timeline: view();
     }
@@ -1180,7 +1177,9 @@ a:hover > .seta {
 .contato {
   position: relative;
   padding-top: clamp(72px, 9vw, 120px);
-  background: var(--marinho);
+  /* a base dourada aparece no fim da faixa de água e emenda com o rodapé */
+  --agua: clamp(170px, 19vw, 340px);
+  background: linear-gradient(to top, var(--areia) calc(var(--agua) * 0.4), var(--marinho) calc(var(--agua) * 0.6));
   color: #fff;
 }
 .contato__grade {
@@ -1223,10 +1222,11 @@ a:hover > .seta {
 }
 .contato__aguas {
   width: 100%;
-  height: clamp(140px, 16vw, 260px);
-  margin: 24px 0 -2px;
+  height: var(--agua);
+  margin-top: 24px;
   object-fit: cover;
-  transform: scaleY(-1);
+  -webkit-mask-image: linear-gradient(transparent, #000 32%, #000 62%, transparent);
+  mask-image: linear-gradient(transparent, #000 32%, #000 62%, transparent);
 }
 
 .formulario {
@@ -1365,7 +1365,7 @@ a:hover > .seta {
    ========================================================================== */
 .rodape {
   position: relative;
-  padding-block: 12px 32px;
+  padding-block: 40px 32px;
   background: var(--areia);
   color: var(--marinho);
 }
