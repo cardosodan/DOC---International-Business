@@ -42,7 +42,7 @@ de páginas separadas por assunto. Motivos:
     ├── logo-marca.svg, logo-marca-branca.svg → logo redesenhada em vetor
     ├── logo-marca.png         → recorte original do cartão (referência)
     ├── real/                  → cenas realistas (as que o site usa):
-    │                            geradas por IA, em duas larguras cada
+    │                            geradas por IA
     ├── aguas*.svg, navio.svg, aviao.svg, caminhao.svg, trem.svg
     │                          → versão em desenho, guardada para voltar atrás
     ├── favicon*.png, apple-touch-icon.png, og-image.jpg
@@ -59,6 +59,8 @@ de páginas separadas por assunto. Motivos:
 - As cenas de `images/real/` são imagens geradas por IA no Canva da conta do
   dono do site, exportadas em JPG, qualidade 100, `export_quality: pro` (a
   exportação comum sai borrada). Nenhuma é foto de operação real da DOC.
+  Os quatro transportes são recortes 16:9 de 960px (`*-960.webp`); as versões
+  largas, em 2880px, estão no commit `f63e9f4`.
   As versões 3D (Blender, pasta `ferramentas/cenas-3d/`) estão no commit
   `d77b50b`.
   Para voltar aos desenhos, recupere o `index.html` e o `css/style.css` do

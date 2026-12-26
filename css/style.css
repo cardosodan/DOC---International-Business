@@ -734,7 +734,7 @@ a:hover > .seta {
 }
 
 /* ==========================================================================
-   8. LOGÍSTICA: quatro pistas vistas de cima
+   8. LOGÍSTICA: quatro modais lado a lado
    ========================================================================== */
 .logistica__titulo {
   display: grid;
@@ -752,135 +752,34 @@ a:hover > .seta {
   }
 }
 
-/* --h é a altura da cena. */
-.pista {
-  --h: clamp(130px, 13vw, 232px);
-  position: relative;
-  display: flex;
-  align-items: center;
-  height: var(--h);
-  background: var(--marinho);
-  color: #fff;
-  overflow: hidden;
+/* As fotos já vêm recortadas em 16:9 (960px, nítidas em telas retina) */
+.modais {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px 16px;
+  padding-bottom: clamp(56px, 7.5vw, 104px);
 }
-.pista .container {
-  position: relative;
-  z-index: 1;
-}
-.pista h3 {
-  font-size: clamp(1.5rem, 1.2rem + 1.2vw, 2.125rem);
-  font-weight: 600;
-  letter-spacing: -0.02em;
-}
-.pista p {
-  max-width: 19em;
-  margin-top: 8px;
-  line-height: 1.45;
-}
-.pista__cena {
-  position: absolute;
-  inset: 0;
-  background: 50% 50% / cover no-repeat;
-}
-/* por cima do veículo: ele sai do azul, sem nunca disputar com o texto */
-.pista__cena::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(90deg, var(--marinho) 22%, rgb(10 29 71 / 0.6) 34%, rgb(10 29 71 / 0) 48%);
-}
-.pista__cena img {
-  position: absolute;
-  top: 50%;
-  max-width: none;
+.modais img {
+  width: 100%;
   height: auto;
-  translate: 0 -50%;
-}
-/* Fotos: ocupam o lado direito e nascem do azul do texto. Os 108% de largura
-   são a sobra que o movimento da rolagem usa. */
-.pista--foto .pista__cena {
-  left: 24%;
-  overflow: hidden;
-}
-.pista--foto .pista__cena::after {
-  background: linear-gradient(90deg, var(--marinho) 4%, rgb(10 29 71 / 0.6) 15%, rgb(10 29 71 / 0) 30%);
-}
-.pista--foto img {
-  inset: 0 0 auto auto;
-  width: 108%;
-  height: 100%;
+  aspect-ratio: 16 / 9;
   object-fit: cover;
-  object-position: 50% 50%;
-  translate: none;
+  border-radius: var(--canto);
 }
-.pista--ar {
-  height: calc(var(--h) * 1.3);
+.modais h3 {
+  margin-top: 14px;
+  font-size: 1.1875rem;
+  font-weight: 600;
 }
-.pista--ar .pista__cena {
-  left: 55%;
+.modais p {
+  margin-top: 4px;
+  line-height: 1.45;
+  color: var(--texto-suave);
 }
-.pista--trilho img {
-  object-position: 50% 62%;
-}
-
-@media (max-width: 999px) {
-  .pista,
-  .pista--ar {
-    --h: clamp(126px, 20vw, 190px);
-    flex-direction: column;
-    align-items: stretch;
-    height: auto;
-    padding-top: 18px;
-  }
-  .pista p {
-    max-width: none;
-    margin-block: 4px 16px;
-  }
-  .pista .pista__cena {
-    position: relative;
-    left: 0;
-    height: var(--h);
-  }
-  .pista .pista__cena::after {
-    content: none;
-  }
-  .pista--ar .pista__cena {
-    height: max(calc(var(--h) * 1.25), 39vw);
-  }
-  .pista--estrada img {
-    object-position: 63% 50%;
-  }
-  .pista--mar img {
-    object-position: 72% 50%;
-  }
-  .pista--trilho img {
-    object-position: 97% 62%;
-  }
-}
-
-/* Os veículos avançam conforme a página rola (navegadores com suporte) */
-@media (prefers-reduced-motion: no-preference) {
-  @supports (animation-timeline: view()) {
-    .pista__cena img {
-      animation: passar linear both;
-      animation-timeline: view();
-    }
-    .pista--foto img {
-      animation-name: passar-foto;
-    }
-    @keyframes passar-foto {
-      to {
-        transform: translateX(7.4%);
-      }
-    }
-    @keyframes passar {
-      from {
-        transform: translateX(-9vw);
-      }
-      to {
-        transform: translateX(9vw);
-      }
-    }
+@media (min-width: 800px) {
+  .modais {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
   }
 }
 
@@ -891,25 +790,29 @@ a:hover > .seta {
   background: var(--fundo-cinza);
   overflow: hidden;
 }
-.mercados__topo {
+.mercados__grade {
   display: grid;
-  gap: 16px clamp(48px, 8vw, 120px);
+  gap: 24px clamp(32px, 5vw, 72px);
 }
 .mercados__topo p {
+  margin-top: 16px;
   color: var(--texto-suave);
 }
+/* no computador, texto e escolha à esquerda e mapa à direita */
 @media (min-width: 900px) {
-  .mercados__topo {
-    grid-template-columns: 1fr 1fr;
-    align-items: end;
+  .mercados__grade {
+    grid-template-columns: 1fr 2fr;
+    grid-template-rows: 1fr auto;
+  }
+  .mapa {
+    grid-area: 1 / 2 / span 2;
+    align-self: center;
+  }
+  .mercados__grade .mercados__lista {
+    grid-column: 1 / -1;
   }
 }
 
-.mapa {
-  max-width: 1360px;
-  margin: 32px auto 0;
-  padding-inline: 12px;
-}
 .mapa svg {
   width: 100%;
   height: auto;
@@ -978,25 +881,16 @@ a:hover > .seta {
 }
 
 .mercados__escolha {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 16px 32px;
-  margin-top: 28px;
-  padding: 18px 18px 18px 28px;
-  background: #fff;
-  border: 1px solid var(--linha);
-  border-radius: var(--canto);
+  display: grid;
+  justify-items: start;
+  gap: 14px;
 }
 .mercados__escolha p {
-  font: 600 clamp(1.125rem, 1rem + 0.5vw, 1.375rem)/1.25 var(--fonte-titulo);
+  font: 600 1.125rem/1.3 var(--fonte-titulo);
   color: var(--marinho);
 }
 
-.mercados__lista {
-  margin-top: 20px;
-}
+
 .mercados__lista summary {
   display: inline-flex;
   align-items: center;
@@ -1064,11 +958,9 @@ a:hover > .seta {
     grid-template-columns: 1fr 1fr;
     column-gap: 20px;
   }
-  .mercados__escolha {
-    padding: 22px;
-  }
   .mercados__escolha .botao {
     width: 100%;
+    padding-inline: 16px;
   }
 }
 
