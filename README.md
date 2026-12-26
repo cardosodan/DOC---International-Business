@@ -149,6 +149,14 @@ São três colunas: importação, exportação e terceirização (`#outsourcing`
 itens e mostra o botão "Ver todos os serviços". Sem JavaScript, tudo aparece.
 Abaixo de 1000px, `ativarSanfona()` deixa só os três nomes, que abrem ao toque.
 
+### 2.5.1. Telefone: a página como índice
+
+Abaixo de 800px a página tem cerca de 4 telas. As seções com `data-dobra`
+(como funciona, países e dúvidas) viram uma linha que abre ao toque; o texto
+do atributo é o nome curto que aparece. Os transportes correm para o lado.
+Tudo fica no bloco 13 do CSS e em `ativarSanfona()`. Sem JavaScript, as
+seções aparecem abertas.
+
 ### 2.6. Formulário de contato
 
 Não usa servidor e não guarda nada: monta a mensagem e abre o WhatsApp ou o

@@ -708,11 +708,11 @@ a:hover > .seta {
   }
 }
 
-/* no celular cada serviço abre ao toque (ativarSanfona, em main.js) */
+/* celular: linha que abre ao toque (ativarSanfona, em main.js) */
 .servicos__lado--sanfona {
   padding-block: 0;
 }
-.servicos__abrir {
+.sanfona {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -724,7 +724,7 @@ a:hover > .seta {
   letter-spacing: inherit;
   cursor: pointer;
 }
-.servicos__abrir::after {
+.sanfona::after {
   content: "";
   flex: none;
   width: 12px;
@@ -734,7 +734,7 @@ a:hover > .seta {
   border-width: 0 1.5px 1.5px 0;
   transform: translateY(-4px) rotate(45deg);
 }
-.servicos__abrir[aria-expanded="true"]::after {
+.sanfona[aria-expanded="true"]::after {
   transform: translateY(3px) rotate(225deg);
 }
 .servicos__lado--sanfona .servicos__corpo {
@@ -1411,5 +1411,153 @@ a:hover > .seta {
   *::after {
     transition-duration: 0.01ms !important;
     animation: none !important;
+  }
+}
+
+/* ==========================================================================
+   13. TELEFONE: a página como índice
+   O essencial à vista, numa rolagem curta; o detalhe abre ao toque.
+   ========================================================================== */
+@media (max-width: 799px) {
+  main {
+    display: flex;
+    flex-direction: column;
+  }
+  /* as fotos ficam logo depois dos serviços; as linhas do índice, juntas */
+  .dobra,
+  .contato {
+    order: 1;
+  }
+  .secao {
+    padding-block: 44px;
+  }
+
+  /* início: cabe em uma tela */
+  .hero {
+    padding-bottom: 66vw;
+  }
+  .hero__foto {
+    bottom: -22vw;
+  }
+  .hero__cena::before {
+    bottom: -22vw;
+  }
+  .hero__legenda {
+    right: auto;
+    left: var(--margem);
+  }
+  .hero__conteudo {
+    padding-top: 32px;
+  }
+  .hero__frase {
+    margin-top: 18px;
+  }
+  .hero__acoes {
+    margin-top: 26px;
+  }
+  .hero__fatos {
+    margin-top: 26px;
+    padding-top: 20px;
+  }
+
+  .sobre {
+    gap: 24px;
+  }
+  .sobre .texto-grande {
+    margin-top: 16px;
+  }
+  .sobre__pontos li {
+    padding-block: 11px;
+    font-size: 1rem;
+  }
+
+  /* fotos em uma fileira que corre para o lado */
+  .logistica {
+    padding-block: 44px;
+  }
+  .logistica__titulo {
+    gap: 10px;
+    padding-bottom: 22px;
+  }
+  .modais {
+    display: flex;
+    gap: 14px;
+    width: 100%;
+    padding-bottom: 0;
+    overflow-x: auto;
+    scroll-snap-type: x proximity;
+    scroll-padding-inline: var(--margem);
+    scrollbar-width: none;
+  }
+  .modais::-webkit-scrollbar {
+    display: none;
+  }
+  .modais li {
+    flex: 0 0 64%;
+    scroll-snap-align: start;
+  }
+
+  .dobra {
+    padding-block: 0;
+    background: #fff;
+    border-top: 1px solid var(--linha);
+  }
+  .dobra__nome {
+    padding-inline: var(--margem);
+    font-size: 1.375rem;
+  }
+  .dobra__nome .sanfona {
+    padding-block: 22px;
+  }
+  .dobra h2:not(.dobra__nome) {
+    display: none;
+  }
+  .dobra > .container {
+    padding-bottom: 40px;
+  }
+  .dobra > .container[hidden] {
+    display: none;
+  }
+  .dobra .etapas__lista,
+  .dobra .mercados__topo p {
+    margin-top: 0;
+  }
+  .dobra .etapas__titulo {
+    display: none;
+  }
+
+  /* contato: a mensagem pronta já aparece no WhatsApp antes de enviar */
+  .contato {
+    padding-block: 44px 32px;
+  }
+  .contato__grade {
+    gap: 24px;
+  }
+  .contato__pessoa {
+    margin-top: 18px;
+  }
+  .formulario {
+    gap: 16px;
+    padding: 20px;
+  }
+  .previa {
+    display: none;
+  }
+  .contato__canais {
+    gap: 14px;
+  }
+
+  .rodape {
+    padding-block: 20px;
+  }
+  .rodape__grade {
+    gap: 14px;
+  }
+  .rodape__marca img {
+    width: 34px;
+    height: auto;
+  }
+  .rodape__base {
+    padding-top: 14px;
   }
 }
