@@ -34,7 +34,7 @@
   <!-- O "?v=" obriga o navegador a baixar o arquivo novo. SEMPRE troque esse
        código (aqui e no main.js, no fim da página) ao mudar o CSS ou o JS. Sem
        isso, quem já visitou o site vê a página nova com o visual antigo. -->
-  <link rel="stylesheet" href="css/style.css?v=d201e9f8" />
+  <link rel="stylesheet" href="css/style.css?v=5db79d46" />
 
   <!-- Dados estruturados: ajudam o Google a mostrar endereço e telefone. -->
   <script type="application/ld+json">
@@ -140,10 +140,11 @@
          Para adicionar/remover um serviço, duplique ou apague um <li>. Se o
          total mudar, atualize também o "18 serviços" do início. -->
     <section class="servicos" id="servicos">
-      <h2 class="visualmente-oculto">Serviços de importação, exportação e terceirização</h2>
+      <h2 class="servicos__titulo">Serviços<span class="visualmente-oculto"> de importação, exportação e terceirização</span></h2>
       <div class="servicos__lado servicos__lado--importar">
         <div class="servicos__miolo">
           <h3>Importação</h3>
+          <div class="servicos__corpo" id="corpo-importar">
           <p>Para trazer produtos, insumos e equipamentos do exterior com custo previsto.</p>
           <div class="servicos__grupos" id="lista-importar">
             <div>
@@ -179,11 +180,13 @@
           </div>
           <button type="button" class="servicos__mais" aria-expanded="true" aria-controls="lista-importar" hidden>Ver todos os serviços</button>
           <a class="botao botao--dourado" href="#contato" data-operacao="importar">Quero importar <svg class="seta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+          </div>
         </div>
       </div>
       <div class="servicos__lado servicos__lado--exportar">
         <div class="servicos__miolo">
           <h3>Exportação</h3>
+          <div class="servicos__corpo" id="corpo-exportar">
           <p>Para vender ao exterior com preço, comprador e documentação definidos.</p>
           <div class="servicos__grupos" id="lista-exportar">
             <div>
@@ -217,11 +220,13 @@
           </div>
           <button type="button" class="servicos__mais" aria-expanded="true" aria-controls="lista-exportar" hidden>Ver todos os serviços</button>
           <a class="botao botao--marinho" href="#contato" data-operacao="exportar">Quero exportar <svg class="seta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+          </div>
         </div>
       </div>
       <div class="servicos__lado servicos__lado--terceirizar" id="outsourcing">
         <div class="servicos__miolo">
           <h3>Terceirização</h3>
+          <div class="servicos__corpo" id="corpo-terceirizar">
           <p>Outsourcing de toda a área de comércio exterior, com equipe especializada.</p>
           <div class="servicos__grupos">
             <div><h4>Negociação e desembaraço</h4></div>
@@ -230,6 +235,7 @@
             <div><h4>Menos risco e retrabalho</h4></div>
           </div>
           <a class="botao botao--dourado" href="#contato" data-operacao="terceirizar">Quero terceirizar <svg class="seta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+          </div>
         </div>
       </div>
     </section>
@@ -447,11 +453,6 @@
           <!-- TROCAR: quando houver uma foto do Dirley, coloque aqui. Rosto de
                verdade é um dos sinais de confiança mais fortes do site. -->
           <p class="contato__pessoa"><strong>Dirley Cardoso</strong>Diretor comercial. Responde pessoalmente à sua mensagem.</p>
-          <dl>
-            <div><dt>WhatsApp, WeChat e Telegram</dt><dd><a href="https://wa.me/5592982460567" target="_blank" rel="noopener">+55 (92) 98246-0567</a></dd></div>
-            <div><dt>E-mail</dt><dd><a href="mailto:dirley.cardoso@docworldbusiness.com">dirley.cardoso@docworldbusiness.com</a></dd></div>
-            <div><dt>Escritório</dt><dd>Edifício Rio Madeira, Sala 901<br />Rua Costa Azevedo, 9, Centro, Manaus/AM<br /><a class="link-seta link-seta--claro" href="https://www.google.com/maps/search/?api=1&amp;query=Rua%20Costa%20Azevedo%2C%209%2C%20Centro%2C%20Manaus%20-%20AM" target="_blank" rel="noopener">Abrir no Google Maps <svg class="seta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></dd></div>
-          </dl>
         </div>
 
         <form class="formulario" id="formulario" action="https://wa.me/5592982460567" method="get" target="_blank">
@@ -518,6 +519,12 @@
             Prefere e-mail? <a id="linkEmail" href="mailto:dirley.cardoso@docworldbusiness.com">Enviar por e-mail</a>.
           </p>
         </form>
+
+        <dl class="contato__canais">
+          <div><dt>WhatsApp, WeChat e Telegram</dt><dd><a href="https://wa.me/5592982460567" target="_blank" rel="noopener">+55 (92) 98246-0567</a></dd></div>
+          <div><dt>E-mail</dt><dd><a href="mailto:dirley.cardoso@docworldbusiness.com">dirley.cardoso@docworldbusiness.com</a></dd></div>
+          <div><dt>Escritório</dt><dd>Edifício Rio Madeira, Sala 901<br />Rua Costa Azevedo, 9, Centro, Manaus/AM<br /><a class="link-seta link-seta--claro" href="https://www.google.com/maps/search/?api=1&amp;query=Rua%20Costa%20Azevedo%2C%209%2C%20Centro%2C%20Manaus%20-%20AM" target="_blank" rel="noopener">Abrir no Google Maps <svg class="seta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></dd></div>
+        </dl>
       </div>
     </section>
   </main>
@@ -529,9 +536,9 @@
     <div class="container rodape__grade">
       <div class="rodape__marca" translate="no">
         <img src="images/logo-marca-branca.svg" alt="" width="52" height="60" loading="lazy" />
-        <p><strong>DOC International Business Ltda.</strong><br />Rua Costa Azevedo, 9, Sala 901, Centro, Manaus/AM</p>
+        <p><strong>DOC International Business Ltda.</strong><span class="rodape__contato">Rua Costa Azevedo, 9, Sala 901, Centro, Manaus/AM</span></p>
       </div>
-      <ul>
+      <ul class="rodape__contato">
         <li><a href="https://wa.me/5592982460567" target="_blank" rel="noopener">+55 (92) 98246-0567</a></li>
         <li><a href="mailto:dirley.cardoso@docworldbusiness.com">dirley.cardoso@docworldbusiness.com</a></li>
       </ul>
@@ -545,6 +552,6 @@
     <svg class="icone" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2Zm5.7 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.1.1-1.8-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 1-2.2.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.4.2.5.7 1.8.8 1.9.1.2.1.3 0 .5-.1.2-.1.3-.3.5l-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.6-.1.2.1 1.5.7 1.8.8.3.1.5.2.5.3.1.2.1.6-.1 1.2Z"/></svg>
   </a>
 
-  <script src="js/main.js?v=f9022b83"></script>
+  <script src="js/main.js?v=70e48c1e"></script>
 </body>
 </html>

@@ -16,6 +16,7 @@ document.addEventListener("DOMContentLoaded", () => {
     ativarFormulario,
     ativarMapa,
     ativarServicos,
+    ativarSanfona,
     ativarBotaoFlutuante,
     atualizarAno,
   ].forEach((funcao) => {
@@ -198,7 +199,43 @@ function ativarServicos() {
   });
 }
 
-/* 7. Botão flutuante: some no início e no contato, onde já há botão -------- */
+/* 7. Serviços no celular: só os três nomes, que abrem ao toque ------------- */
+function ativarSanfona() {
+  const celular = window.matchMedia("(max-width: 999px)");
+
+  const montar = () => {
+    document.querySelectorAll(".servicos__lado").forEach((lado) => {
+      const titulo = lado.querySelector("h3");
+      const corpo = lado.querySelector(".servicos__corpo");
+      const nome = titulo.textContent;
+      lado.classList.toggle("servicos__lado--sanfona", celular.matches);
+
+      if (!celular.matches) {
+        titulo.textContent = nome;
+        corpo.hidden = false;
+        return;
+      }
+      const botao = document.createElement("button");
+      botao.type = "button";
+      botao.className = "servicos__abrir";
+      botao.textContent = nome;
+      botao.setAttribute("aria-controls", corpo.id);
+      const definir = (aberto) => {
+        corpo.hidden = !aberto;
+        botao.setAttribute("aria-expanded", String(aberto));
+      };
+      botao.addEventListener("click", () => definir(corpo.hidden));
+      titulo.replaceChildren(botao);
+      // quem chega por um link direto (ex.: #outsourcing) já encontra aberto
+      definir(lado.id !== "" && location.hash === `#${lado.id}`);
+    });
+  };
+
+  montar();
+  celular.addEventListener("change", montar);
+}
+
+/* 8. Botão flutuante: some no início e no contato, onde já há botão -------- */
 function ativarBotaoFlutuante() {
   const botao = document.querySelector(".whatsapp-flutuante");
   const visiveis = new Set();
@@ -209,7 +246,7 @@ function ativarBotaoFlutuante() {
   document.querySelectorAll("#inicio, #contato, .rodape").forEach((el) => observador.observe(el));
 }
 
-/* 8. Ano do rodapé -------------------------------------------------------- */
+/* 9. Ano do rodapé -------------------------------------------------------- */
 function atualizarAno() {
   document.getElementById("anoAtual").textContent = new Date().getFullYear();
 }

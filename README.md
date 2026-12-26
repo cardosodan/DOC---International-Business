@@ -147,6 +147,7 @@ o "18" do início da página.
 São três colunas: importação, exportação e terceirização (`#outsourcing`).
 À vista ficam só os quatro temas de cada uma: `ativarServicos()` esconde os
 itens e mostra o botão "Ver todos os serviços". Sem JavaScript, tudo aparece.
+Abaixo de 1000px, `ativarSanfona()` deixa só os três nomes, que abrem ao toque.
 
 ### 2.6. Formulário de contato
 
