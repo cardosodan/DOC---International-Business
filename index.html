@@ -34,7 +34,7 @@
   <!-- O "?v=" obriga o navegador a baixar o arquivo novo. SEMPRE troque esse
        código (aqui e no main.js, no fim da página) ao mudar o CSS ou o JS. Sem
        isso, quem já visitou o site vê a página nova com o visual antigo. -->
-  <link rel="stylesheet" href="css/style.css?v=b7f801d8" />
+  <link rel="stylesheet" href="css/style.css?v=00940321" />
 
   <!-- Dados estruturados: ajudam o Google a mostrar endereço e telefone. -->
   <script type="application/ld+json">
@@ -70,13 +70,10 @@
 
       <nav class="navegacao" id="navegacao" aria-label="Navegação principal">
         <ul>
-          <li><a href="#sobre">Sobre</a></li>
           <li><a href="#servicos">Serviços</a></li>
           <li><a href="#como-funciona">Como funciona</a></li>
-          <li><a href="#logistica">Logística</a></li>
           <li><a href="#mercados">Mercados</a></li>
           <li><a href="#outsourcing">Outsourcing</a></li>
-          <li><a href="#duvidas">Dúvidas</a></li>
         </ul>
         <a href="#contato" class="botao botao--azul">Falar com a DOC</a>
       </nav>
@@ -128,25 +125,15 @@
         <div>
           <h2>Uma equipe em Manaus para comprar e vender no mundo todo</h2>
           <p class="texto-grande">
-            A DOC International Business atua no intercâmbio comercial entre o Brasil
-            e outros países. Identificamos fornecedores e compradores, estruturamos a
-            operação do zero e acompanhamos cada etapa até o destino final.
+            Identificamos fornecedores e compradores, estruturamos a operação e
+            acompanhamos cada etapa até o destino final.
           </p>
         </div>
-        <dl class="sobre__pontos">
-          <div>
-            <dt>Custo calculado antes da compra</dt>
-            <dd>Análise comercial e cambial, com planilha de custos estimados da importação.</dd>
-          </div>
-          <div>
-            <dt>Desenvolvimento de novos mercados</dt>
-            <dd>Prospecção de fornecedores, clientes e parcerias em 30 países.</dd>
-          </div>
-          <div>
-            <dt>Estrutura adequada ao seu setor</dt>
-            <dd>Parte fiscal, aduaneira e logística tratadas juntas, incluindo ICMS e Zona Franca de Manaus.</dd>
-          </div>
-        </dl>
+        <ul class="sobre__pontos">
+          <li>Custo estimado antes da compra</li>
+          <li>Prospecção de fornecedores e clientes em 30 países</li>
+          <li>Benefícios fiscais de ICMS e Zona Franca de Manaus</li>
+        </ul>
       </div>
     </section>
 
@@ -159,7 +146,7 @@
         <div class="servicos__miolo">
           <h3>Importação</h3>
           <p>Para trazer produtos, insumos e equipamentos do exterior com custo previsto.</p>
-          <div class="servicos__grupos">
+          <div class="servicos__grupos" id="lista-importar">
             <div>
               <h4>Desenvolvimento e viabilidade</h4>
               <ul>
@@ -191,14 +178,17 @@
               </ul>
             </div>
           </div>
-          <a class="botao botao--dourado" href="#contato" data-operacao="importar">Quero importar <svg class="seta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+          <div class="servicos__acoes">
+            <a class="botao botao--dourado" href="#contato" data-operacao="importar">Quero importar <svg class="seta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+            <button type="button" class="servicos__mais" aria-expanded="true" aria-controls="lista-importar" hidden>Ver todos os serviços</button>
+          </div>
         </div>
       </div>
       <div class="servicos__lado servicos__lado--exportar">
         <div class="servicos__miolo">
           <h3>Exportação</h3>
           <p>Para vender ao exterior com preço, comprador e documentação definidos.</p>
-          <div class="servicos__grupos">
+          <div class="servicos__grupos" id="lista-exportar">
             <div>
               <h4>Desenvolvimento de mercado</h4>
               <ul>
@@ -228,7 +218,10 @@
               </ul>
             </div>
           </div>
-          <a class="botao botao--marinho" href="#contato" data-operacao="exportar">Quero exportar <svg class="seta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+          <div class="servicos__acoes">
+            <a class="botao botao--marinho" href="#contato" data-operacao="exportar">Quero exportar <svg class="seta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+            <button type="button" class="servicos__mais" aria-expanded="true" aria-controls="lista-exportar" hidden>Ver todos os serviços</button>
+          </div>
         </div>
       </div>
     </section>
@@ -240,19 +233,13 @@
       <div class="container">
         <div class="etapas__titulo">
           <h2>Etapas da operação, do primeiro contato à entrega</h2>
-          <div><p>
-            Cada operação tem particularidades. Este é o roteiro geral, com o que
-            esperar em cada etapa.
-          </p>
-          <a class="link-seta" href="#contato">Iniciar a conversa <svg class="seta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></div>
+          <div><a class="link-seta" href="#contato">Iniciar a conversa <svg class="seta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></div>
         </div>
         <ol class="etapas__lista">
-          <li><div><h3>Conversa inicial</h3><p>Definição do que sua empresa quer comprar ou vender, da origem ou destino e do estágio atual.</p></div></li>
-          <li><div><h3>Viabilidade e custos</h3><p>Análise comercial, classificação tarifária (NCM) e estimativa de custos. Aqui se define se a operação é viável.</p></div></li>
-          <li><div><h3>Fornecedor ou comprador</h3><p>Desenvolvimento de fornecedores na importação, de mercados e clientes na exportação.</p></div></li>
-          <li><div><h3>Câmbio e documentos</h3><p>Soluções cambiais junto ao Bacen, análise documental e benefícios fiscais que se apliquem ao caso.</p></div></li>
-          <li><div><h3>Transporte e desembaraço</h3><p>Escolha do modal, embarque e despacho aduaneiro.</p></div></li>
-          <li><div><h3>Entrega</h3><p>Transporte interno direto até a fábrica, centro de distribuição, armazém ou depósito.</p></div></li>
+          <li><div><h3>Conversa inicial</h3><p>Você informa o que quer comprar ou vender e a origem ou o destino.</p></div></li>
+          <li><div><h3>Viabilidade e custos</h3><p>Classificação tarifária (NCM) e custos estimados, antes da decisão.</p></div></li>
+          <li><div><h3>Negociação e documentos</h3><p>Fornecedor ou comprador, câmbio, documentação e benefícios fiscais.</p></div></li>
+          <li><div><h3>Transporte e entrega</h3><p>Embarque, desembaraço aduaneiro e entrega no destino.</p></div></li>
         </ol>
       </div>
     </section>
@@ -261,22 +248,22 @@
     <section class="logistica" id="logistica">
       <div class="container logistica__titulo">
         <h2>O transporte certo para cada carga</h2>
-        <p>Coordenamos o trecho internacional e a distribuição dentro do Brasil. O modal depende do prazo, do volume e da rota.</p>
+        <p>Coordenamos o trecho internacional e a distribuição no Brasil.</p>
       </div>
       <div class="pista pista--foto pista--ar">
-        <div class="container"><h3>Aéreo</h3><p>Rápido, para cargas urgentes ou de alto valor agregado.</p></div>
+        <div class="container"><h3>Aéreo</h3><p>Cargas urgentes ou de alto valor.</p></div>
         <div class="pista__cena"><img src="images/real/aviao-hd-1400.webp" srcset="images/real/aviao-hd-1400.webp 1400w, images/real/aviao-hd-2550.webp 2550w" sizes="(max-width: 999px) max(108vw, 760px), 82vw" alt="" width="2550" height="950" loading="lazy" /></div>
       </div>
       <div class="pista pista--foto pista--mar">
-        <div class="container"><h3>Marítimo</h3><p>O melhor custo-benefício para grandes volumes.</p></div>
+        <div class="container"><h3>Marítimo</h3><p>Melhor custo para grandes volumes.</p></div>
         <div class="pista__cena"><img src="images/real/navio-hd-1500.webp" srcset="images/real/navio-hd-1500.webp 1500w, images/real/navio-hd-2880.webp 2880w" sizes="(max-width: 999px) max(108vw, 760px), 82vw" alt="" width="2880" height="710" loading="lazy" /></div>
       </div>
       <div class="pista pista--foto pista--estrada">
-        <div class="container"><h3>Rodoviário</h3><p>Porta a porta, com integração pelas fronteiras terrestres.</p></div>
+        <div class="container"><h3>Rodoviário</h3><p>Porta a porta e por fronteira terrestre.</p></div>
         <div class="pista__cena"><img src="images/real/caminhao-hd-1500.webp" srcset="images/real/caminhao-hd-1500.webp 1500w, images/real/caminhao-hd-2880.webp 2880w" sizes="(max-width: 999px) max(108vw, 760px), 82vw" alt="" width="2880" height="700" loading="lazy" /></div>
       </div>
       <div class="pista pista--foto pista--trilho">
-        <div class="container"><h3>Ferroviário</h3><p>Baixo custo em rotas e volumes específicos.</p></div>
+        <div class="container"><h3>Ferroviário</h3><p>Baixo custo em rotas específicas.</p></div>
         <div class="pista__cena"><img src="images/real/trem-hd-1500.webp" srcset="images/real/trem-hd-1500.webp 1500w, images/real/trem-hd-2880.webp 2880w" sizes="(max-width: 999px) max(108vw, 760px), 82vw" alt="" width="2880" height="720" loading="lazy" /></div>
       </div>
     </section>
@@ -288,7 +275,7 @@
       <div class="container">
         <div class="mercados__topo">
           <h2>Conectamos o Brasil a 30&nbsp;países em cinco continentes</h2>
-          <p>Escolha um país para ver a rota e perguntar sobre ele.</p>
+          <p>Selecione um país no mapa ou na lista para ver a rota.</p>
         </div>
       </div>
       <div class="mapa">
@@ -368,6 +355,8 @@
           <p><span id="rotaTexto">30 destinos a partir de Manaus</span></p>
           <a class="botao botao--azul" id="rotaLink" href="#contato">Perguntar sobre um país <svg class="seta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
         </div>
+        <details class="mercados__lista">
+          <summary>Ver os 30 países</summary>
         <div class="mercados__regioes">
           <div>
             <h3>Américas</h3>
@@ -420,6 +409,7 @@
             </ul>
           </div>
         </div>
+        </details>
       </div>
     </section>
 
@@ -429,19 +419,19 @@
         <div>
           <h2>Terceirize toda a sua área de comércio exterior</h2>
         <p class="texto-grande">
-          Uma equipe especializada assume a operação do início ao fim, da negociação
-          internacional ao desembaraço aduaneiro.
+          Uma equipe especializada assume a operação, da negociação internacional
+          ao desembaraço aduaneiro.
         </p>
           <a class="botao botao--dourado" href="#contato" data-operacao="terceirizar">Quero terceirizar <svg class="seta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
         </div>
         <div class="outsourcing__perfis">
           <div>
             <h3>Sua empresa não tem área de comex</h3>
-            <p>Você opera no exterior sem precisar montar um departamento nem formar especialistas.</p>
+            <p>Opere no exterior sem montar um departamento.</p>
           </div>
           <div>
-            <h3>Sua empresa já tem uma área de comex e quer reduzir custos</h3>
-            <p>Grandes empresas reduzem custo operacional, prazos, riscos e retrabalho em cada etapa.</p>
+            <h3>Sua empresa já tem e quer reduzir custos</h3>
+            <p>Menos custo operacional, prazo, risco e retrabalho.</p>
           </div>
         </div>
       </div>
@@ -455,7 +445,7 @@
           <p class="duvidas__ajuda"><strong>Sua dúvida não está aqui?</strong>Pergunte diretamente a Dirley Cardoso, diretor comercial.<br /><a class="link-seta" href="#contato">Enviar uma pergunta <svg class="seta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></p>
         </div>
         <div>
-          <details open>
+          <details>
             <summary>Minha empresa nunca importou nem exportou. Vocês atendem?</summary>
             <p>Sim. Estruturamos a operação do zero, e o outsourcing é indicado justamente para empresas sem experiência própria em comércio exterior.</p>
           </details>
@@ -470,10 +460,6 @@
           <details>
             <summary>O que devo informar no primeiro contato?</summary>
             <p>O produto, o país de origem ou destino e, se souber, o volume aproximado. Se ainda não tiver tudo definido, envie o que já tem.</p>
-          </details>
-          <details>
-            <summary>Com quem eu vou falar?</summary>
-            <p>Com Dirley Cardoso, diretor comercial da DOC. O mesmo número atende por WhatsApp, WeChat e Telegram.</p>
           </details>
         </div>
       </div>
@@ -588,6 +574,6 @@
     <svg class="icone" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2Zm5.7 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.1.1-1.8-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 1-2.2.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.4.2.5.7 1.8.8 1.9.1.2.1.3 0 .5-.1.2-.1.3-.3.5l-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.6-.1.2.1 1.5.7 1.8.8.3.1.5.2.5.3.1.2.1.6-.1 1.2Z"/></svg>
   </a>
 
-  <script src="js/main.js?v=073b8d7e"></script>
+  <script src="js/main.js?v=f9022b83"></script>
 </body>
 </html>

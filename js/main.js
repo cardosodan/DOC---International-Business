@@ -15,6 +15,7 @@ document.addEventListener("DOMContentLoaded", () => {
     ativarLinkAtivo,
     ativarFormulario,
     ativarMapa,
+    ativarServicos,
     ativarBotaoFlutuante,
     atualizarAno,
   ].forEach((funcao) => {
@@ -49,7 +50,7 @@ function ativarMenuMobile() {
     }
   });
   // Se a janela crescer com o menu aberto, a página não pode ficar travada
-  window.matchMedia("(min-width: 1140px)").addEventListener("change", () => definir(false));
+  window.matchMedia("(min-width: 900px)").addEventListener("change", () => definir(false));
 }
 
 /* 2. Linha embaixo do cabeçalho ao rolar ---------------------------------- */
@@ -182,7 +183,22 @@ function ativarMapa() {
   });
 }
 
-/* 6. Botão flutuante: some no início e no contato, onde já há botão -------- */
+/* 6. Serviços: mostra só os temas e abre os itens no botão ----------------- */
+function ativarServicos() {
+  document.querySelectorAll(".servicos__mais").forEach((botao) => {
+    const lista = document.getElementById(botao.getAttribute("aria-controls"));
+    const definir = (aberto) => {
+      lista.classList.toggle("servicos__grupos--fechado", !aberto);
+      botao.setAttribute("aria-expanded", String(aberto));
+      botao.textContent = aberto ? "Ver menos" : "Ver todos os serviços";
+    };
+    definir(false);
+    botao.hidden = false;
+    botao.addEventListener("click", () => definir(botao.getAttribute("aria-expanded") !== "true"));
+  });
+}
+
+/* 7. Botão flutuante: some no início e no contato, onde já há botão -------- */
 function ativarBotaoFlutuante() {
   const botao = document.querySelector(".whatsapp-flutuante");
   const visiveis = new Set();
@@ -193,7 +209,7 @@ function ativarBotaoFlutuante() {
   document.querySelectorAll("#inicio, #contato, .rodape").forEach((el) => observador.observe(el));
 }
 
-/* 7. Ano do rodapé -------------------------------------------------------- */
+/* 8. Ano do rodapé -------------------------------------------------------- */
 function atualizarAno() {
   document.getElementById("anoAtual").textContent = new Date().getFullYear();
 }

@@ -136,11 +136,14 @@ Cada país aparece em três lugares, ligados pelo código ISO (`cn`, `us`...):
 3. a `<option>` no formulário de contato.
 
 Para remover um país, apague os três e atualize o "30 países".
+A lista fica fechada em "Ver os 30 países"; o mapa funciona sem abri-la.
 
 ### 2.5. Serviços
 
 Cada serviço é um `<li>` em `#servicos`. Se o total mudar, atualize também
 o "18" do início da página.
+À vista ficam só os quatro temas de cada lado: `ativarServicos()` esconde os
+itens e mostra o botão "Ver todos os serviços". Sem JavaScript, tudo aparece.
 
 ### 2.6. Formulário de contato
 

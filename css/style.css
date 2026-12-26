@@ -146,7 +146,7 @@ p {
 }
 
 .secao {
-  padding-block: clamp(72px, 10vw, 136px);
+  padding-block: clamp(56px, 7.5vw, 104px);
 }
 
 .texto-grande {
@@ -348,7 +348,7 @@ a:hover > .seta {
   transform: translateY(-5px) rotate(-45deg);
 }
 
-@media (max-width: 1139px) {
+@media (max-width: 899px) {
   .menu-mobile {
     display: block;
   }
@@ -552,20 +552,16 @@ a:hover > .seta {
   margin-top: 24px;
   color: var(--texto-suave);
 }
-.sobre__pontos > div {
-  padding-block: 22px;
+.sobre__pontos li {
+  padding-block: 18px;
   border-top: 1px solid var(--linha);
+  font-size: 1.125rem;
+  font-weight: 600;
+  line-height: 1.35;
+  color: var(--marinho);
 }
-.sobre__pontos > div:last-child {
+.sobre__pontos li:last-child {
   border-bottom: 1px solid var(--linha);
-}
-.sobre__pontos dt {
-  font: 600 1.1875rem/1.3 var(--fonte-titulo);
-  color: var(--azul);
-}
-.sobre__pontos dd {
-  margin-top: 6px;
-  color: var(--texto-suave);
 }
 @media (min-width: 900px) {
   .sobre {
@@ -583,7 +579,7 @@ a:hover > .seta {
   background: var(--fundo-cinza);
 }
 .servicos__lado {
-  padding: clamp(56px, 7vw, 104px) var(--margem);
+  padding: clamp(48px, 6vw, 88px) var(--margem);
 }
 .servicos__lado--importar {
   background: var(--marinho);
@@ -604,21 +600,45 @@ a:hover > .seta {
   font-size: 1.125rem;
 }
 .servicos__grupos {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr));
-  gap: 32px 40px;
-  margin-block: 40px 44px;
+  margin-block: 32px;
+}
+.servicos__grupos > div {
+  padding-block: 16px;
+  border-top: 1px solid rgb(176 141 76 / 0.6);
+}
+.servicos__grupos > div:last-child {
+  border-bottom: 1px solid rgb(176 141 76 / 0.6);
 }
 .servicos h4 {
-  padding-top: 16px;
-  border-top: 1px solid var(--dourado);
-  font-size: 1.0625rem;
+  font-size: 1.125rem;
   font-weight: 600;
   line-height: 1.3;
 }
-.servicos li {
-  margin-top: 10px;
-  line-height: 1.45;
+.servicos__grupos ul {
+  padding-block: 4px 6px;
+}
+/* só os quatro temas; o botão "Ver todos os serviços" abre os itens */
+.servicos__grupos--fechado ul {
+  display: none;
+}
+.servicos__acoes {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 28px;
+}
+.servicos__mais {
+  min-height: 44px;
+  border: 0;
+  background: none;
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 6px;
+  cursor: pointer;
+}
+.servicos__mais:hover {
+  text-decoration-thickness: 2px;
 }
 .servicos__lado--exportar li {
   color: var(--texto-suave);
@@ -642,9 +662,6 @@ a:hover > .seta {
     align-items: flex-start;
     height: 100%;
   }
-  .servicos__miolo .botao {
-    margin-top: auto;
-  }
   .servicos__grupos {
     width: 100%;
   }
@@ -662,31 +679,28 @@ a:hover > .seta {
   display: grid;
   gap: 16px clamp(48px, 8vw, 120px);
 }
-.etapas__titulo p {
-  max-width: 32em;
-  margin-bottom: 8px;
-  color: var(--texto-suave);
-}
 .etapas__lista {
   display: grid;
-  gap: 40px 40px;
-  margin-top: 56px;
+  gap: 0 32px;
+  margin-top: clamp(28px, 4vw, 48px);
   counter-reset: etapa;
 }
 .etapas__lista li {
   counter-increment: etapa;
-  padding-top: 20px;
+  display: grid;
+  grid-template-columns: 28px 1fr;
+  gap: 12px;
+  padding-block: 20px;
   border-top: 1px solid var(--marinho);
 }
 .etapas__lista li::before {
   content: counter(etapa);
   display: block;
-  font: 600 1.5rem/1 var(--fonte-titulo);
+  font: 600 1.25rem/1.2 var(--fonte-titulo);
   color: var(--dourado-texto);
 }
 .etapas__lista h3 {
-  margin-top: 20px;
-  font-size: 1.25rem;
+  font-size: 1.1875rem;
   font-weight: 600;
   color: var(--marinho);
 }
@@ -702,14 +716,20 @@ a:hover > .seta {
 }
 @media (min-width: 900px) {
   .etapas__titulo {
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 1fr auto;
     align-items: end;
   }
 }
 @media (min-width: 1000px) {
   .etapas__lista {
-    grid-template-columns: repeat(3, 1fr);
-    gap: 56px 40px;
+    grid-template-columns: repeat(4, 1fr);
+  }
+  .etapas__lista li {
+    display: block;
+    padding-bottom: 0;
+  }
+  .etapas__lista h3 {
+    margin-top: 16px;
   }
 }
 
@@ -719,7 +739,7 @@ a:hover > .seta {
 .logistica__titulo {
   display: grid;
   gap: 16px clamp(48px, 8vw, 120px);
-  padding-bottom: 48px;
+  padding-bottom: 36px;
 }
 .logistica__titulo p {
   max-width: 32em;
@@ -734,7 +754,7 @@ a:hover > .seta {
 
 /* --h é a altura da cena. */
 .pista {
-  --h: clamp(200px, 19vw, 340px);
+  --h: clamp(130px, 13vw, 232px);
   position: relative;
   display: flex;
   align-items: center;
@@ -797,21 +817,24 @@ a:hover > .seta {
   height: calc(var(--h) * 1.3);
 }
 .pista--ar .pista__cena {
-  left: 38%;
+  left: 55%;
+}
+.pista--trilho img {
+  object-position: 50% 62%;
 }
 
 @media (max-width: 999px) {
   .pista,
   .pista--ar {
-    --h: clamp(176px, 26vw, 230px);
+    --h: clamp(126px, 20vw, 190px);
     flex-direction: column;
     align-items: stretch;
     height: auto;
-    padding-top: 26px;
+    padding-top: 18px;
   }
   .pista p {
     max-width: none;
-    margin-bottom: 22px;
+    margin-block: 4px 16px;
   }
   .pista .pista__cena {
     position: relative;
@@ -822,7 +845,7 @@ a:hover > .seta {
     content: none;
   }
   .pista--ar .pista__cena {
-    height: calc(var(--h) * 1.55);
+    height: max(calc(var(--h) * 1.25), 39vw);
   }
   .pista--estrada img {
     object-position: 63% 50%;
@@ -831,7 +854,7 @@ a:hover > .seta {
     object-position: 72% 50%;
   }
   .pista--trilho img {
-    object-position: 97% 50%;
+    object-position: 97% 62%;
   }
 }
 
@@ -971,11 +994,38 @@ a:hover > .seta {
   color: var(--marinho);
 }
 
+.mercados__lista {
+  margin-top: 20px;
+}
+.mercados__lista summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  min-height: 48px;
+  font-weight: 600;
+  color: var(--azul);
+  cursor: pointer;
+  list-style: none;
+}
+.mercados__lista summary::-webkit-details-marker {
+  display: none;
+}
+.mercados__lista summary::after {
+  content: "";
+  width: 9px;
+  height: 9px;
+  border: solid currentColor;
+  border-width: 0 1.5px 1.5px 0;
+  transform: translateY(-3px) rotate(45deg);
+}
+.mercados__lista[open] summary::after {
+  transform: translateY(2px) rotate(225deg);
+}
 .mercados__regioes {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr));
-  gap: 36px 32px;
-  margin-top: 44px;
+  gap: 32px;
+  margin-top: 20px;
 }
 .mercados__regioes h3 {
   margin-bottom: 10px;
@@ -1026,7 +1076,7 @@ a:hover > .seta {
    10. OUTSOURCING
    ========================================================================== */
 .outsourcing {
-  padding-block: clamp(72px, 9vw, 128px);
+  padding-block: clamp(56px, 7vw, 96px);
   background: var(--azul-escuro);
   color: #fff;
 }
@@ -1050,7 +1100,7 @@ a:hover > .seta {
   align-self: end;
 }
 .outsourcing__perfis > div {
-  padding-block: 28px;
+  padding-block: 22px;
   border-top: 1px solid rgb(255 255 255 / 0.32);
 }
 .outsourcing__perfis > div:last-child {
@@ -1155,7 +1205,7 @@ a:hover > .seta {
    ========================================================================== */
 .contato {
   position: relative;
-  padding-block: clamp(72px, 9vw, 120px);
+  padding-block: clamp(56px, 7vw, 96px);
   background: var(--marinho);
   color: #fff;
 }

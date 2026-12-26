@@ -34,3 +34,6 @@ o que o dono confirmar.
 O dono quer aparência adulta e corporativa, nada infantil: cantos retos, linhas
 finas, sem balões, manchas, formas redondas decorativas ou blocos grandes de cor
 viva. Textos formais e diretos, sem gírias.
+
+Página enxuta: o essencial à vista e o detalhe a um clique. Ao acrescentar uma
+seção, manter textos de uma ou duas linhas e não repetir o que já está na página.
