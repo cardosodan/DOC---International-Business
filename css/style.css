@@ -571,7 +571,7 @@ a:hover > .seta {
 }
 
 /* ==========================================================================
-   6. SERVIÇOS: importação e exportação lado a lado
+   6. SERVIÇOS: importação, exportação e terceirização lado a lado
    ========================================================================== */
 .servicos {
   position: relative;
@@ -588,6 +588,10 @@ a:hover > .seta {
 .servicos__lado--exportar {
   color: var(--marinho);
 }
+.servicos__lado--terceirizar {
+  background: var(--azul-escuro);
+  color: #fff;
+}
 .servicos__miolo > h3 {
   font-size: clamp(2rem, 1.4rem + 2vw, 3rem);
   font-weight: 600;
@@ -600,7 +604,7 @@ a:hover > .seta {
   font-size: 1.125rem;
 }
 .servicos__grupos {
-  margin-block: 32px;
+  margin-top: 32px;
 }
 .servicos__grupos > div {
   padding-block: 16px;
@@ -621,14 +625,13 @@ a:hover > .seta {
 .servicos__grupos--fechado ul {
   display: none;
 }
-.servicos__acoes {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 12px 28px;
+.servicos .botao {
+  margin-top: 24px;
 }
 .servicos__mais {
+  display: block;
   min-height: 44px;
+  margin-top: 12px;
   border: 0;
   background: none;
   font-weight: 600;
@@ -636,6 +639,9 @@ a:hover > .seta {
   text-decoration-thickness: 1px;
   text-underline-offset: 6px;
   cursor: pointer;
+}
+.servicos__mais[hidden] {
+  display: none;
 }
 .servicos__mais:hover {
   text-decoration-thickness: 2px;
@@ -646,15 +652,26 @@ a:hover > .seta {
 .servicos__lado--importar li {
   color: #d2def2;
 }
+/* três colunas com o texto alinhado à grade do site; --w é a largura do texto,
+   igual nas três. O border-image estende a cor das pontas até a borda. */
 @media (min-width: 1000px) {
   .servicos {
-    grid-template-columns: 1fr 1fr;
+    --p: 32px;
+    --w: (100% - 4 * var(--p)) / 3;
+    grid-template-columns: calc(var(--w) + var(--p)) calc(var(--w) + 2 * var(--p)) 1fr;
+    padding-inline: max(var(--margem), calc((100% - var(--largura-max)) / 2));
+    overflow: clip;
+  }
+  .servicos__lado {
+    padding-inline: var(--p);
   }
   .servicos__lado--importar {
-    padding-left: max(var(--margem), calc((100vw - var(--largura-max)) / 2));
+    padding-left: 0;
+    border-image: linear-gradient(var(--marinho), var(--marinho)) fill 0 / 0 / 0 0 0 100vw;
   }
-  .servicos__lado--exportar {
-    padding-right: max(var(--margem), calc((100vw - var(--largura-max)) / 2));
+  .servicos__lado--terceirizar {
+    padding-right: 0;
+    border-image: linear-gradient(var(--azul-escuro), var(--azul-escuro)) fill 0 / 0 / 0 100vw 0 0;
   }
   .servicos__miolo {
     display: flex;
@@ -662,13 +679,24 @@ a:hover > .seta {
     align-items: flex-start;
     height: 100%;
   }
+  .servicos__miolo > h3 {
+    font-size: clamp(1.875rem, 3vw, 2.75rem);
+  }
   .servicos__grupos {
     width: 100%;
   }
+  .servicos__miolo > .botao {
+    margin-top: auto;
+  }
+  .servicos__mais {
+    margin-bottom: 24px;
+  }
 }
-@media (max-width: 999px) {
-  .servicos__lado--exportar {
-    padding-top: 64px;
+
+/* mesma altura de texto nas três, para as listas começarem na mesma linha */
+@media (min-width: 1000px) and (max-width: 1399px) {
+  .servicos__miolo > p {
+    min-height: 3lh;
   }
 }
 
@@ -965,55 +993,7 @@ a:hover > .seta {
 }
 
 /* ==========================================================================
-   10. OUTSOURCING
-   ========================================================================== */
-.outsourcing {
-  padding-block: clamp(56px, 7vw, 96px);
-  background: var(--azul-escuro);
-  color: #fff;
-}
-.outsourcing .container {
-  display: grid;
-  gap: 48px clamp(48px, 8vw, 120px);
-}
-.outsourcing h2 {
-  max-width: 15em;
-  font-size: clamp(2rem, 1.3rem + 2.6vw, 3.25rem);
-  color: #fff;
-}
-.outsourcing .texto-grande {
-  margin-top: 22px;
-  color: #e0eaf8;
-}
-.outsourcing .botao {
-  margin-top: 36px;
-}
-.outsourcing__perfis {
-  align-self: end;
-}
-.outsourcing__perfis > div {
-  padding-block: 22px;
-  border-top: 1px solid rgb(255 255 255 / 0.32);
-}
-.outsourcing__perfis > div:last-child {
-  border-bottom: 1px solid rgb(255 255 255 / 0.32);
-}
-.outsourcing__perfis h3 {
-  font-size: 1.25rem;
-  line-height: 1.25;
-}
-.outsourcing__perfis p {
-  margin-top: 10px;
-  color: #e0eaf8;
-}
-@media (min-width: 900px) {
-  .outsourcing .container {
-    grid-template-columns: 1.15fr 1fr;
-  }
-}
-
-/* ==========================================================================
-   11. DÚVIDAS
+   10. DÚVIDAS
    ========================================================================== */
 .duvidas {
   display: grid;
@@ -1093,7 +1073,7 @@ a:hover > .seta {
 }
 
 /* ==========================================================================
-   12. CONTATO
+   11. CONTATO
    ========================================================================== */
 .contato {
   position: relative;
@@ -1272,7 +1252,7 @@ a:hover > .seta {
 }
 
 /* ==========================================================================
-   13. RODAPÉ E BOTÃO FLUTUANTE
+   12. RODAPÉ E BOTÃO FLUTUANTE
    ========================================================================== */
 .rodape {
   position: relative;

@@ -13,7 +13,7 @@ hospedagem, inclusive as gratuitas (Netlify, Vercel, GitHub Pages).
 ## Por que uma página só (com âncoras)?
 
 Uma `index.html` só, com seções navegadas por âncoras (`#sobre`,
-`#servicos`, `#como-funciona`, `#logistica`, `#mercados`, `#outsourcing`,
+`#servicos`, `#como-funciona`, `#logistica`, `#mercados`,
 `#duvidas`, `#contato`), em vez
 de páginas separadas por assunto. Motivos:
 
@@ -144,7 +144,8 @@ A lista fica fechada em "Ver os 30 países"; o mapa funciona sem abri-la.
 
 Cada serviço é um `<li>` em `#servicos`. Se o total mudar, atualize também
 o "18" do início da página.
-À vista ficam só os quatro temas de cada lado: `ativarServicos()` esconde os
+São três colunas: importação, exportação e terceirização (`#outsourcing`).
+À vista ficam só os quatro temas de cada uma: `ativarServicos()` esconde os
 itens e mostra o botão "Ver todos os serviços". Sem JavaScript, tudo aparece.
 
 ### 2.6. Formulário de contato

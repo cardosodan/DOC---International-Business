@@ -34,7 +34,7 @@
   <!-- O "?v=" obriga o navegador a baixar o arquivo novo. SEMPRE troque esse
        código (aqui e no main.js, no fim da página) ao mudar o CSS ou o JS. Sem
        isso, quem já visitou o site vê a página nova com o visual antigo. -->
-  <link rel="stylesheet" href="css/style.css?v=970cd191" />
+  <link rel="stylesheet" href="css/style.css?v=d201e9f8" />
 
   <!-- Dados estruturados: ajudam o Google a mostrar endereço e telefone. -->
   <script type="application/ld+json">
@@ -73,7 +73,6 @@
           <li><a href="#servicos">Serviços</a></li>
           <li><a href="#como-funciona">Como funciona</a></li>
           <li><a href="#mercados">Mercados</a></li>
-          <li><a href="#outsourcing">Outsourcing</a></li>
         </ul>
         <a href="#contato" class="botao botao--azul">Falar com a DOC</a>
       </nav>
@@ -141,7 +140,7 @@
          Para adicionar/remover um serviço, duplique ou apague um <li>. Se o
          total mudar, atualize também o "18 serviços" do início. -->
     <section class="servicos" id="servicos">
-      <h2 class="visualmente-oculto">Serviços de importação e exportação</h2>
+      <h2 class="visualmente-oculto">Serviços de importação, exportação e terceirização</h2>
       <div class="servicos__lado servicos__lado--importar">
         <div class="servicos__miolo">
           <h3>Importação</h3>
@@ -178,10 +177,8 @@
               </ul>
             </div>
           </div>
-          <div class="servicos__acoes">
-            <a class="botao botao--dourado" href="#contato" data-operacao="importar">Quero importar <svg class="seta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
-            <button type="button" class="servicos__mais" aria-expanded="true" aria-controls="lista-importar" hidden>Ver todos os serviços</button>
-          </div>
+          <button type="button" class="servicos__mais" aria-expanded="true" aria-controls="lista-importar" hidden>Ver todos os serviços</button>
+          <a class="botao botao--dourado" href="#contato" data-operacao="importar">Quero importar <svg class="seta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
         </div>
       </div>
       <div class="servicos__lado servicos__lado--exportar">
@@ -218,10 +215,21 @@
               </ul>
             </div>
           </div>
-          <div class="servicos__acoes">
-            <a class="botao botao--marinho" href="#contato" data-operacao="exportar">Quero exportar <svg class="seta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
-            <button type="button" class="servicos__mais" aria-expanded="true" aria-controls="lista-exportar" hidden>Ver todos os serviços</button>
+          <button type="button" class="servicos__mais" aria-expanded="true" aria-controls="lista-exportar" hidden>Ver todos os serviços</button>
+          <a class="botao botao--marinho" href="#contato" data-operacao="exportar">Quero exportar <svg class="seta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </div>
+      <div class="servicos__lado servicos__lado--terceirizar" id="outsourcing">
+        <div class="servicos__miolo">
+          <h3>Terceirização</h3>
+          <p>Outsourcing de toda a área de comércio exterior, com equipe especializada.</p>
+          <div class="servicos__grupos">
+            <div><h4>Negociação e desembaraço</h4></div>
+            <div><h4>Sem departamento próprio</h4></div>
+            <div><h4>Menor custo operacional</h4></div>
+            <div><h4>Menos risco e retrabalho</h4></div>
           </div>
+          <a class="botao botao--dourado" href="#contato" data-operacao="terceirizar">Quero terceirizar <svg class="seta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
         </div>
       </div>
     </section>
@@ -398,30 +406,6 @@
           </div>
         </div>
         </details>
-      </div>
-    </section>
-
-    <!-- ===================== OUTSOURCING ===================== -->
-    <section class="outsourcing" id="outsourcing">
-      <div class="container">
-        <div>
-          <h2>Terceirize toda a sua área de comércio exterior</h2>
-        <p class="texto-grande">
-          Uma equipe especializada assume a operação, da negociação internacional
-          ao desembaraço aduaneiro.
-        </p>
-          <a class="botao botao--dourado" href="#contato" data-operacao="terceirizar">Quero terceirizar <svg class="seta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
-        </div>
-        <div class="outsourcing__perfis">
-          <div>
-            <h3>Sua empresa não tem área de comex</h3>
-            <p>Opere no exterior sem montar um departamento.</p>
-          </div>
-          <div>
-            <h3>Sua empresa já tem e quer reduzir custos</h3>
-            <p>Menos custo operacional, prazo, risco e retrabalho.</p>
-          </div>
-        </div>
       </div>
     </section>
 
