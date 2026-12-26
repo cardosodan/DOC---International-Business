@@ -1,25 +1,26 @@
 /* ==========================================================================
    DOC INTERNATIONAL BUSINESS: FOLHA DE ESTILOS
    ==========================================================================
-   Duas ideias seguram o visual inteiro:
+   O visual é sóbrio de propósito. Três regras seguram o site inteiro:
 
-   1. Os dois rios. Azul-marinho (Rio Negro) e dourado (Solimões) são as
-      cores da marca e também o Encontro das Águas. Aparecem em campos
-      grandes: no início, nos serviços e no rodapé.
-   2. O "D" da logo. Lado esquerdo reto, lado direito arredondado. Botões,
-      painéis e formulário seguem esse mesmo recorte (--d-pequeno, --d-grande).
+   1. Forma: cantos retos (--canto), linhas finas e alinhamento na grade. A
+      única forma arredondada é a logo.
+   2. Cor: azul-marinho, branco e cinza. O dourado só aparece em botões,
+      números e fios, e na foto do Encontro das Águas.
+   3. Letra: uma família só. Peso e tamanho fazem a hierarquia.
    ========================================================================== */
 
 @font-face {
-  font-family: "Montserrat";
-  src: url("../fonts/montserrat.woff2") format("woff2");
+  font-family: "Archivo";
+  src: url("../fonts/archivo.woff2") format("woff2");
   font-weight: 100 900;
   font-display: swap;
 }
+/* só as letras de "DOC International Business", que fazem parte da logo */
 @font-face {
-  font-family: "Manrope";
-  src: url("../fonts/manrope.woff2") format("woff2");
-  font-weight: 200 800;
+  font-family: "Montserrat Logo";
+  src: url("../fonts/montserrat-logo.woff2") format("woff2");
+  font-weight: 100 900;
   font-display: swap;
 }
 
@@ -33,19 +34,19 @@
   --marinho-claro: #102c5f;
   --dourado: #b08d4c;       /* Solimões */
   --dourado-claro: #d9b978;
-  --areia: #ba9756;
+  --dourado-texto: #85662a; /* dourado que se lê sobre branco */
 
   --texto: #17213a;
   --texto-suave: #4c5870;
-  --linha: #cfd9ea;
+  --linha: #d3d8e0;
   --fundo: #ffffff;
-  --fundo-azulado: #e6edf8;
+  --fundo-cinza: #f2f4f7;
 
-  --fonte-titulo: "Montserrat", "Segoe UI", Arial, sans-serif;
-  --fonte-corpo: "Manrope", "Segoe UI", Arial, sans-serif;
+  --fonte-titulo: "Archivo", "Segoe UI", Arial, sans-serif;
+  --fonte-corpo: "Archivo", "Segoe UI", Arial, sans-serif;
+  --fonte-logo: "Montserrat Logo", "Segoe UI", Arial, sans-serif;
 
-  --d-pequeno: 4px 16px 16px 4px;
-  --d-grande: 0 clamp(48px, 8vw, 120px) clamp(48px, 8vw, 120px) 0;
+  --canto: 2px;
 
   --margem: max(5vw, 20px);
   --largura-max: 1240px;
@@ -118,8 +119,8 @@ h4 {
 
 h2 {
   font-size: clamp(1.75rem, 1.2rem + 2.1vw, 2.75rem);
-  font-weight: 700;
-  letter-spacing: -0.025em;
+  font-weight: 600;
+  letter-spacing: -0.018em;
   color: var(--marinho);
 }
 
@@ -185,15 +186,12 @@ p {
   min-height: 54px;
   padding: 12px 26px;
   border: 0;
-  border-radius: var(--d-pequeno);
-  font-weight: 700;
+  border-radius: var(--canto);
+  font-weight: 600;
   line-height: 1.2;
   text-decoration: none;
   cursor: pointer;
-  transition: background-color 0.2s, border-radius 0.35s var(--curva);
-}
-.botao:hover {
-  border-radius: 4px 27px 27px 4px;
+  transition: background-color 0.2s;
 }
 .botao--azul {
   background: var(--azul);
@@ -232,7 +230,7 @@ p {
   transition: transform 0.35s var(--curva);
 }
 a:hover > .seta {
-  transform: translateX(5px);
+  transform: translateX(3px);
 }
 
 .link-seta {
@@ -240,7 +238,7 @@ a:hover > .seta {
   align-items: center;
   gap: 8px;
   min-height: 44px;
-  font-weight: 700;
+  font-weight: 600;
   color: var(--azul);
   text-decoration: none;
 }
@@ -281,7 +279,7 @@ a:hover > .seta {
 }
 .marca__texto {
   display: grid;
-  font-family: var(--fonte-titulo);
+  font-family: var(--fonte-logo);
   font-size: 0.8125rem;
   font-weight: 500;
   line-height: 1.2;
@@ -427,9 +425,9 @@ a:hover > .seta {
 .hero h1 {
   max-width: 12.5em;
   font-size: clamp(2.25rem, 1.3rem + 3vw, 3.75rem);
-  font-weight: 800;
-  line-height: 1.04;
-  letter-spacing: -0.035em;
+  font-weight: 600;
+  line-height: 1.06;
+  letter-spacing: -0.025em;
 }
 .hero__frase {
   max-width: 31em;
@@ -448,7 +446,10 @@ a:hover > .seta {
   display: flex;
   flex-wrap: wrap;
   gap: 20px 36px;
+  max-width: 620px;
   margin-top: clamp(40px, 7vh, 72px);
+  padding-top: 24px;
+  border-top: 1px solid rgb(255 255 255 / 0.28);
   font-size: 0.9375rem;
   line-height: 1.35;
   color: #c3d2ea;
@@ -459,7 +460,7 @@ a:hover > .seta {
 .hero__fatos strong {
   display: block;
   margin-bottom: 4px;
-  font: 700 1.625rem/1.1 var(--fonte-titulo);
+  font: 600 1.625rem/1.1 var(--fonte-titulo);
   letter-spacing: -0.02em;
   color: #fff;
 }
@@ -468,7 +469,7 @@ a:hover > .seta {
   right: var(--margem);
   bottom: 22px;
   font-size: 0.875rem;
-  font-weight: 700;
+  font-weight: 600;
   color: var(--marinho);
   text-shadow: 0 0 6px #c79a5c, 0 0 14px #c79a5c;
 }
@@ -559,7 +560,7 @@ a:hover > .seta {
   border-bottom: 1px solid var(--linha);
 }
 .sobre__pontos dt {
-  font: 700 1.1875rem/1.3 var(--fonte-titulo);
+  font: 600 1.1875rem/1.3 var(--fonte-titulo);
   color: var(--azul);
 }
 .sobre__pontos dd {
@@ -574,12 +575,12 @@ a:hover > .seta {
 }
 
 /* ==========================================================================
-   6. SERVIÇOS: os dois rios lado a lado
+   6. SERVIÇOS: importação e exportação lado a lado
    ========================================================================== */
 .servicos {
   position: relative;
   display: grid;
-  background: var(--areia);
+  background: var(--fundo-cinza);
 }
 .servicos__lado {
   padding: clamp(56px, 7vw, 104px) var(--margem);
@@ -587,15 +588,14 @@ a:hover > .seta {
 .servicos__lado--importar {
   background: var(--marinho);
   color: #fff;
-  border-radius: 0 0 clamp(48px, 8vw, 120px) 0;
 }
 .servicos__lado--exportar {
   color: var(--marinho);
 }
 .servicos__miolo > h3 {
-  font-size: clamp(2.25rem, 1.4rem + 3vw, 3.75rem);
-  font-weight: 800;
-  letter-spacing: -0.035em;
+  font-size: clamp(2rem, 1.4rem + 2vw, 3rem);
+  font-weight: 600;
+  letter-spacing: -0.022em;
   line-height: 1;
 }
 .servicos__miolo > p {
@@ -611,17 +611,17 @@ a:hover > .seta {
 }
 .servicos h4 {
   padding-top: 16px;
-  border-top: 2px solid;
+  border-top: 1px solid var(--dourado);
   font-size: 1.0625rem;
-  font-weight: 700;
+  font-weight: 600;
   line-height: 1.3;
-}
-.servicos__lado--importar h4 {
-  border-color: var(--dourado);
 }
 .servicos li {
   margin-top: 10px;
   line-height: 1.45;
+}
+.servicos__lado--exportar li {
+  color: var(--texto-suave);
 }
 .servicos__lado--importar li {
   color: #d2def2;
@@ -631,7 +631,6 @@ a:hover > .seta {
     grid-template-columns: 1fr 1fr;
   }
   .servicos__lado--importar {
-    border-radius: var(--d-grande);
     padding-left: max(var(--margem), calc((100vw - var(--largura-max)) / 2));
   }
   .servicos__lado--exportar {
@@ -659,72 +658,58 @@ a:hover > .seta {
 /* ==========================================================================
    7. COMO FUNCIONA
    ========================================================================== */
-.etapas {
+.etapas__titulo {
   display: grid;
-  gap: 48px clamp(48px, 8vw, 120px);
+  gap: 16px clamp(48px, 8vw, 120px);
 }
 .etapas__titulo p {
-  max-width: 30em;
-  margin-block: 20px 12px;
+  max-width: 32em;
+  margin-bottom: 8px;
   color: var(--texto-suave);
 }
 .etapas__lista {
+  display: grid;
+  gap: 40px 40px;
+  margin-top: 56px;
   counter-reset: etapa;
 }
 .etapas__lista li {
   counter-increment: etapa;
-  position: relative;
-  display: grid;
-  grid-template-columns: 56px 1fr;
-  gap: 24px;
-  padding-bottom: 40px;
-}
-.etapas__lista li:last-child {
-  padding-bottom: 0;
-}
-/* rota ligando uma etapa à outra */
-.etapas__lista li:not(:last-child)::after {
-  content: "";
-  position: absolute;
-  left: 27px;
-  top: 56px;
-  bottom: 0;
-  border-left: 2px dashed var(--dourado);
+  padding-top: 20px;
+  border-top: 1px solid var(--marinho);
 }
 .etapas__lista li::before {
   content: counter(etapa);
-  display: grid;
-  place-items: center;
-  width: 56px;
-  height: 56px;
-  border-radius: 4px 20px 20px 4px;
-  background: var(--azul);
-  color: #fff;
-  font: 700 1.375rem/1 var(--fonte-titulo);
-}
-.etapas__lista li:last-child::before {
-  background: var(--dourado-claro);
-  color: var(--marinho);
+  display: block;
+  font: 600 1.5rem/1 var(--fonte-titulo);
+  color: var(--dourado-texto);
 }
 .etapas__lista h3 {
-  padding-top: 4px;
-  font-size: 1.3125rem;
-  font-weight: 700;
+  margin-top: 20px;
+  font-size: 1.25rem;
+  font-weight: 600;
   color: var(--marinho);
 }
 .etapas__lista p {
-  max-width: 34em;
-  margin-top: 6px;
+  max-width: 30em;
+  margin-top: 8px;
   color: var(--texto-suave);
 }
-@media (min-width: 900px) {
-  .etapas {
-    grid-template-columns: 1fr 1.15fr;
+@media (min-width: 700px) {
+  .etapas__lista {
+    grid-template-columns: 1fr 1fr;
   }
+}
+@media (min-width: 900px) {
   .etapas__titulo {
-    position: sticky;
-    top: calc(var(--altura-cabecalho) + 56px);
-    align-self: start;
+    grid-template-columns: 1fr 1fr;
+    align-items: end;
+  }
+}
+@media (min-width: 1000px) {
+  .etapas__lista {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 56px 40px;
   }
 }
 
@@ -764,7 +749,7 @@ a:hover > .seta {
 }
 .pista h3 {
   font-size: clamp(1.5rem, 1.2rem + 1.2vw, 2.125rem);
-  font-weight: 700;
+  font-weight: 600;
   letter-spacing: -0.02em;
 }
 .pista p {
@@ -880,7 +865,7 @@ a:hover > .seta {
    9. MERCADOS
    ========================================================================== */
 .mercados {
-  background: var(--fundo-azulado);
+  background: var(--fundo-cinza);
   overflow: hidden;
 }
 .mercados__topo {
@@ -908,14 +893,14 @@ a:hover > .seta {
   overflow: visible;
 }
 .mapa__terra {
-  fill: #c3d1e6;
+  fill: #d2d8e1;
 }
 .mapa__brasil {
   fill: var(--marinho);
 }
 .mapa__paises path {
-  fill: #3f78bd;
-  stroke: var(--fundo-azulado);
+  fill: #3a659f;
+  stroke: var(--fundo-cinza);
   stroke-width: 0.5;
   cursor: pointer;
   transition: fill 0.25s;
@@ -938,7 +923,6 @@ a:hover > .seta {
   stroke: #7d5c1c;
   stroke-opacity: 1;
   stroke-width: 3;
-  stroke-linecap: round;
   stroke-dasharray: 1;
 }
 .mapa__origem {
@@ -979,10 +963,11 @@ a:hover > .seta {
   margin-top: 28px;
   padding: 18px 18px 18px 28px;
   background: #fff;
-  border-radius: 4px 34px 34px 4px;
+  border: 1px solid var(--linha);
+  border-radius: var(--canto);
 }
 .mercados__escolha p {
-  font: 700 clamp(1.125rem, 1rem + 0.7vw, 1.5rem)/1.25 var(--fonte-titulo);
+  font: 600 clamp(1.125rem, 1rem + 0.5vw, 1.375rem)/1.25 var(--fonte-titulo);
   color: var(--marinho);
 }
 
@@ -1006,14 +991,13 @@ a:hover > .seta {
   padding: 6px 12px;
   margin-left: -12px;
   border: 0;
-  border-radius: 4px 14px 14px 4px;
+  border-radius: var(--canto);
   background: none;
   text-align: left;
   cursor: pointer;
   transition: background-color 0.2s;
 }
 .pais img {
-  border-radius: 2px;
   box-shadow: 0 0 0 1px rgb(10 29 71 / 0.12);
 }
 .pais:hover {
@@ -1022,7 +1006,7 @@ a:hover > .seta {
 .pais[aria-pressed="true"] {
   background: var(--marinho);
   color: #fff;
-  font-weight: 700;
+  font-weight: 600;
 }
 @media (max-width: 599px) {
   .mercados__regioes ul {
@@ -1042,14 +1026,13 @@ a:hover > .seta {
    10. OUTSOURCING
    ========================================================================== */
 .outsourcing {
-  position: relative;
-  padding-block: clamp(80px, 10vw, 144px);
-  background: var(--azul);
+  padding-block: clamp(72px, 9vw, 128px);
+  background: var(--azul-escuro);
   color: #fff;
-  overflow: hidden;
 }
 .outsourcing .container {
-  position: relative;
+  display: grid;
+  gap: 48px clamp(48px, 8vw, 120px);
 }
 .outsourcing h2 {
   max-width: 15em;
@@ -1060,25 +1043,18 @@ a:hover > .seta {
   margin-top: 22px;
   color: #e0eaf8;
 }
-.outsourcing__marca {
-  position: absolute;
-  right: -7vw;
-  top: 50%;
-  width: clamp(420px, 50vw, 780px);
-  max-width: none;
-  height: auto;
-  opacity: 0.09;
-  transform: translateY(-50%);
+.outsourcing .botao {
+  margin-top: 36px;
 }
 .outsourcing__perfis {
-  display: grid;
-  gap: 32px 56px;
-  max-width: 820px;
-  margin-block: 48px;
+  align-self: end;
 }
 .outsourcing__perfis > div {
-  padding-top: 20px;
-  border-top: 2px solid var(--dourado-claro);
+  padding-block: 28px;
+  border-top: 1px solid rgb(255 255 255 / 0.32);
+}
+.outsourcing__perfis > div:last-child {
+  border-bottom: 1px solid rgb(255 255 255 / 0.32);
 }
 .outsourcing__perfis h3 {
   font-size: 1.25rem;
@@ -1088,9 +1064,9 @@ a:hover > .seta {
   margin-top: 10px;
   color: #e0eaf8;
 }
-@media (min-width: 700px) {
-  .outsourcing__perfis {
-    grid-template-columns: 1fr 1fr;
+@media (min-width: 900px) {
+  .outsourcing .container {
+    grid-template-columns: 1.15fr 1fr;
   }
 }
 
@@ -1100,6 +1076,24 @@ a:hover > .seta {
 .duvidas {
   display: grid;
   gap: 36px clamp(48px, 8vw, 120px);
+}
+/* no celular o aviso vem depois das perguntas; no computador, sob o título */
+.duvidas__titulo {
+  display: contents;
+}
+.duvidas__ajuda {
+  order: 1;
+  padding-top: 20px;
+  border-top: 1px solid var(--dourado);
+  color: var(--texto-suave);
+}
+.duvidas__ajuda strong {
+  display: block;
+  font-weight: 600;
+  color: var(--marinho);
+}
+.duvidas__ajuda .link-seta {
+  margin-top: 6px;
 }
 .duvidas details {
   border-top: 1px solid var(--linha);
@@ -1130,8 +1124,8 @@ a:hover > .seta {
   width: 11px;
   height: 11px;
   margin-right: 6px;
-  border: solid var(--dourado);
-  border-width: 0 3px 3px 0;
+  border: solid var(--marinho);
+  border-width: 0 1.5px 1.5px 0;
   transform: translateY(-3px) rotate(45deg);
   transition: transform 0.3s var(--curva);
 }
@@ -1148,6 +1142,12 @@ a:hover > .seta {
     grid-template-columns: 1fr 1.5fr;
     align-items: start;
   }
+  .duvidas__titulo {
+    display: block;
+  }
+  .duvidas__ajuda {
+    margin-top: 28px;
+  }
 }
 
 /* ==========================================================================
@@ -1155,10 +1155,8 @@ a:hover > .seta {
    ========================================================================== */
 .contato {
   position: relative;
-  padding-top: clamp(72px, 9vw, 120px);
-  /* a base dourada aparece no fim da faixa de água e emenda com o rodapé */
-  --agua: clamp(170px, 19vw, 340px);
-  background: linear-gradient(to top, var(--areia) calc(var(--agua) * 0.4), var(--marinho) calc(var(--agua) * 0.6));
+  padding-block: clamp(72px, 9vw, 120px);
+  background: var(--marinho);
   color: #fff;
 }
 .contato__grade {
@@ -1172,12 +1170,12 @@ a:hover > .seta {
 .contato__pessoa {
   margin-top: 28px;
   padding-left: 20px;
-  border-left: 4px solid var(--dourado);
+  border-left: 2px solid var(--dourado);
   color: #d2def2;
 }
 .contato__pessoa strong {
   display: block;
-  font: 700 1.3125rem/1.3 var(--fonte-titulo);
+  font: 600 1.3125rem/1.3 var(--fonte-titulo);
   color: #fff;
 }
 .contato__dados dl {
@@ -1199,15 +1197,6 @@ a:hover > .seta {
   text-decoration-color: var(--dourado);
   text-underline-offset: 5px;
 }
-.contato__aguas {
-  width: 100%;
-  height: var(--agua);
-  margin-top: 24px;
-  object-fit: cover;
-  -webkit-mask-image: linear-gradient(transparent, #000 32%, #000 62%, transparent);
-  mask-image: linear-gradient(transparent, #000 32%, #000 62%, transparent);
-}
-
 .formulario {
   display: grid;
   gap: 22px;
@@ -1215,7 +1204,7 @@ a:hover > .seta {
   padding: clamp(24px, 4vw, 48px);
   background: #fff;
   color: var(--texto);
-  border-radius: 4px clamp(36px, 6vw, 72px) clamp(36px, 6vw, 72px) 4px;
+  border-radius: var(--canto);
 }
 .formulario fieldset {
   border: 0;
@@ -1224,7 +1213,7 @@ a:hover > .seta {
 .formulario legend,
 .campo label {
   margin-bottom: 8px;
-  font-weight: 700;
+  font-weight: 600;
   color: var(--marinho);
 }
 .campo label {
@@ -1250,9 +1239,9 @@ a:hover > .seta {
   place-items: center;
   min-height: 52px;
   padding: 8px 6px;
-  border: 1.5px solid #8f9fbb;
-  border-radius: var(--d-pequeno);
-  font-weight: 700;
+  border: 1px solid #8892a5;
+  border-radius: var(--canto);
+  font-weight: 600;
   font-size: clamp(0.875rem, 0.7rem + 0.8vw, 1.0625rem);
   transition: background-color 0.2s, color 0.2s;
 }
@@ -1273,15 +1262,15 @@ a:hover > .seta {
   width: 100%;
   min-height: 52px;
   padding: 10px 16px;
-  border: 1.5px solid #8f9fbb;
-  border-radius: var(--d-pequeno);
+  border: 1px solid #8892a5;
+  border-radius: var(--canto);
   background-color: #fff;
   color: var(--texto);
 }
 .campo select {
   appearance: none;
   padding-right: 44px;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23164f97' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23164f97' stroke-width='2'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");
   background-repeat: no-repeat;
   background-position: right 14px center;
   background-size: 20px;
@@ -1297,8 +1286,8 @@ a:hover > .seta {
 }
 .previa {
   padding: 16px;
-  background: var(--fundo-azulado);
-  border-radius: var(--d-pequeno);
+  background: var(--fundo-cinza);
+  border-radius: var(--canto);
 }
 .previa__rotulo {
   font-size: 0.875rem;
@@ -1311,7 +1300,8 @@ a:hover > .seta {
   margin-top: 8px;
   padding: 12px 16px;
   background: #fff;
-  border-radius: 14px 14px 4px 14px;
+  border: 1px solid var(--linha);
+  border-radius: var(--canto);
   line-height: 1.45;
   overflow-wrap: anywhere;
 }
@@ -1321,7 +1311,7 @@ a:hover > .seta {
   color: var(--texto-suave);
 }
 .formulario__nota a {
-  font-weight: 700;
+  font-weight: 600;
   color: var(--azul);
 }
 @media (min-width: 600px) {
@@ -1345,8 +1335,9 @@ a:hover > .seta {
 .rodape {
   position: relative;
   padding-block: 40px 32px;
-  background: var(--areia);
-  color: var(--marinho);
+  border-top: 1px solid rgb(255 255 255 / 0.2);
+  background: var(--marinho);
+  color: #d2def2;
 }
 .rodape__grade {
   display: grid;
@@ -1358,7 +1349,8 @@ a:hover > .seta {
   gap: 20px;
 }
 .rodape__marca strong {
-  font: 700 1.1875rem/1.4 var(--fonte-titulo);
+  font: 600 1.125rem/1.4 var(--fonte-titulo);
+  color: #fff;
 }
 .rodape a {
   text-underline-offset: 4px;
@@ -1366,7 +1358,7 @@ a:hover > .seta {
 .rodape li a {
   display: inline-block;
   padding-block: 6px;
-  font-weight: 700;
+  font-weight: 600;
   overflow-wrap: anywhere;
 }
 .rodape__base {
@@ -1375,7 +1367,7 @@ a:hover > .seta {
   justify-content: space-between;
   gap: 8px 32px;
   padding-top: 24px;
-  border-top: 1px solid rgb(10 29 71 / 0.35);
+  border-top: 1px solid rgb(255 255 255 / 0.2);
   font-size: 0.9375rem;
 }
 @media (min-width: 800px) {
@@ -1385,7 +1377,6 @@ a:hover > .seta {
   }
   .rodape__base {
     grid-column: 1 / -1;
-    padding-right: 80px;
   }
 }
 
@@ -1396,12 +1387,12 @@ a:hover > .seta {
   z-index: 40;
   display: grid;
   place-items: center;
-  width: 60px;
-  height: 60px;
-  border-radius: 6px 24px 24px 6px;
+  width: 56px;
+  height: 56px;
+  border-radius: var(--canto);
   background: #14743d;
   color: #fff;
-  box-shadow: 0 6px 20px rgb(10 29 71 / 0.3);
+  box-shadow: 0 2px 10px rgb(10 29 71 / 0.22);
   opacity: 0;
   visibility: hidden;
   transform: translateY(12px);
@@ -1411,8 +1402,8 @@ a:hover > .seta {
   background: #0f5e31;
 }
 .whatsapp-flutuante .icone {
-  width: 32px;
-  height: 32px;
+  width: 28px;
+  height: 28px;
 }
 .whatsapp-flutuante--visivel {
   opacity: 1;

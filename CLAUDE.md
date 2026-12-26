@@ -22,9 +22,15 @@ o que for concluído.
 
 - [ ] 1. Seção sobre a Zona Franca de Manaus, o maior diferencial da DOC.
 - [ ] 2. Versão em inglês, para fornecedores de fora.
-- [ ] 3. Preencher os espaços vazios em "Como funciona" e "Dúvidas" e tirar o
+- [x] 3. Preencher os espaços vazios em "Como funciona" e "Dúvidas" e tirar o
       logo gigante de trás do texto em "Outsourcing".
 - [ ] 4. Três ou quatro artigos curtos, para o Dirley revisar.
 
 Não inventar depoimentos, clientes, números ou certificações: só entra no site
 o que o dono confirmar.
+
+## Visual
+
+O dono quer aparência adulta e corporativa, nada infantil: cantos retos, linhas
+finas, sem balões, manchas, formas redondas decorativas ou blocos grandes de cor
+viva. Textos formais e diretos, sem gírias.

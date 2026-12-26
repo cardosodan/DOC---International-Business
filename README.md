@@ -37,7 +37,7 @@ de páginas separadas por assunto. Motivos:
 ├── index.html            → todo o conteúdo (seções comentadas)
 ├── css/style.css         → todo o visual; variáveis no topo
 ├── js/main.js            → menu, formulário, mapa, botão flutuante
-├── fonts/                → Montserrat e Manrope (licença OFL)
+├── fonts/                → Archivo e Montserrat, só na logo (licença OFL)
 └── images/
     ├── logo-marca.svg, logo-marca-branca.svg → logo redesenhada em vetor
     ├── logo-marca.png         → recorte original do cartão (referência)
@@ -51,11 +51,11 @@ de páginas separadas por assunto. Motivos:
 
 ## A ideia do visual
 
-- **Os dois rios.** O azul-marinho e o dourado da marca são também as cores
-  do Rio Negro e do Solimões. Aparecem em campos grandes no início, nos
-  serviços e no rodapé.
-- **O "D" da logo.** Lado esquerdo reto, lado direito arredondado. Botões,
-  painéis e formulário usam esse recorte.
+- **Sóbrio e reto.** Cantos retos (`--canto`, 2px), linhas finas e tudo
+  alinhado na grade. A única forma arredondada é a logo.
+- **Cor contida.** Azul-marinho, branco e cinza. O dourado fica em botões,
+  números e fios. A foto do Encontro das Águas, no início, traz as duas cores
+  da marca.
 - As cenas de `images/real/` são imagens geradas por IA no Canva da conta do
   dono do site, exportadas em JPG, qualidade 100, `export_quality: pro` (a
   exportação comum sai borrada). Nenhuma é foto de operação real da DOC.
@@ -104,9 +104,10 @@ página nova com o arquivo antigo guardado no navegador, e o layout quebra.
 
 ### 2.2. Fontes
 
-**Montserrat** (títulos) e **Manrope** (texto), servidas da pasta `fonts/`,
-sem chamada ao Google. Para trocar, substitua os `.woff2` e ajuste os
-`@font-face` no topo do CSS.
+**Archivo** em todo o texto, servida da pasta `fonts/`, sem chamada ao
+Google. A Montserrat ficou só no nome ao lado da logo: `montserrat-logo.woff2`
+contém apenas as letras de "DOC International Business". Para trocar, substitua
+os `.woff2` e ajuste os `@font-face` no topo do CSS.
 
 ### 2.3. Textos e dados de contato
 
