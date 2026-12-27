@@ -38,5 +38,6 @@ viva. Textos formais e diretos, sem gírias.
 Página enxuta: o essencial à vista e o detalhe a um clique. Ao acrescentar uma
 seção, manter textos de uma ou duas linhas e não repetir o que já está na página.
 
-No celular a página não pode virar um "corredor": manter em torno de 4 telas de
-rolagem. Assunto novo entra como linha que abre ao toque (`data-dobra`).
+Nem corredor, nem vazio: no celular, em torno de 5 telas de rolagem. O dono achou
+ruim tanto a página longa quanto a página com pouco texto e tudo muito grande.
+Encurtar diminuindo letras, botões e espaços, não escondendo conteúdo útil.

@@ -142,20 +142,16 @@ A lista fica fechada em "Ver os 30 países"; o mapa funciona sem abri-la.
 
 ### 2.5. Serviços
 
-Cada serviço é um `<li>` em `#servicos`. Se o total mudar, atualize também
-o "18" do início da página.
-São três colunas: importação, exportação e terceirização (`#outsourcing`).
-À vista ficam só os quatro temas de cada uma: `ativarServicos()` esconde os
-itens e mostra o botão "Ver todos os serviços". Sem JavaScript, tudo aparece.
-Abaixo de 1000px, `ativarSanfona()` deixa só os três nomes, que abrem ao toque.
+Três colunas em `#servicos`: importação, exportação e terceirização
+(`#outsourcing`), com quatro temas cada (`<dt>`) e os serviços na linha de
+baixo (`<dd>`). Se o total mudar, atualize também o "18" do início da página.
+Abaixo de 1000px, `ativarSanfona()` deixa nome e resumo, que abrem ao toque.
 
-### 2.5.1. Telefone: a página como índice
+### 2.5.1. Medidas
 
-Abaixo de 800px a página tem cerca de 4 telas. As seções com `data-dobra`
-(como funciona, países e dúvidas) viram uma linha que abre ao toque; o texto
-do atributo é o nome curto que aparece. Os transportes correm para o lado.
-Tudo fica no bloco 13 do CSS e em `ativarSanfona()`. Sem JavaScript, as
-seções aparecem abertas.
+Texto de 16px, títulos de seção de até 30px, botões de 46px. A medida de
+referência é um notebook com 705px de altura útil: nenhuma seção deve passar
+disso. No telefone (bloco 13 do CSS) a página tem cerca de 5 telas.
 
 ### 2.6. Formulário de contato
 

@@ -34,7 +34,7 @@
   <!-- O "?v=" obriga o navegador a baixar o arquivo novo. SEMPRE troque esse
        código (aqui e no main.js, no fim da página) ao mudar o CSS ou o JS. Sem
        isso, quem já visitou o site vê a página nova com o visual antigo. -->
-  <link rel="stylesheet" href="css/style.css?v=3f047e8b" />
+  <link rel="stylesheet" href="css/style.css?v=fed15422" />
 
   <!-- Dados estruturados: ajudam o Google a mostrar endereço e telefone. -->
   <script type="application/ld+json">
@@ -128,11 +128,11 @@
             acompanhamos cada etapa até o destino final.
           </p>
         </div>
-        <ul class="sobre__pontos">
-          <li>Custo estimado antes da compra</li>
-          <li>Prospecção de fornecedores e clientes em 30 países</li>
-          <li>Benefícios fiscais de ICMS e Zona Franca de Manaus</li>
-        </ul>
+        <dl class="sobre__pontos">
+          <div><dt>Custo calculado antes da compra</dt><dd>Análise comercial e cambial, com planilha de custos estimados.</dd></div>
+          <div><dt>Prospecção em 30 países</dt><dd>Busca de fornecedores, clientes e parcerias para o seu produto.</dd></div>
+          <div><dt>Estrutura adequada ao seu setor</dt><dd>Fiscal, aduana e logística juntas, com ICMS e Zona Franca de Manaus.</dd></div>
+        </dl>
       </div>
     </section>
 
@@ -146,39 +146,12 @@
           <h3>Importação</h3>
           <div class="servicos__corpo" id="corpo-importar">
           <p>Para trazer produtos, insumos e equipamentos do exterior com custo previsto.</p>
-          <div class="servicos__grupos" id="lista-importar">
-            <div>
-              <h4>Desenvolvimento e viabilidade</h4>
-              <ul>
-                <li>Desenvolvimento de produtos e fornecedores</li>
-                <li>Análise comercial de viabilidade</li>
-                <li>Planilha de custos estimados de importação</li>
-              </ul>
-            </div>
-            <div>
-              <h4>Documentação e aduana</h4>
-              <ul>
-                <li>Análise documental</li>
-                <li>Preparação do despacho e desembaraço aduaneiro</li>
-                <li>Classificação tarifária (NCM)</li>
-              </ul>
-            </div>
-            <div>
-              <h4>Câmbio e benefícios fiscais</h4>
-              <ul>
-                <li>Soluções cambiais junto ao Bacen</li>
-                <li>Benefícios fiscais (ICMS e Zona Franca de Manaus)</li>
-              </ul>
-            </div>
-            <div>
-              <h4>Projetos especiais</h4>
-              <ul>
-                <li>Padronização de embalagens</li>
-                <li>Projetos especiais e créditos tributários</li>
-              </ul>
-            </div>
-          </div>
-          <button type="button" class="servicos__mais" aria-expanded="true" aria-controls="lista-importar" hidden>Ver todos os serviços</button>
+          <dl class="servicos__grupos">
+            <div><dt>Desenvolvimento e viabilidade</dt><dd>Produtos e fornecedores, análise de viabilidade e planilha de custos estimados.</dd></div>
+            <div><dt>Documentação e aduana</dt><dd>Análise documental, NCM, preparação do despacho e desembaraço aduaneiro.</dd></div>
+            <div><dt>Câmbio e benefícios fiscais</dt><dd>Soluções cambiais junto ao Bacen e benefícios de ICMS e Zona Franca de Manaus.</dd></div>
+            <div><dt>Projetos especiais</dt><dd>Padronização de embalagens, projetos especiais e créditos tributários.</dd></div>
+          </dl>
           <a class="botao botao--dourado" href="#contato" data-operacao="importar">Quero importar <svg class="seta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
           </div>
         </div>
@@ -188,37 +161,12 @@
           <h3>Exportação</h3>
           <div class="servicos__corpo" id="corpo-exportar">
           <p>Para vender ao exterior com preço, comprador e documentação definidos.</p>
-          <div class="servicos__grupos" id="lista-exportar">
-            <div>
-              <h4>Desenvolvimento de mercado</h4>
-              <ul>
-                <li>Desenvolvimento de novos mercados e clientes</li>
-                <li>Projetos e parcerias comerciais e industriais</li>
-                <li>Apresentação de produtos</li>
-              </ul>
-            </div>
-            <div>
-              <h4>Formação de preço e tarifas</h4>
-              <ul>
-                <li>Formação de custo de exportação</li>
-                <li>Classificação tarifária</li>
-              </ul>
-            </div>
-            <div>
-              <h4>Desembaraço e conformidade</h4>
-              <ul>
-                <li>Desembaraço aduaneiro</li>
-                <li>Laudos técnicos</li>
-              </ul>
-            </div>
-            <div>
-              <h4>Benefícios fiscais</h4>
-              <ul>
-                <li>Benefícios fiscais para exportação</li>
-              </ul>
-            </div>
-          </div>
-          <button type="button" class="servicos__mais" aria-expanded="true" aria-controls="lista-exportar" hidden>Ver todos os serviços</button>
+          <dl class="servicos__grupos">
+            <div><dt>Desenvolvimento de mercado</dt><dd>Novos clientes, parcerias comerciais e industriais, apresentação de produtos.</dd></div>
+            <div><dt>Formação de preço e tarifas</dt><dd>Formação de custo de exportação e classificação tarifária.</dd></div>
+            <div><dt>Desembaraço e conformidade</dt><dd>Desembaraço aduaneiro e laudos técnicos.</dd></div>
+            <div><dt>Benefícios fiscais</dt><dd>Benefícios fiscais para exportação.</dd></div>
+          </dl>
           <a class="botao botao--marinho" href="#contato" data-operacao="exportar">Quero exportar <svg class="seta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
           </div>
         </div>
@@ -228,12 +176,12 @@
           <h3>Terceirização</h3>
           <div class="servicos__corpo" id="corpo-terceirizar">
           <p>Outsourcing de toda a área de comércio exterior, com equipe especializada.</p>
-          <div class="servicos__grupos">
-            <div><h4>Negociação e desembaraço</h4></div>
-            <div><h4>Sem departamento próprio</h4></div>
-            <div><h4>Menor custo operacional</h4></div>
-            <div><h4>Menos risco e retrabalho</h4></div>
-          </div>
+          <dl class="servicos__grupos">
+            <div><dt>Negociação e desembaraço</dt><dd>Uma equipe especializada assume a operação do início ao fim.</dd></div>
+            <div><dt>Sem departamento próprio</dt><dd>Sua empresa opera no exterior sem montar uma área de comex.</dd></div>
+            <div><dt>Menor custo operacional</dt><dd>Para quem já tem uma área de comex e quer reduzir custos.</dd></div>
+            <div><dt>Menos risco e retrabalho</dt><dd>Prazos, riscos e retrabalho menores em cada etapa.</dd></div>
+          </dl>
           <a class="botao botao--dourado" href="#contato" data-operacao="terceirizar">Quero terceirizar <svg class="seta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
           </div>
         </div>
@@ -243,7 +191,7 @@
     <!-- ===================== COMO FUNCIONA =====================
          TROCAR: a sequência foi montada a partir da lista de serviços. Ajuste
          se a DOC trabalhar em outra ordem. -->
-    <section class="secao" id="como-funciona" data-dobra="Como funciona">
+    <section class="secao" id="como-funciona">
       <div class="container">
         <div class="etapas__titulo">
           <h2>Etapas da operação, do primeiro contato à entrega</h2>
@@ -275,7 +223,7 @@
     <!-- ===================== MERCADOS =====================
          Cada país é um botão com data-pais (código ISO) + um <path> de mesmo
          código no mapa. O mapa vem do Natural Earth (domínio público). -->
-    <section class="secao mercados" id="mercados" data-dobra="30 países atendidos">
+    <section class="secao mercados" id="mercados">
       <div class="container mercados__grade">
         <div class="mercados__topo">
           <h2>Conectamos o Brasil a 30&nbsp;países</h2>
@@ -416,7 +364,7 @@
     </section>
 
     <!-- ===================== DÚVIDAS ===================== -->
-    <section class="secao" id="duvidas" data-dobra="Dúvidas comuns">
+    <section class="secao" id="duvidas">
       <div class="container duvidas">
         <div class="duvidas__titulo">
           <h2>Dúvidas comuns antes de começar</h2>
@@ -552,6 +500,6 @@
     <svg class="icone" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2Zm5.7 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.1.1-1.8-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 1-2.2.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.4.2.5.7 1.8.8 1.9.1.2.1.3 0 .5-.1.2-.1.3-.3.5l-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.6-.1.2.1 1.5.7 1.8.8.3.1.5.2.5.3.1.2.1.6-.1 1.2Z"/></svg>
   </a>
 
-  <script src="js/main.js?v=3a32175f"></script>
+  <script src="js/main.js?v=02d6f881"></script>
 </body>
 </html>

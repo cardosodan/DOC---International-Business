@@ -15,7 +15,6 @@ document.addEventListener("DOMContentLoaded", () => {
     ativarLinkAtivo,
     ativarFormulario,
     ativarMapa,
-    ativarServicos,
     ativarSanfona,
     ativarBotaoFlutuante,
     atualizarAno,
@@ -184,88 +183,45 @@ function ativarMapa() {
   });
 }
 
-/* 6. Serviços: mostra só os temas e abre os itens no botão ----------------- */
-function ativarServicos() {
-  document.querySelectorAll(".servicos__mais").forEach((botao) => {
-    const lista = document.getElementById(botao.getAttribute("aria-controls"));
-    const definir = (aberto) => {
-      lista.classList.toggle("servicos__grupos--fechado", !aberto);
-      botao.setAttribute("aria-expanded", String(aberto));
-      botao.textContent = aberto ? "Ver menos" : "Ver todos os serviços";
-    };
-    definir(false);
-    botao.hidden = false;
-    botao.addEventListener("click", () => definir(botao.getAttribute("aria-expanded") !== "true"));
-  });
-}
-
-/* 7. Celular: a página vira um índice e cada assunto abre ao toque -----------
-   Serviços (até tablet) e as seções com data-dobra (só telefone). O texto do
-   data-dobra é o nome curto que aparece na linha fechada. */
+/* 6. Serviços no celular: nome e resumo, que abrem ao toque ---------------- */
 function ativarSanfona() {
-  const criarBotao = (nome, corpo, aberto) => {
-    const botao = document.createElement("button");
-    botao.type = "button";
-    botao.className = "sanfona";
-    botao.textContent = nome;
-    botao.setAttribute("aria-controls", corpo.id);
-    const definir = (abrir) => {
-      corpo.hidden = !abrir;
-      botao.setAttribute("aria-expanded", String(abrir));
-    };
-    botao.addEventListener("click", () => definir(corpo.hidden));
-    botao.abrir = () => definir(true);
-    definir(aberto);
-    return botao;
-  };
+  const celular = window.matchMedia("(max-width: 999px)");
 
-  const ligar = (consulta, montar) => {
-    const tela = window.matchMedia(consulta);
-    montar(tela.matches);
-    tela.addEventListener("change", () => montar(tela.matches));
-  };
-
-  // quem chega por um link direto (ex.: #duvidas) já encontra aberto
-  const ehDestino = (elemento) => elemento.id !== "" && location.hash === `#${elemento.id}`;
-
-  ligar("(max-width: 999px)", (ativo) => {
+  const montar = () => {
     document.querySelectorAll(".servicos__lado").forEach((lado) => {
       const titulo = lado.querySelector("h3");
       const corpo = lado.querySelector(".servicos__corpo");
-      const nome = titulo.textContent;
-      lado.classList.toggle("servicos__lado--sanfona", ativo);
+      const nome = titulo.dataset.nome ?? (titulo.dataset.nome = titulo.textContent);
+      lado.classList.toggle("servicos__lado--sanfona", celular.matches);
       corpo.hidden = false;
-      titulo.replaceChildren(ativo ? criarBotao(nome, corpo, ehDestino(lado)) : nome);
-    });
-  });
+      titulo.textContent = nome;
+      if (!celular.matches) return;
 
-  ligar("(max-width: 799px)", (ativo) => {
-    document.querySelectorAll("[data-dobra]").forEach((secao) => {
-      const corpo = secao.querySelector(".container");
-      corpo.id = `${secao.id}-corpo`;
-      corpo.hidden = false;
-      secao.querySelector(".dobra__nome")?.remove();
-      secao.classList.toggle("dobra", ativo);
-      if (!ativo) return;
-      const titulo = document.createElement("h2");
-      titulo.className = "dobra__nome";
-      titulo.append(criarBotao(secao.dataset.dobra, corpo, ehDestino(secao)));
-      secao.prepend(titulo);
+      const botao = document.createElement("button");
+      botao.type = "button";
+      botao.className = "sanfona";
+      botao.setAttribute("aria-controls", corpo.id);
+      const texto = document.createElement("span");
+      const resumo = document.createElement("small");
+      resumo.textContent = corpo.querySelector("p").textContent;
+      texto.append(nome, resumo);
+      botao.append(texto);
+      const definir = (abrir) => {
+        corpo.hidden = !abrir;
+        botao.setAttribute("aria-expanded", String(abrir));
+      };
+      botao.addEventListener("click", () => definir(corpo.hidden));
+      titulo.replaceChildren(botao);
+      // quem chega por um link direto (ex.: #outsourcing) já encontra aberto
+      definir(lado.id !== "" && location.hash === `#${lado.id}`);
     });
-    // a fileira de fotos rola de lado: precisa aceitar o teclado
-    const fotos = document.querySelector(".modais");
-    if (ativo) fotos.tabIndex = 0;
-    else fotos.removeAttribute("tabindex");
-  });
+  };
 
-  // links do menu e do início abrem a seção antes de rolar até ela
-  document.addEventListener("click", (evento) => {
-    const link = evento.target.closest('a[href^="#"]');
-    if (link && link.hash) document.querySelector(link.hash)?.querySelector(".dobra__nome button")?.abrir();
-  });
+  montar();
+  celular.addEventListener("change", montar);
 }
 
-/* 8. Botão flutuante: some no início e no contato, onde já há botão -------- */
+/* 7. Botão flutuante: some no início e no contato, onde já há botão -------- */
 function ativarBotaoFlutuante() {
   const botao = document.querySelector(".whatsapp-flutuante");
   const visiveis = new Set();
@@ -276,7 +232,7 @@ function ativarBotaoFlutuante() {
   document.querySelectorAll("#inicio, #contato, .rodape").forEach((el) => observador.observe(el));
 }
 
-/* 9. Ano do rodapé -------------------------------------------------------- */
+/* 8. Ano do rodapé -------------------------------------------------------- */
 function atualizarAno() {
   document.getElementById("anoAtual").textContent = new Date().getFullYear();
 }
