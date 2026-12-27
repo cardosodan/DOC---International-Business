@@ -219,6 +219,14 @@ function ativarSanfona() {
 
   montar();
   celular.addEventListener("change", montar);
+
+  // a fileira de fotos corre para o lado: precisa ser alcançável pelo teclado
+  const fotos = document.querySelector(".modais");
+  const telefone = window.matchMedia("(max-width: 799px)");
+  const ajustarFotos = () =>
+    telefone.matches ? fotos.setAttribute("tabindex", "0") : fotos.removeAttribute("tabindex");
+  ajustarFotos();
+  telefone.addEventListener("change", ajustarFotos);
 }
 
 /* 7. Botão flutuante: some no início e no contato, onde já há botão -------- */
